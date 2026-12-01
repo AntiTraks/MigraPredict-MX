@@ -1,0 +1,35 @@
+{
+  "modelo": "Random Forest",
+  "validacion": {
+    "Random Forest": {
+      "MAE": 125.42412934135264,
+      "RMSE": 1228.5271354470933,
+      "R2": 0.47169429953497455
+    },
+    "Ridge": {
+      "MAE": 275.7924954954838,
+      "RMSE": 1513.2032019980095,
+      "R2": 0.19848751262740405
+    }
+  },
+  "referencia_validacion": {
+    "MAE": 119.578125,
+    "RMSE": 1101.4616921958748,
+    "R2": 0.5753270641721855
+  },
+  "prueba": {
+    "MAE": 20.984153936020537,
+    "RMSE": 60.124965326281654,
+    "R2": 0.831477323425495
+  },
+  "referencia_prueba": {
+    "MAE": 20.083333333333332,
+    "RMSE": 57.76980781034713,
+    "R2": 0.8444211647401653
+  },
+  "ultimo_mes": "2026-09",
+  "filas_entrenamiento": 2880,
+  "filas_validacion": 768,
+  "filas_prueba": 576,
+  "evaluacion": "Un mes adelante con historial real actualizado"
+}

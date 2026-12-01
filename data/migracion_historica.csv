@@ -1,0 +1,4417 @@
+﻿anio,mes,entidad,tipo_evento,eventos
+2021,1,Aguascalientes,canalizados,0
+2021,1,Aguascalientes,presentados,1
+2021,1,Baja California,canalizados,6
+2021,1,Baja California,presentados,201
+2021,1,Baja California Sur,canalizados,0
+2021,1,Baja California Sur,presentados,0
+2021,1,Campeche,canalizados,0
+2021,1,Campeche,presentados,4
+2021,1,Chiapas,canalizados,228
+2021,1,Chiapas,presentados,3286
+2021,1,Chihuahua,canalizados,36
+2021,1,Chihuahua,presentados,146
+2021,1,Ciudad de México,canalizados,3
+2021,1,Ciudad de México,presentados,1
+2021,1,Coahuila,canalizados,12
+2021,1,Coahuila,presentados,682
+2021,1,Colima,canalizados,0
+2021,1,Colima,presentados,0
+2021,1,Durango,canalizados,2
+2021,1,Durango,presentados,6
+2021,1,Guanajuato,canalizados,2
+2021,1,Guanajuato,presentados,3
+2021,1,Guerrero,canalizados,0
+2021,1,Guerrero,presentados,0
+2021,1,Hidalgo,canalizados,6
+2021,1,Hidalgo,presentados,38
+2021,1,Jalisco,canalizados,1
+2021,1,Jalisco,presentados,0
+2021,1,Michoacán,canalizados,0
+2021,1,Michoacán,presentados,0
+2021,1,Morelos,canalizados,0
+2021,1,Morelos,presentados,2
+2021,1,México,canalizados,1
+2021,1,México,presentados,12
+2021,1,Nayarit,canalizados,6
+2021,1,Nayarit,presentados,30
+2021,1,Nuevo León,canalizados,66
+2021,1,Nuevo León,presentados,332
+2021,1,Oaxaca,canalizados,8
+2021,1,Oaxaca,presentados,372
+2021,1,Puebla,canalizados,10
+2021,1,Puebla,presentados,64
+2021,1,Querétaro,canalizados,0
+2021,1,Querétaro,presentados,72
+2021,1,Quintana Roo,canalizados,1
+2021,1,Quintana Roo,presentados,55
+2021,1,San Luis Potosí,canalizados,33
+2021,1,San Luis Potosí,presentados,93
+2021,1,Sinaloa,canalizados,0
+2021,1,Sinaloa,presentados,1
+2021,1,Sonora,canalizados,25
+2021,1,Sonora,presentados,10
+2021,1,Tabasco,canalizados,22
+2021,1,Tabasco,presentados,986
+2021,1,Tamaulipas,canalizados,26
+2021,1,Tamaulipas,presentados,1748
+2021,1,Tlaxcala,canalizados,20
+2021,1,Tlaxcala,presentados,136
+2021,1,Veracruz,canalizados,22
+2021,1,Veracruz,presentados,645
+2021,1,Yucatán,canalizados,0
+2021,1,Yucatán,presentados,17
+2021,1,Zacatecas,canalizados,15
+2021,1,Zacatecas,presentados,58
+2021,2,Aguascalientes,canalizados,39
+2021,2,Aguascalientes,presentados,28
+2021,2,Baja California,canalizados,1
+2021,2,Baja California,presentados,237
+2021,2,Baja California Sur,canalizados,0
+2021,2,Baja California Sur,presentados,5
+2021,2,Campeche,canalizados,2
+2021,2,Campeche,presentados,7
+2021,2,Chiapas,canalizados,501
+2021,2,Chiapas,presentados,2860
+2021,2,Chihuahua,canalizados,149
+2021,2,Chihuahua,presentados,310
+2021,2,Ciudad de México,canalizados,2
+2021,2,Ciudad de México,presentados,50
+2021,2,Coahuila,canalizados,46
+2021,2,Coahuila,presentados,867
+2021,2,Colima,canalizados,0
+2021,2,Colima,presentados,0
+2021,2,Durango,canalizados,16
+2021,2,Durango,presentados,37
+2021,2,Guanajuato,canalizados,1
+2021,2,Guanajuato,presentados,1
+2021,2,Guerrero,canalizados,0
+2021,2,Guerrero,presentados,5
+2021,2,Hidalgo,canalizados,5
+2021,2,Hidalgo,presentados,82
+2021,2,Jalisco,canalizados,0
+2021,2,Jalisco,presentados,7
+2021,2,Michoacán,canalizados,7
+2021,2,Michoacán,presentados,3
+2021,2,Morelos,canalizados,0
+2021,2,Morelos,presentados,9
+2021,2,México,canalizados,1
+2021,2,México,presentados,14
+2021,2,Nayarit,canalizados,14
+2021,2,Nayarit,presentados,15
+2021,2,Nuevo León,canalizados,251
+2021,2,Nuevo León,presentados,472
+2021,2,Oaxaca,canalizados,123
+2021,2,Oaxaca,presentados,385
+2021,2,Puebla,canalizados,49
+2021,2,Puebla,presentados,286
+2021,2,Querétaro,canalizados,4
+2021,2,Querétaro,presentados,132
+2021,2,Quintana Roo,canalizados,1
+2021,2,Quintana Roo,presentados,54
+2021,2,San Luis Potosí,canalizados,17
+2021,2,San Luis Potosí,presentados,227
+2021,2,Sinaloa,canalizados,18
+2021,2,Sinaloa,presentados,31
+2021,2,Sonora,canalizados,28
+2021,2,Sonora,presentados,269
+2021,2,Tabasco,canalizados,382
+2021,2,Tabasco,presentados,948
+2021,2,Tamaulipas,canalizados,125
+2021,2,Tamaulipas,presentados,1772
+2021,2,Tlaxcala,canalizados,167
+2021,2,Tlaxcala,presentados,500
+2021,2,Veracruz,canalizados,208
+2021,2,Veracruz,presentados,895
+2021,2,Yucatán,canalizados,3
+2021,2,Yucatán,presentados,12
+2021,2,Zacatecas,canalizados,105
+2021,2,Zacatecas,presentados,55
+2021,3,Aguascalientes,canalizados,0
+2021,3,Aguascalientes,presentados,4
+2021,3,Baja California,canalizados,1282
+2021,3,Baja California,presentados,210
+2021,3,Baja California Sur,canalizados,0
+2021,3,Baja California Sur,presentados,0
+2021,3,Campeche,canalizados,1
+2021,3,Campeche,presentados,9
+2021,3,Chiapas,canalizados,1475
+2021,3,Chiapas,presentados,4073
+2021,3,Chihuahua,canalizados,126
+2021,3,Chihuahua,presentados,266
+2021,3,Ciudad de México,canalizados,1
+2021,3,Ciudad de México,presentados,117
+2021,3,Coahuila,canalizados,177
+2021,3,Coahuila,presentados,1167
+2021,3,Colima,canalizados,0
+2021,3,Colima,presentados,1
+2021,3,Durango,canalizados,17
+2021,3,Durango,presentados,23
+2021,3,Guanajuato,canalizados,0
+2021,3,Guanajuato,presentados,10
+2021,3,Guerrero,canalizados,0
+2021,3,Guerrero,presentados,4
+2021,3,Hidalgo,canalizados,99
+2021,3,Hidalgo,presentados,152
+2021,3,Jalisco,canalizados,0
+2021,3,Jalisco,presentados,8
+2021,3,Michoacán,canalizados,0
+2021,3,Michoacán,presentados,0
+2021,3,Morelos,canalizados,1
+2021,3,Morelos,presentados,5
+2021,3,México,canalizados,43
+2021,3,México,presentados,86
+2021,3,Nayarit,canalizados,0
+2021,3,Nayarit,presentados,5
+2021,3,Nuevo León,canalizados,555
+2021,3,Nuevo León,presentados,683
+2021,3,Oaxaca,canalizados,208
+2021,3,Oaxaca,presentados,347
+2021,3,Puebla,canalizados,150
+2021,3,Puebla,presentados,248
+2021,3,Querétaro,canalizados,135
+2021,3,Querétaro,presentados,64
+2021,3,Quintana Roo,canalizados,13
+2021,3,Quintana Roo,presentados,62
+2021,3,San Luis Potosí,canalizados,27
+2021,3,San Luis Potosí,presentados,218
+2021,3,Sinaloa,canalizados,2
+2021,3,Sinaloa,presentados,30
+2021,3,Sonora,canalizados,18
+2021,3,Sonora,presentados,175
+2021,3,Tabasco,canalizados,995
+2021,3,Tabasco,presentados,1260
+2021,3,Tamaulipas,canalizados,201
+2021,3,Tamaulipas,presentados,1376
+2021,3,Tlaxcala,canalizados,160
+2021,3,Tlaxcala,presentados,833
+2021,3,Veracruz,canalizados,420
+2021,3,Veracruz,presentados,663
+2021,3,Yucatán,canalizados,6
+2021,3,Yucatán,presentados,22
+2021,3,Zacatecas,canalizados,78
+2021,3,Zacatecas,presentados,136
+2021,4,Aguascalientes,canalizados,11
+2021,4,Aguascalientes,presentados,7
+2021,4,Baja California,canalizados,2865
+2021,4,Baja California,presentados,228
+2021,4,Baja California Sur,canalizados,0
+2021,4,Baja California Sur,presentados,3
+2021,4,Campeche,canalizados,13
+2021,4,Campeche,presentados,26
+2021,4,Chiapas,canalizados,873
+2021,4,Chiapas,presentados,4134
+2021,4,Chihuahua,canalizados,1101
+2021,4,Chihuahua,presentados,263
+2021,4,Ciudad de México,canalizados,30
+2021,4,Ciudad de México,presentados,123
+2021,4,Coahuila,canalizados,30
+2021,4,Coahuila,presentados,1183
+2021,4,Colima,canalizados,0
+2021,4,Colima,presentados,0
+2021,4,Durango,canalizados,25
+2021,4,Durango,presentados,56
+2021,4,Guanajuato,canalizados,0
+2021,4,Guanajuato,presentados,34
+2021,4,Guerrero,canalizados,5
+2021,4,Guerrero,presentados,29
+2021,4,Hidalgo,canalizados,1
+2021,4,Hidalgo,presentados,19
+2021,4,Jalisco,canalizados,2
+2021,4,Jalisco,presentados,30
+2021,4,Michoacán,canalizados,4
+2021,4,Michoacán,presentados,3
+2021,4,Morelos,canalizados,0
+2021,4,Morelos,presentados,6
+2021,4,México,canalizados,28
+2021,4,México,presentados,31
+2021,4,Nayarit,canalizados,0
+2021,4,Nayarit,presentados,2
+2021,4,Nuevo León,canalizados,738
+2021,4,Nuevo León,presentados,515
+2021,4,Oaxaca,canalizados,112
+2021,4,Oaxaca,presentados,502
+2021,4,Puebla,canalizados,95
+2021,4,Puebla,presentados,208
+2021,4,Querétaro,canalizados,18
+2021,4,Querétaro,presentados,50
+2021,4,Quintana Roo,canalizados,10
+2021,4,Quintana Roo,presentados,88
+2021,4,San Luis Potosí,canalizados,114
+2021,4,San Luis Potosí,presentados,337
+2021,4,Sinaloa,canalizados,22
+2021,4,Sinaloa,presentados,51
+2021,4,Sonora,canalizados,2
+2021,4,Sonora,presentados,286
+2021,4,Tabasco,canalizados,1248
+2021,4,Tabasco,presentados,1583
+2021,4,Tamaulipas,canalizados,797
+2021,4,Tamaulipas,presentados,2247
+2021,4,Tlaxcala,canalizados,339
+2021,4,Tlaxcala,presentados,868
+2021,4,Veracruz,canalizados,443
+2021,4,Veracruz,presentados,661
+2021,4,Yucatán,canalizados,1
+2021,4,Yucatán,presentados,36
+2021,4,Zacatecas,canalizados,129
+2021,4,Zacatecas,presentados,176
+2021,5,Aguascalientes,canalizados,44
+2021,5,Aguascalientes,presentados,56
+2021,5,Baja California,canalizados,290
+2021,5,Baja California,presentados,502
+2021,5,Baja California Sur,canalizados,1
+2021,5,Baja California Sur,presentados,6
+2021,5,Campeche,canalizados,0
+2021,5,Campeche,presentados,2
+2021,5,Chiapas,canalizados,1627
+2021,5,Chiapas,presentados,3649
+2021,5,Chihuahua,canalizados,284
+2021,5,Chihuahua,presentados,439
+2021,5,Ciudad de México,canalizados,26
+2021,5,Ciudad de México,presentados,303
+2021,5,Coahuila,canalizados,109
+2021,5,Coahuila,presentados,868
+2021,5,Colima,canalizados,0
+2021,5,Colima,presentados,2
+2021,5,Durango,canalizados,44
+2021,5,Durango,presentados,80
+2021,5,Guanajuato,canalizados,0
+2021,5,Guanajuato,presentados,49
+2021,5,Guerrero,canalizados,7
+2021,5,Guerrero,presentados,44
+2021,5,Hidalgo,canalizados,32
+2021,5,Hidalgo,presentados,108
+2021,5,Jalisco,canalizados,3
+2021,5,Jalisco,presentados,25
+2021,5,Michoacán,canalizados,3
+2021,5,Michoacán,presentados,2
+2021,5,Morelos,canalizados,0
+2021,5,Morelos,presentados,8
+2021,5,México,canalizados,30
+2021,5,México,presentados,138
+2021,5,Nayarit,canalizados,9
+2021,5,Nayarit,presentados,33
+2021,5,Nuevo León,canalizados,551
+2021,5,Nuevo León,presentados,232
+2021,5,Oaxaca,canalizados,199
+2021,5,Oaxaca,presentados,587
+2021,5,Puebla,canalizados,101
+2021,5,Puebla,presentados,305
+2021,5,Querétaro,canalizados,17
+2021,5,Querétaro,presentados,121
+2021,5,Quintana Roo,canalizados,13
+2021,5,Quintana Roo,presentados,153
+2021,5,San Luis Potosí,canalizados,152
+2021,5,San Luis Potosí,presentados,312
+2021,5,Sinaloa,canalizados,12
+2021,5,Sinaloa,presentados,75
+2021,5,Sonora,canalizados,12
+2021,5,Sonora,presentados,615
+2021,5,Tabasco,canalizados,1197
+2021,5,Tabasco,presentados,1200
+2021,5,Tamaulipas,canalizados,1009
+2021,5,Tamaulipas,presentados,2391
+2021,5,Tlaxcala,canalizados,261
+2021,5,Tlaxcala,presentados,536
+2021,5,Veracruz,canalizados,40
+2021,5,Veracruz,presentados,736
+2021,5,Yucatán,canalizados,0
+2021,5,Yucatán,presentados,25
+2021,5,Zacatecas,canalizados,147
+2021,5,Zacatecas,presentados,237
+2021,6,Aguascalientes,canalizados,39
+2021,6,Aguascalientes,presentados,42
+2021,6,Baja California,canalizados,244
+2021,6,Baja California,presentados,492
+2021,6,Baja California Sur,canalizados,0
+2021,6,Baja California Sur,presentados,1
+2021,6,Campeche,canalizados,3
+2021,6,Campeche,presentados,14
+2021,6,Chiapas,canalizados,1639
+2021,6,Chiapas,presentados,5633
+2021,6,Chihuahua,canalizados,85
+2021,6,Chihuahua,presentados,389
+2021,6,Ciudad de México,canalizados,23
+2021,6,Ciudad de México,presentados,260
+2021,6,Coahuila,canalizados,76
+2021,6,Coahuila,presentados,651
+2021,6,Colima,canalizados,0
+2021,6,Colima,presentados,1
+2021,6,Durango,canalizados,56
+2021,6,Durango,presentados,97
+2021,6,Guanajuato,canalizados,1
+2021,6,Guanajuato,presentados,62
+2021,6,Guerrero,canalizados,11
+2021,6,Guerrero,presentados,10
+2021,6,Hidalgo,canalizados,98
+2021,6,Hidalgo,presentados,126
+2021,6,Jalisco,canalizados,17
+2021,6,Jalisco,presentados,19
+2021,6,Michoacán,canalizados,12
+2021,6,Michoacán,presentados,10
+2021,6,Morelos,canalizados,0
+2021,6,Morelos,presentados,6
+2021,6,México,canalizados,168
+2021,6,México,presentados,194
+2021,6,Nayarit,canalizados,6
+2021,6,Nayarit,presentados,11
+2021,6,Nuevo León,canalizados,603
+2021,6,Nuevo León,presentados,340
+2021,6,Oaxaca,canalizados,212
+2021,6,Oaxaca,presentados,452
+2021,6,Puebla,canalizados,10
+2021,6,Puebla,presentados,47
+2021,6,Querétaro,canalizados,76
+2021,6,Querétaro,presentados,110
+2021,6,Quintana Roo,canalizados,61
+2021,6,Quintana Roo,presentados,92
+2021,6,San Luis Potosí,canalizados,451
+2021,6,San Luis Potosí,presentados,288
+2021,6,Sinaloa,canalizados,25
+2021,6,Sinaloa,presentados,232
+2021,6,Sonora,canalizados,8
+2021,6,Sonora,presentados,1091
+2021,6,Tabasco,canalizados,1278
+2021,6,Tabasco,presentados,1091
+2021,6,Tamaulipas,canalizados,289
+2021,6,Tamaulipas,presentados,903
+2021,6,Tlaxcala,canalizados,352
+2021,6,Tlaxcala,presentados,670
+2021,6,Veracruz,canalizados,267
+2021,6,Veracruz,presentados,805
+2021,6,Yucatán,canalizados,4
+2021,6,Yucatán,presentados,45
+2021,6,Zacatecas,canalizados,59
+2021,6,Zacatecas,presentados,98
+2021,7,Aguascalientes,canalizados,48
+2021,7,Aguascalientes,presentados,59
+2021,7,Baja California,canalizados,365
+2021,7,Baja California,presentados,421
+2021,7,Baja California Sur,canalizados,0
+2021,7,Baja California Sur,presentados,6
+2021,7,Campeche,canalizados,4
+2021,7,Campeche,presentados,13
+2021,7,Chiapas,canalizados,2728
+2021,7,Chiapas,presentados,6055
+2021,7,Chihuahua,canalizados,87
+2021,7,Chihuahua,presentados,164
+2021,7,Ciudad de México,canalizados,69
+2021,7,Ciudad de México,presentados,146
+2021,7,Coahuila,canalizados,105
+2021,7,Coahuila,presentados,405
+2021,7,Colima,canalizados,0
+2021,7,Colima,presentados,1
+2021,7,Durango,canalizados,63
+2021,7,Durango,presentados,132
+2021,7,Guanajuato,canalizados,0
+2021,7,Guanajuato,presentados,58
+2021,7,Guerrero,canalizados,2
+2021,7,Guerrero,presentados,21
+2021,7,Hidalgo,canalizados,20
+2021,7,Hidalgo,presentados,126
+2021,7,Jalisco,canalizados,1
+2021,7,Jalisco,presentados,13
+2021,7,Michoacán,canalizados,0
+2021,7,Michoacán,presentados,13
+2021,7,Morelos,canalizados,0
+2021,7,Morelos,presentados,3
+2021,7,México,canalizados,195
+2021,7,México,presentados,234
+2021,7,Nayarit,canalizados,20
+2021,7,Nayarit,presentados,24
+2021,7,Nuevo León,canalizados,614
+2021,7,Nuevo León,presentados,353
+2021,7,Oaxaca,canalizados,187
+2021,7,Oaxaca,presentados,488
+2021,7,Puebla,canalizados,292
+2021,7,Puebla,presentados,438
+2021,7,Querétaro,canalizados,77
+2021,7,Querétaro,presentados,58
+2021,7,Quintana Roo,canalizados,12
+2021,7,Quintana Roo,presentados,131
+2021,7,San Luis Potosí,canalizados,602
+2021,7,San Luis Potosí,presentados,277
+2021,7,Sinaloa,canalizados,21
+2021,7,Sinaloa,presentados,64
+2021,7,Sonora,canalizados,31
+2021,7,Sonora,presentados,1006
+2021,7,Tabasco,canalizados,2421
+2021,7,Tabasco,presentados,1236
+2021,7,Tamaulipas,canalizados,465
+2021,7,Tamaulipas,presentados,1230
+2021,7,Tlaxcala,canalizados,428
+2021,7,Tlaxcala,presentados,557
+2021,7,Veracruz,canalizados,1403
+2021,7,Veracruz,presentados,1527
+2021,7,Yucatán,canalizados,7
+2021,7,Yucatán,presentados,44
+2021,7,Zacatecas,canalizados,109
+2021,7,Zacatecas,presentados,192
+2021,8,Aguascalientes,canalizados,32
+2021,8,Aguascalientes,presentados,33
+2021,8,Baja California,canalizados,2853
+2021,8,Baja California,presentados,724
+2021,8,Baja California Sur,canalizados,0
+2021,8,Baja California Sur,presentados,8
+2021,8,Campeche,canalizados,5
+2021,8,Campeche,presentados,21
+2021,8,Chiapas,canalizados,3128
+2021,8,Chiapas,presentados,6593
+2021,8,Chihuahua,canalizados,1445
+2021,8,Chihuahua,presentados,201
+2021,8,Ciudad de México,canalizados,290
+2021,8,Ciudad de México,presentados,706
+2021,8,Coahuila,canalizados,195
+2021,8,Coahuila,presentados,1105
+2021,8,Colima,canalizados,0
+2021,8,Colima,presentados,0
+2021,8,Durango,canalizados,88
+2021,8,Durango,presentados,121
+2021,8,Guanajuato,canalizados,0
+2021,8,Guanajuato,presentados,132
+2021,8,Guerrero,canalizados,32
+2021,8,Guerrero,presentados,20
+2021,8,Hidalgo,canalizados,205
+2021,8,Hidalgo,presentados,387
+2021,8,Jalisco,canalizados,19
+2021,8,Jalisco,presentados,28
+2021,8,Michoacán,canalizados,5
+2021,8,Michoacán,presentados,17
+2021,8,Morelos,canalizados,0
+2021,8,Morelos,presentados,6
+2021,8,México,canalizados,192
+2021,8,México,presentados,348
+2021,8,Nayarit,canalizados,17
+2021,8,Nayarit,presentados,58
+2021,8,Nuevo León,canalizados,728
+2021,8,Nuevo León,presentados,1016
+2021,8,Oaxaca,canalizados,286
+2021,8,Oaxaca,presentados,659
+2021,8,Puebla,canalizados,449
+2021,8,Puebla,presentados,713
+2021,8,Querétaro,canalizados,133
+2021,8,Querétaro,presentados,118
+2021,8,Quintana Roo,canalizados,60
+2021,8,Quintana Roo,presentados,197
+2021,8,San Luis Potosí,canalizados,1332
+2021,8,San Luis Potosí,presentados,679
+2021,8,Sinaloa,canalizados,51
+2021,8,Sinaloa,presentados,141
+2021,8,Sonora,canalizados,329
+2021,8,Sonora,presentados,1337
+2021,8,Tabasco,canalizados,7859
+2021,8,Tabasco,presentados,784
+2021,8,Tamaulipas,canalizados,336
+2021,8,Tamaulipas,presentados,1849
+2021,8,Tlaxcala,canalizados,331
+2021,8,Tlaxcala,presentados,554
+2021,8,Veracruz,canalizados,1535
+2021,8,Veracruz,presentados,2074
+2021,8,Yucatán,canalizados,1
+2021,8,Yucatán,presentados,40
+2021,8,Zacatecas,canalizados,390
+2021,8,Zacatecas,presentados,239
+2021,9,Aguascalientes,canalizados,209
+2021,9,Aguascalientes,presentados,163
+2021,9,Baja California,canalizados,3639
+2021,9,Baja California,presentados,437
+2021,9,Baja California Sur,canalizados,0
+2021,9,Baja California Sur,presentados,15
+2021,9,Campeche,canalizados,0
+2021,9,Campeche,presentados,13
+2021,9,Chiapas,canalizados,3117
+2021,9,Chiapas,presentados,7212
+2021,9,Chihuahua,canalizados,639
+2021,9,Chihuahua,presentados,490
+2021,9,Ciudad de México,canalizados,350
+2021,9,Ciudad de México,presentados,738
+2021,9,Coahuila,canalizados,494
+2021,9,Coahuila,presentados,1406
+2021,9,Colima,canalizados,0
+2021,9,Colima,presentados,0
+2021,9,Durango,canalizados,38
+2021,9,Durango,presentados,112
+2021,9,Guanajuato,canalizados,0
+2021,9,Guanajuato,presentados,158
+2021,9,Guerrero,canalizados,4
+2021,9,Guerrero,presentados,37
+2021,9,Hidalgo,canalizados,89
+2021,9,Hidalgo,presentados,247
+2021,9,Jalisco,canalizados,3
+2021,9,Jalisco,presentados,53
+2021,9,Michoacán,canalizados,1
+2021,9,Michoacán,presentados,1
+2021,9,Morelos,canalizados,4
+2021,9,Morelos,presentados,1
+2021,9,México,canalizados,132
+2021,9,México,presentados,318
+2021,9,Nayarit,canalizados,2
+2021,9,Nayarit,presentados,15
+2021,9,Nuevo León,canalizados,1049
+2021,9,Nuevo León,presentados,1057
+2021,9,Oaxaca,canalizados,115
+2021,9,Oaxaca,presentados,492
+2021,9,Puebla,canalizados,156
+2021,9,Puebla,presentados,573
+2021,9,Querétaro,canalizados,84
+2021,9,Querétaro,presentados,127
+2021,9,Quintana Roo,canalizados,34
+2021,9,Quintana Roo,presentados,174
+2021,9,San Luis Potosí,canalizados,899
+2021,9,San Luis Potosí,presentados,427
+2021,9,Sinaloa,canalizados,21
+2021,9,Sinaloa,presentados,233
+2021,9,Sonora,canalizados,1091
+2021,9,Sonora,presentados,1943
+2021,9,Tabasco,canalizados,4499
+2021,9,Tabasco,presentados,5677
+2021,9,Tamaulipas,canalizados,1405
+2021,9,Tamaulipas,presentados,1326
+2021,9,Tlaxcala,canalizados,425
+2021,9,Tlaxcala,presentados,647
+2021,9,Veracruz,canalizados,2023
+2021,9,Veracruz,presentados,1699
+2021,9,Yucatán,canalizados,7
+2021,9,Yucatán,presentados,60
+2021,9,Zacatecas,canalizados,162
+2021,9,Zacatecas,presentados,175
+2021,10,Aguascalientes,canalizados,6
+2021,10,Aguascalientes,presentados,19
+2021,10,Baja California,canalizados,5407
+2021,10,Baja California,presentados,753
+2021,10,Baja California Sur,canalizados,0
+2021,10,Baja California Sur,presentados,6
+2021,10,Campeche,canalizados,1
+2021,10,Campeche,presentados,23
+2021,10,Chiapas,canalizados,3085
+2021,10,Chiapas,presentados,5867
+2021,10,Chihuahua,canalizados,987
+2021,10,Chihuahua,presentados,697
+2021,10,Ciudad de México,canalizados,244
+2021,10,Ciudad de México,presentados,554
+2021,10,Coahuila,canalizados,847
+2021,10,Coahuila,presentados,1623
+2021,10,Colima,canalizados,0
+2021,10,Colima,presentados,2
+2021,10,Durango,canalizados,65
+2021,10,Durango,presentados,84
+2021,10,Guanajuato,canalizados,16
+2021,10,Guanajuato,presentados,156
+2021,10,Guerrero,canalizados,26
+2021,10,Guerrero,presentados,96
+2021,10,Hidalgo,canalizados,9
+2021,10,Hidalgo,presentados,111
+2021,10,Jalisco,canalizados,9
+2021,10,Jalisco,presentados,55
+2021,10,Michoacán,canalizados,3
+2021,10,Michoacán,presentados,2
+2021,10,Morelos,canalizados,2
+2021,10,Morelos,presentados,3
+2021,10,México,canalizados,103
+2021,10,México,presentados,276
+2021,10,Nayarit,canalizados,11
+2021,10,Nayarit,presentados,56
+2021,10,Nuevo León,canalizados,946
+2021,10,Nuevo León,presentados,717
+2021,10,Oaxaca,canalizados,234
+2021,10,Oaxaca,presentados,842
+2021,10,Puebla,canalizados,128
+2021,10,Puebla,presentados,200
+2021,10,Querétaro,canalizados,75
+2021,10,Querétaro,presentados,153
+2021,10,Quintana Roo,canalizados,17
+2021,10,Quintana Roo,presentados,199
+2021,10,San Luis Potosí,canalizados,423
+2021,10,San Luis Potosí,presentados,385
+2021,10,Sinaloa,canalizados,78
+2021,10,Sinaloa,presentados,180
+2021,10,Sonora,canalizados,848
+2021,10,Sonora,presentados,1485
+2021,10,Tabasco,canalizados,4929
+2021,10,Tabasco,presentados,3000
+2021,10,Tamaulipas,canalizados,1604
+2021,10,Tamaulipas,presentados,875
+2021,10,Tlaxcala,canalizados,192
+2021,10,Tlaxcala,presentados,337
+2021,10,Veracruz,canalizados,970
+2021,10,Veracruz,presentados,1398
+2021,10,Yucatán,canalizados,7
+2021,10,Yucatán,presentados,95
+2021,10,Zacatecas,canalizados,71
+2021,10,Zacatecas,presentados,139
+2021,11,Aguascalientes,canalizados,27
+2021,11,Aguascalientes,presentados,52
+2021,11,Baja California,canalizados,4804
+2021,11,Baja California,presentados,602
+2021,11,Baja California Sur,canalizados,0
+2021,11,Baja California Sur,presentados,37
+2021,11,Campeche,canalizados,3
+2021,11,Campeche,presentados,28
+2021,11,Chiapas,canalizados,1361
+2021,11,Chiapas,presentados,3124
+2021,11,Chihuahua,canalizados,692
+2021,11,Chihuahua,presentados,554
+2021,11,Ciudad de México,canalizados,219
+2021,11,Ciudad de México,presentados,256
+2021,11,Coahuila,canalizados,534
+2021,11,Coahuila,presentados,2827
+2021,11,Colima,canalizados,0
+2021,11,Colima,presentados,0
+2021,11,Durango,canalizados,39
+2021,11,Durango,presentados,85
+2021,11,Guanajuato,canalizados,33
+2021,11,Guanajuato,presentados,194
+2021,11,Guerrero,canalizados,6
+2021,11,Guerrero,presentados,19
+2021,11,Hidalgo,canalizados,15
+2021,11,Hidalgo,presentados,107
+2021,11,Jalisco,canalizados,7
+2021,11,Jalisco,presentados,88
+2021,11,Michoacán,canalizados,0
+2021,11,Michoacán,presentados,2
+2021,11,Morelos,canalizados,0
+2021,11,Morelos,presentados,0
+2021,11,México,canalizados,41
+2021,11,México,presentados,128
+2021,11,Nayarit,canalizados,3
+2021,11,Nayarit,presentados,26
+2021,11,Nuevo León,canalizados,746
+2021,11,Nuevo León,presentados,1212
+2021,11,Oaxaca,canalizados,180
+2021,11,Oaxaca,presentados,711
+2021,11,Puebla,canalizados,78
+2021,11,Puebla,presentados,305
+2021,11,Querétaro,canalizados,23
+2021,11,Querétaro,presentados,46
+2021,11,Quintana Roo,canalizados,10
+2021,11,Quintana Roo,presentados,171
+2021,11,San Luis Potosí,canalizados,293
+2021,11,San Luis Potosí,presentados,251
+2021,11,Sinaloa,canalizados,32
+2021,11,Sinaloa,presentados,89
+2021,11,Sonora,canalizados,335
+2021,11,Sonora,presentados,2029
+2021,11,Tabasco,canalizados,578
+2021,11,Tabasco,presentados,1202
+2021,11,Tamaulipas,canalizados,293
+2021,11,Tamaulipas,presentados,1626
+2021,11,Tlaxcala,canalizados,126
+2021,11,Tlaxcala,presentados,253
+2021,11,Veracruz,canalizados,1011
+2021,11,Veracruz,presentados,1880
+2021,11,Yucatán,canalizados,4
+2021,11,Yucatán,presentados,75
+2021,11,Zacatecas,canalizados,71
+2021,11,Zacatecas,presentados,96
+2021,12,Aguascalientes,canalizados,1
+2021,12,Aguascalientes,presentados,14
+2021,12,Baja California,canalizados,3877
+2021,12,Baja California,presentados,644
+2021,12,Baja California Sur,canalizados,0
+2021,12,Baja California Sur,presentados,9
+2021,12,Campeche,canalizados,1
+2021,12,Campeche,presentados,1
+2021,12,Chiapas,canalizados,1400
+2021,12,Chiapas,presentados,3129
+2021,12,Chihuahua,canalizados,48
+2021,12,Chihuahua,presentados,507
+2021,12,Ciudad de México,canalizados,109
+2021,12,Ciudad de México,presentados,311
+2021,12,Coahuila,canalizados,311
+2021,12,Coahuila,presentados,1690
+2021,12,Colima,canalizados,0
+2021,12,Colima,presentados,0
+2021,12,Durango,canalizados,1
+2021,12,Durango,presentados,0
+2021,12,Guanajuato,canalizados,2
+2021,12,Guanajuato,presentados,4
+2021,12,Guerrero,canalizados,0
+2021,12,Guerrero,presentados,0
+2021,12,Hidalgo,canalizados,2
+2021,12,Hidalgo,presentados,13
+2021,12,Jalisco,canalizados,22
+2021,12,Jalisco,presentados,22
+2021,12,Michoacán,canalizados,0
+2021,12,Michoacán,presentados,2
+2021,12,Morelos,canalizados,0
+2021,12,Morelos,presentados,0
+2021,12,México,canalizados,1
+2021,12,México,presentados,12
+2021,12,Nayarit,canalizados,1
+2021,12,Nayarit,presentados,0
+2021,12,Nuevo León,canalizados,360
+2021,12,Nuevo León,presentados,774
+2021,12,Oaxaca,canalizados,40
+2021,12,Oaxaca,presentados,399
+2021,12,Puebla,canalizados,34
+2021,12,Puebla,presentados,55
+2021,12,Querétaro,canalizados,31
+2021,12,Querétaro,presentados,42
+2021,12,Quintana Roo,canalizados,0
+2021,12,Quintana Roo,presentados,12
+2021,12,San Luis Potosí,canalizados,2
+2021,12,San Luis Potosí,presentados,149
+2021,12,Sinaloa,canalizados,0
+2021,12,Sinaloa,presentados,0
+2021,12,Sonora,canalizados,256
+2021,12,Sonora,presentados,946
+2021,12,Tabasco,canalizados,353
+2021,12,Tabasco,presentados,493
+2021,12,Tamaulipas,canalizados,482
+2021,12,Tamaulipas,presentados,719
+2021,12,Tlaxcala,canalizados,83
+2021,12,Tlaxcala,presentados,290
+2021,12,Veracruz,canalizados,197
+2021,12,Veracruz,presentados,414
+2021,12,Yucatán,canalizados,2
+2021,12,Yucatán,presentados,7
+2021,12,Zacatecas,canalizados,2
+2021,12,Zacatecas,presentados,30
+2022,1,Aguascalientes,canalizados,12
+2022,1,Aguascalientes,presentados,27
+2022,1,Baja California,canalizados,0
+2022,1,Baja California,presentados,803
+2022,1,Baja California Sur,canalizados,1
+2022,1,Baja California Sur,presentados,6
+2022,1,Campeche,canalizados,0
+2022,1,Campeche,presentados,52
+2022,1,Chiapas,canalizados,2337
+2022,1,Chiapas,presentados,6582
+2022,1,Chihuahua,canalizados,61
+2022,1,Chihuahua,presentados,474
+2022,1,Ciudad de México,canalizados,20
+2022,1,Ciudad de México,presentados,116
+2022,1,Coahuila,canalizados,229
+2022,1,Coahuila,presentados,1540
+2022,1,Colima,canalizados,0
+2022,1,Colima,presentados,0
+2022,1,Durango,canalizados,16
+2022,1,Durango,presentados,36
+2022,1,Guanajuato,canalizados,0
+2022,1,Guanajuato,presentados,67
+2022,1,Guerrero,canalizados,4
+2022,1,Guerrero,presentados,22
+2022,1,Hidalgo,canalizados,12
+2022,1,Hidalgo,presentados,144
+2022,1,Jalisco,canalizados,7
+2022,1,Jalisco,presentados,161
+2022,1,Michoacán,canalizados,5
+2022,1,Michoacán,presentados,8
+2022,1,Morelos,canalizados,2
+2022,1,Morelos,presentados,4
+2022,1,México,canalizados,134
+2022,1,México,presentados,420
+2022,1,Nayarit,canalizados,9
+2022,1,Nayarit,presentados,19
+2022,1,Nuevo León,canalizados,780
+2022,1,Nuevo León,presentados,1142
+2022,1,Oaxaca,canalizados,148
+2022,1,Oaxaca,presentados,900
+2022,1,Puebla,canalizados,59
+2022,1,Puebla,presentados,169
+2022,1,Querétaro,canalizados,0
+2022,1,Querétaro,presentados,11
+2022,1,Quintana Roo,canalizados,8
+2022,1,Quintana Roo,presentados,106
+2022,1,San Luis Potosí,canalizados,159
+2022,1,San Luis Potosí,presentados,294
+2022,1,Sinaloa,canalizados,20
+2022,1,Sinaloa,presentados,67
+2022,1,Sonora,canalizados,140
+2022,1,Sonora,presentados,712
+2022,1,Tabasco,canalizados,454
+2022,1,Tabasco,presentados,1222
+2022,1,Tamaulipas,canalizados,23
+2022,1,Tamaulipas,presentados,530
+2022,1,Tlaxcala,canalizados,41
+2022,1,Tlaxcala,presentados,267
+2022,1,Veracruz,canalizados,714
+2022,1,Veracruz,presentados,1732
+2022,1,Yucatán,canalizados,8
+2022,1,Yucatán,presentados,31
+2022,1,Zacatecas,canalizados,72
+2022,1,Zacatecas,presentados,134
+2022,2,Aguascalientes,canalizados,6
+2022,2,Aguascalientes,presentados,64
+2022,2,Baja California,canalizados,1660
+2022,2,Baja California,presentados,1547
+2022,2,Baja California Sur,canalizados,0
+2022,2,Baja California Sur,presentados,11
+2022,2,Campeche,canalizados,13
+2022,2,Campeche,presentados,49
+2022,2,Chiapas,canalizados,2118
+2022,2,Chiapas,presentados,5326
+2022,2,Chihuahua,canalizados,65
+2022,2,Chihuahua,presentados,417
+2022,2,Ciudad de México,canalizados,124
+2022,2,Ciudad de México,presentados,590
+2022,2,Coahuila,canalizados,92
+2022,2,Coahuila,presentados,1495
+2022,2,Colima,canalizados,0
+2022,2,Colima,presentados,0
+2022,2,Durango,canalizados,9
+2022,2,Durango,presentados,42
+2022,2,Guanajuato,canalizados,0
+2022,2,Guanajuato,presentados,105
+2022,2,Guerrero,canalizados,5
+2022,2,Guerrero,presentados,15
+2022,2,Hidalgo,canalizados,17
+2022,2,Hidalgo,presentados,242
+2022,2,Jalisco,canalizados,0
+2022,2,Jalisco,presentados,131
+2022,2,Michoacán,canalizados,0
+2022,2,Michoacán,presentados,4
+2022,2,Morelos,canalizados,0
+2022,2,Morelos,presentados,6
+2022,2,México,canalizados,21
+2022,2,México,presentados,43
+2022,2,Nayarit,canalizados,16
+2022,2,Nayarit,presentados,36
+2022,2,Nuevo León,canalizados,131
+2022,2,Nuevo León,presentados,1005
+2022,2,Oaxaca,canalizados,95
+2022,2,Oaxaca,presentados,515
+2022,2,Puebla,canalizados,201
+2022,2,Puebla,presentados,373
+2022,2,Querétaro,canalizados,7
+2022,2,Querétaro,presentados,36
+2022,2,Quintana Roo,canalizados,18
+2022,2,Quintana Roo,presentados,291
+2022,2,San Luis Potosí,canalizados,136
+2022,2,San Luis Potosí,presentados,313
+2022,2,Sinaloa,canalizados,34
+2022,2,Sinaloa,presentados,145
+2022,2,Sonora,canalizados,192
+2022,2,Sonora,presentados,1259
+2022,2,Tabasco,canalizados,470
+2022,2,Tabasco,presentados,1024
+2022,2,Tamaulipas,canalizados,39
+2022,2,Tamaulipas,presentados,941
+2022,2,Tlaxcala,canalizados,51
+2022,2,Tlaxcala,presentados,302
+2022,2,Veracruz,canalizados,458
+2022,2,Veracruz,presentados,1686
+2022,2,Yucatán,canalizados,13
+2022,2,Yucatán,presentados,61
+2022,2,Zacatecas,canalizados,30
+2022,2,Zacatecas,presentados,172
+2022,3,Aguascalientes,canalizados,5
+2022,3,Aguascalientes,presentados,16
+2022,3,Baja California,canalizados,2428
+2022,3,Baja California,presentados,2160
+2022,3,Baja California Sur,canalizados,1
+2022,3,Baja California Sur,presentados,19
+2022,3,Campeche,canalizados,24
+2022,3,Campeche,presentados,58
+2022,3,Chiapas,canalizados,1443
+2022,3,Chiapas,presentados,6487
+2022,3,Chihuahua,canalizados,172
+2022,3,Chihuahua,presentados,928
+2022,3,Ciudad de México,canalizados,315
+2022,3,Ciudad de México,presentados,507
+2022,3,Coahuila,canalizados,378
+2022,3,Coahuila,presentados,2552
+2022,3,Colima,canalizados,0
+2022,3,Colima,presentados,0
+2022,3,Durango,canalizados,13
+2022,3,Durango,presentados,43
+2022,3,Guanajuato,canalizados,19
+2022,3,Guanajuato,presentados,132
+2022,3,Guerrero,canalizados,8
+2022,3,Guerrero,presentados,4
+2022,3,Hidalgo,canalizados,57
+2022,3,Hidalgo,presentados,244
+2022,3,Jalisco,canalizados,0
+2022,3,Jalisco,presentados,235
+2022,3,Michoacán,canalizados,9
+2022,3,Michoacán,presentados,8
+2022,3,Morelos,canalizados,0
+2022,3,Morelos,presentados,12
+2022,3,México,canalizados,123
+2022,3,México,presentados,216
+2022,3,Nayarit,canalizados,6
+2022,3,Nayarit,presentados,39
+2022,3,Nuevo León,canalizados,546
+2022,3,Nuevo León,presentados,1337
+2022,3,Oaxaca,canalizados,117
+2022,3,Oaxaca,presentados,874
+2022,3,Puebla,canalizados,73
+2022,3,Puebla,presentados,360
+2022,3,Querétaro,canalizados,0
+2022,3,Querétaro,presentados,40
+2022,3,Quintana Roo,canalizados,35
+2022,3,Quintana Roo,presentados,187
+2022,3,San Luis Potosí,canalizados,162
+2022,3,San Luis Potosí,presentados,357
+2022,3,Sinaloa,canalizados,64
+2022,3,Sinaloa,presentados,182
+2022,3,Sonora,canalizados,239
+2022,3,Sonora,presentados,1287
+2022,3,Tabasco,canalizados,589
+2022,3,Tabasco,presentados,1207
+2022,3,Tamaulipas,canalizados,80
+2022,3,Tamaulipas,presentados,1476
+2022,3,Tlaxcala,canalizados,53
+2022,3,Tlaxcala,presentados,274
+2022,3,Veracruz,canalizados,549
+2022,3,Veracruz,presentados,1650
+2022,3,Yucatán,canalizados,15
+2022,3,Yucatán,presentados,73
+2022,3,Zacatecas,canalizados,54
+2022,3,Zacatecas,presentados,258
+2022,4,Aguascalientes,canalizados,12
+2022,4,Aguascalientes,presentados,70
+2022,4,Baja California,canalizados,1881
+2022,4,Baja California,presentados,1872
+2022,4,Baja California Sur,canalizados,0
+2022,4,Baja California Sur,presentados,15
+2022,4,Campeche,canalizados,44
+2022,4,Campeche,presentados,18
+2022,4,Chiapas,canalizados,2357
+2022,4,Chiapas,presentados,5655
+2022,4,Chihuahua,canalizados,164
+2022,4,Chihuahua,presentados,641
+2022,4,Ciudad de México,canalizados,158
+2022,4,Ciudad de México,presentados,607
+2022,4,Coahuila,canalizados,290
+2022,4,Coahuila,presentados,2693
+2022,4,Colima,canalizados,0
+2022,4,Colima,presentados,1
+2022,4,Durango,canalizados,19
+2022,4,Durango,presentados,57
+2022,4,Guanajuato,canalizados,1
+2022,4,Guanajuato,presentados,95
+2022,4,Guerrero,canalizados,10
+2022,4,Guerrero,presentados,61
+2022,4,Hidalgo,canalizados,26
+2022,4,Hidalgo,presentados,71
+2022,4,Jalisco,canalizados,0
+2022,4,Jalisco,presentados,217
+2022,4,Michoacán,canalizados,3
+2022,4,Michoacán,presentados,0
+2022,4,Morelos,canalizados,0
+2022,4,Morelos,presentados,3
+2022,4,México,canalizados,57
+2022,4,México,presentados,358
+2022,4,Nayarit,canalizados,1
+2022,4,Nayarit,presentados,46
+2022,4,Nuevo León,canalizados,591
+2022,4,Nuevo León,presentados,1125
+2022,4,Oaxaca,canalizados,123
+2022,4,Oaxaca,presentados,736
+2022,4,Puebla,canalizados,358
+2022,4,Puebla,presentados,239
+2022,4,Querétaro,canalizados,0
+2022,4,Querétaro,presentados,20
+2022,4,Quintana Roo,canalizados,23
+2022,4,Quintana Roo,presentados,126
+2022,4,San Luis Potosí,canalizados,1
+2022,4,San Luis Potosí,presentados,437
+2022,4,Sinaloa,canalizados,75
+2022,4,Sinaloa,presentados,139
+2022,4,Sonora,canalizados,255
+2022,4,Sonora,presentados,856
+2022,4,Tabasco,canalizados,523
+2022,4,Tabasco,presentados,2482
+2022,4,Tamaulipas,canalizados,47
+2022,4,Tamaulipas,presentados,1811
+2022,4,Tlaxcala,canalizados,37
+2022,4,Tlaxcala,presentados,194
+2022,4,Veracruz,canalizados,778
+2022,4,Veracruz,presentados,2529
+2022,4,Yucatán,canalizados,13
+2022,4,Yucatán,presentados,90
+2022,4,Zacatecas,canalizados,6
+2022,4,Zacatecas,presentados,127
+2022,5,Aguascalientes,canalizados,23
+2022,5,Aguascalientes,presentados,92
+2022,5,Baja California,canalizados,2959
+2022,5,Baja California,presentados,1968
+2022,5,Baja California Sur,canalizados,0
+2022,5,Baja California Sur,presentados,22
+2022,5,Campeche,canalizados,39
+2022,5,Campeche,presentados,61
+2022,5,Chiapas,canalizados,2506
+2022,5,Chiapas,presentados,5077
+2022,5,Chihuahua,canalizados,145
+2022,5,Chihuahua,presentados,757
+2022,5,Ciudad de México,canalizados,92
+2022,5,Ciudad de México,presentados,371
+2022,5,Coahuila,canalizados,188
+2022,5,Coahuila,presentados,1557
+2022,5,Colima,canalizados,0
+2022,5,Colima,presentados,1
+2022,5,Durango,canalizados,36
+2022,5,Durango,presentados,99
+2022,5,Guanajuato,canalizados,42
+2022,5,Guanajuato,presentados,39
+2022,5,Guerrero,canalizados,13
+2022,5,Guerrero,presentados,28
+2022,5,Hidalgo,canalizados,2
+2022,5,Hidalgo,presentados,58
+2022,5,Jalisco,canalizados,0
+2022,5,Jalisco,presentados,180
+2022,5,Michoacán,canalizados,1
+2022,5,Michoacán,presentados,22
+2022,5,Morelos,canalizados,0
+2022,5,Morelos,presentados,7
+2022,5,México,canalizados,96
+2022,5,México,presentados,221
+2022,5,Nayarit,canalizados,23
+2022,5,Nayarit,presentados,49
+2022,5,Nuevo León,canalizados,580
+2022,5,Nuevo León,presentados,1109
+2022,5,Oaxaca,canalizados,170
+2022,5,Oaxaca,presentados,803
+2022,5,Puebla,canalizados,217
+2022,5,Puebla,presentados,146
+2022,5,Querétaro,canalizados,6
+2022,5,Querétaro,presentados,131
+2022,5,Quintana Roo,canalizados,9
+2022,5,Quintana Roo,presentados,96
+2022,5,San Luis Potosí,canalizados,349
+2022,5,San Luis Potosí,presentados,445
+2022,5,Sinaloa,canalizados,28
+2022,5,Sinaloa,presentados,115
+2022,5,Sonora,canalizados,237
+2022,5,Sonora,presentados,1706
+2022,5,Tabasco,canalizados,603
+2022,5,Tabasco,presentados,3051
+2022,5,Tamaulipas,canalizados,54
+2022,5,Tamaulipas,presentados,1931
+2022,5,Tlaxcala,canalizados,308
+2022,5,Tlaxcala,presentados,301
+2022,5,Veracruz,canalizados,955
+2022,5,Veracruz,presentados,2590
+2022,5,Yucatán,canalizados,9
+2022,5,Yucatán,presentados,108
+2022,5,Zacatecas,canalizados,42
+2022,5,Zacatecas,presentados,294
+2022,6,Aguascalientes,canalizados,0
+2022,6,Aguascalientes,presentados,5
+2022,6,Baja California,canalizados,2530
+2022,6,Baja California,presentados,2104
+2022,6,Baja California Sur,canalizados,0
+2022,6,Baja California Sur,presentados,4
+2022,6,Campeche,canalizados,0
+2022,6,Campeche,presentados,1
+2022,6,Chiapas,canalizados,3230
+2022,6,Chiapas,presentados,5564
+2022,6,Chihuahua,canalizados,180
+2022,6,Chihuahua,presentados,817
+2022,6,Ciudad de México,canalizados,75
+2022,6,Ciudad de México,presentados,279
+2022,6,Coahuila,canalizados,240
+2022,6,Coahuila,presentados,1276
+2022,6,Colima,canalizados,0
+2022,6,Colima,presentados,0
+2022,6,Durango,canalizados,40
+2022,6,Durango,presentados,109
+2022,6,Guanajuato,canalizados,3
+2022,6,Guanajuato,presentados,44
+2022,6,Guerrero,canalizados,2
+2022,6,Guerrero,presentados,8
+2022,6,Hidalgo,canalizados,3
+2022,6,Hidalgo,presentados,101
+2022,6,Jalisco,canalizados,0
+2022,6,Jalisco,presentados,121
+2022,6,Michoacán,canalizados,50
+2022,6,Michoacán,presentados,31
+2022,6,Morelos,canalizados,0
+2022,6,Morelos,presentados,3
+2022,6,México,canalizados,18
+2022,6,México,presentados,78
+2022,6,Nayarit,canalizados,12
+2022,6,Nayarit,presentados,6
+2022,6,Nuevo León,canalizados,792
+2022,6,Nuevo León,presentados,1028
+2022,6,Oaxaca,canalizados,332
+2022,6,Oaxaca,presentados,853
+2022,6,Puebla,canalizados,67
+2022,6,Puebla,presentados,188
+2022,6,Querétaro,canalizados,37
+2022,6,Querétaro,presentados,63
+2022,6,Quintana Roo,canalizados,4
+2022,6,Quintana Roo,presentados,130
+2022,6,San Luis Potosí,canalizados,160
+2022,6,San Luis Potosí,presentados,334
+2022,6,Sinaloa,canalizados,34
+2022,6,Sinaloa,presentados,35
+2022,6,Sonora,canalizados,939
+2022,6,Sonora,presentados,1760
+2022,6,Tabasco,canalizados,709
+2022,6,Tabasco,presentados,2431
+2022,6,Tamaulipas,canalizados,258
+2022,6,Tamaulipas,presentados,395
+2022,6,Tlaxcala,canalizados,34
+2022,6,Tlaxcala,presentados,217
+2022,6,Veracruz,canalizados,207
+2022,6,Veracruz,presentados,2050
+2022,6,Yucatán,canalizados,19
+2022,6,Yucatán,presentados,39
+2022,6,Zacatecas,canalizados,16
+2022,6,Zacatecas,presentados,134
+2022,7,Aguascalientes,canalizados,6
+2022,7,Aguascalientes,presentados,47
+2022,7,Baja California,canalizados,2103
+2022,7,Baja California,presentados,1637
+2022,7,Baja California Sur,canalizados,0
+2022,7,Baja California Sur,presentados,2
+2022,7,Campeche,canalizados,12
+2022,7,Campeche,presentados,9
+2022,7,Chiapas,canalizados,3497
+2022,7,Chiapas,presentados,6812
+2022,7,Chihuahua,canalizados,165
+2022,7,Chihuahua,presentados,579
+2022,7,Ciudad de México,canalizados,84
+2022,7,Ciudad de México,presentados,346
+2022,7,Coahuila,canalizados,637
+2022,7,Coahuila,presentados,2751
+2022,7,Colima,canalizados,0
+2022,7,Colima,presentados,0
+2022,7,Durango,canalizados,36
+2022,7,Durango,presentados,99
+2022,7,Guanajuato,canalizados,6
+2022,7,Guanajuato,presentados,59
+2022,7,Guerrero,canalizados,0
+2022,7,Guerrero,presentados,6
+2022,7,Hidalgo,canalizados,4
+2022,7,Hidalgo,presentados,57
+2022,7,Jalisco,canalizados,0
+2022,7,Jalisco,presentados,89
+2022,7,Michoacán,canalizados,1
+2022,7,Michoacán,presentados,0
+2022,7,Morelos,canalizados,0
+2022,7,Morelos,presentados,13
+2022,7,México,canalizados,92
+2022,7,México,presentados,189
+2022,7,Nayarit,canalizados,3
+2022,7,Nayarit,presentados,0
+2022,7,Nuevo León,canalizados,400
+2022,7,Nuevo León,presentados,685
+2022,7,Oaxaca,canalizados,173
+2022,7,Oaxaca,presentados,784
+2022,7,Puebla,canalizados,173
+2022,7,Puebla,presentados,299
+2022,7,Querétaro,canalizados,40
+2022,7,Querétaro,presentados,48
+2022,7,Quintana Roo,canalizados,24
+2022,7,Quintana Roo,presentados,143
+2022,7,San Luis Potosí,canalizados,80
+2022,7,San Luis Potosí,presentados,311
+2022,7,Sinaloa,canalizados,27
+2022,7,Sinaloa,presentados,20
+2022,7,Sonora,canalizados,838
+2022,7,Sonora,presentados,1766
+2022,7,Tabasco,canalizados,654
+2022,7,Tabasco,presentados,2761
+2022,7,Tamaulipas,canalizados,51
+2022,7,Tamaulipas,presentados,1850
+2022,7,Tlaxcala,canalizados,35
+2022,7,Tlaxcala,presentados,172
+2022,7,Veracruz,canalizados,896
+2022,7,Veracruz,presentados,1814
+2022,7,Yucatán,canalizados,14
+2022,7,Yucatán,presentados,70
+2022,7,Zacatecas,canalizados,1
+2022,7,Zacatecas,presentados,49
+2022,8,Aguascalientes,canalizados,0
+2022,8,Aguascalientes,presentados,52
+2022,8,Baja California,canalizados,2366
+2022,8,Baja California,presentados,1803
+2022,8,Baja California Sur,canalizados,0
+2022,8,Baja California Sur,presentados,0
+2022,8,Campeche,canalizados,64
+2022,8,Campeche,presentados,63
+2022,8,Chiapas,canalizados,5553
+2022,8,Chiapas,presentados,14036
+2022,8,Chihuahua,canalizados,167
+2022,8,Chihuahua,presentados,629
+2022,8,Ciudad de México,canalizados,3
+2022,8,Ciudad de México,presentados,436
+2022,8,Coahuila,canalizados,915
+2022,8,Coahuila,presentados,2800
+2022,8,Colima,canalizados,0
+2022,8,Colima,presentados,0
+2022,8,Durango,canalizados,22
+2022,8,Durango,presentados,53
+2022,8,Guanajuato,canalizados,2
+2022,8,Guanajuato,presentados,61
+2022,8,Guerrero,canalizados,2
+2022,8,Guerrero,presentados,5
+2022,8,Hidalgo,canalizados,1
+2022,8,Hidalgo,presentados,9
+2022,8,Jalisco,canalizados,0
+2022,8,Jalisco,presentados,135
+2022,8,Michoacán,canalizados,0
+2022,8,Michoacán,presentados,8
+2022,8,Morelos,canalizados,0
+2022,8,Morelos,presentados,4
+2022,8,México,canalizados,21
+2022,8,México,presentados,105
+2022,8,Nayarit,canalizados,4
+2022,8,Nayarit,presentados,4
+2022,8,Nuevo León,canalizados,309
+2022,8,Nuevo León,presentados,567
+2022,8,Oaxaca,canalizados,115
+2022,8,Oaxaca,presentados,310
+2022,8,Puebla,canalizados,433
+2022,8,Puebla,presentados,1058
+2022,8,Querétaro,canalizados,13
+2022,8,Querétaro,presentados,31
+2022,8,Quintana Roo,canalizados,1
+2022,8,Quintana Roo,presentados,114
+2022,8,San Luis Potosí,canalizados,96
+2022,8,San Luis Potosí,presentados,313
+2022,8,Sinaloa,canalizados,22
+2022,8,Sinaloa,presentados,42
+2022,8,Sonora,canalizados,471
+2022,8,Sonora,presentados,1459
+2022,8,Tabasco,canalizados,612
+2022,8,Tabasco,presentados,2195
+2022,8,Tamaulipas,canalizados,24
+2022,8,Tamaulipas,presentados,1515
+2022,8,Tlaxcala,canalizados,34
+2022,8,Tlaxcala,presentados,206
+2022,8,Veracruz,canalizados,873
+2022,8,Veracruz,presentados,1842
+2022,8,Yucatán,canalizados,35
+2022,8,Yucatán,presentados,45
+2022,8,Zacatecas,canalizados,51
+2022,8,Zacatecas,presentados,158
+2022,9,Aguascalientes,canalizados,20
+2022,9,Aguascalientes,presentados,87
+2022,9,Baja California,canalizados,2395
+2022,9,Baja California,presentados,1734
+2022,9,Baja California Sur,canalizados,8
+2022,9,Baja California Sur,presentados,6
+2022,9,Campeche,canalizados,119
+2022,9,Campeche,presentados,181
+2022,9,Chiapas,canalizados,5891
+2022,9,Chiapas,presentados,11374
+2022,9,Chihuahua,canalizados,215
+2022,9,Chihuahua,presentados,760
+2022,9,Ciudad de México,canalizados,113
+2022,9,Ciudad de México,presentados,375
+2022,9,Coahuila,canalizados,682
+2022,9,Coahuila,presentados,2367
+2022,9,Colima,canalizados,0
+2022,9,Colima,presentados,0
+2022,9,Durango,canalizados,64
+2022,9,Durango,presentados,131
+2022,9,Guanajuato,canalizados,1
+2022,9,Guanajuato,presentados,55
+2022,9,Guerrero,canalizados,2
+2022,9,Guerrero,presentados,12
+2022,9,Hidalgo,canalizados,19
+2022,9,Hidalgo,presentados,69
+2022,9,Jalisco,canalizados,0
+2022,9,Jalisco,presentados,163
+2022,9,Michoacán,canalizados,20
+2022,9,Michoacán,presentados,0
+2022,9,Morelos,canalizados,0
+2022,9,Morelos,presentados,0
+2022,9,México,canalizados,216
+2022,9,México,presentados,425
+2022,9,Nayarit,canalizados,3
+2022,9,Nayarit,presentados,7
+2022,9,Nuevo León,canalizados,608
+2022,9,Nuevo León,presentados,1128
+2022,9,Oaxaca,canalizados,106
+2022,9,Oaxaca,presentados,294
+2022,9,Puebla,canalizados,244
+2022,9,Puebla,presentados,565
+2022,9,Querétaro,canalizados,0
+2022,9,Querétaro,presentados,127
+2022,9,Quintana Roo,canalizados,27
+2022,9,Quintana Roo,presentados,131
+2022,9,San Luis Potosí,canalizados,159
+2022,9,San Luis Potosí,presentados,433
+2022,9,Sinaloa,canalizados,25
+2022,9,Sinaloa,presentados,99
+2022,9,Sonora,canalizados,458
+2022,9,Sonora,presentados,1572
+2022,9,Tabasco,canalizados,774
+2022,9,Tabasco,presentados,3166
+2022,9,Tamaulipas,canalizados,36
+2022,9,Tamaulipas,presentados,1372
+2022,9,Tlaxcala,canalizados,41
+2022,9,Tlaxcala,presentados,251
+2022,9,Veracruz,canalizados,803
+2022,9,Veracruz,presentados,3022
+2022,9,Yucatán,canalizados,4
+2022,9,Yucatán,presentados,70
+2022,9,Zacatecas,canalizados,65
+2022,9,Zacatecas,presentados,235
+2022,10,Aguascalientes,canalizados,0
+2022,10,Aguascalientes,presentados,0
+2022,10,Baja California,canalizados,1526
+2022,10,Baja California,presentados,1701
+2022,10,Baja California Sur,canalizados,1
+2022,10,Baja California Sur,presentados,3
+2022,10,Campeche,canalizados,175
+2022,10,Campeche,presentados,266
+2022,10,Chiapas,canalizados,5305
+2022,10,Chiapas,presentados,16028
+2022,10,Chihuahua,canalizados,890
+2022,10,Chihuahua,presentados,2275
+2022,10,Ciudad de México,canalizados,137
+2022,10,Ciudad de México,presentados,293
+2022,10,Coahuila,canalizados,957
+2022,10,Coahuila,presentados,2683
+2022,10,Colima,canalizados,0
+2022,10,Colima,presentados,1
+2022,10,Durango,canalizados,52
+2022,10,Durango,presentados,185
+2022,10,Guanajuato,canalizados,0
+2022,10,Guanajuato,presentados,40
+2022,10,Guerrero,canalizados,32
+2022,10,Guerrero,presentados,35
+2022,10,Hidalgo,canalizados,10
+2022,10,Hidalgo,presentados,287
+2022,10,Jalisco,canalizados,0
+2022,10,Jalisco,presentados,96
+2022,10,Michoacán,canalizados,0
+2022,10,Michoacán,presentados,1
+2022,10,Morelos,canalizados,0
+2022,10,Morelos,presentados,3
+2022,10,México,canalizados,45
+2022,10,México,presentados,608
+2022,10,Nayarit,canalizados,1
+2022,10,Nayarit,presentados,12
+2022,10,Nuevo León,canalizados,452
+2022,10,Nuevo León,presentados,826
+2022,10,Oaxaca,canalizados,528
+2022,10,Oaxaca,presentados,1561
+2022,10,Puebla,canalizados,156
+2022,10,Puebla,presentados,464
+2022,10,Querétaro,canalizados,110
+2022,10,Querétaro,presentados,243
+2022,10,Quintana Roo,canalizados,3
+2022,10,Quintana Roo,presentados,95
+2022,10,San Luis Potosí,canalizados,159
+2022,10,San Luis Potosí,presentados,258
+2022,10,Sinaloa,canalizados,33
+2022,10,Sinaloa,presentados,132
+2022,10,Sonora,canalizados,792
+2022,10,Sonora,presentados,1801
+2022,10,Tabasco,canalizados,1817
+2022,10,Tabasco,presentados,4046
+2022,10,Tamaulipas,canalizados,30
+2022,10,Tamaulipas,presentados,1669
+2022,10,Tlaxcala,canalizados,69
+2022,10,Tlaxcala,presentados,204
+2022,10,Veracruz,canalizados,653
+2022,10,Veracruz,presentados,2360
+2022,10,Yucatán,canalizados,0
+2022,10,Yucatán,presentados,65
+2022,10,Zacatecas,canalizados,15
+2022,10,Zacatecas,presentados,29
+2022,11,Aguascalientes,canalizados,0
+2022,11,Aguascalientes,presentados,0
+2022,11,Baja California,canalizados,1820
+2022,11,Baja California,presentados,1347
+2022,11,Baja California Sur,canalizados,0
+2022,11,Baja California Sur,presentados,10
+2022,11,Campeche,canalizados,19
+2022,11,Campeche,presentados,14
+2022,11,Chiapas,canalizados,5109
+2022,11,Chiapas,presentados,10209
+2022,11,Chihuahua,canalizados,762
+2022,11,Chihuahua,presentados,1274
+2022,11,Ciudad de México,canalizados,132
+2022,11,Ciudad de México,presentados,230
+2022,11,Coahuila,canalizados,1035
+2022,11,Coahuila,presentados,2944
+2022,11,Colima,canalizados,0
+2022,11,Colima,presentados,1
+2022,11,Durango,canalizados,58
+2022,11,Durango,presentados,123
+2022,11,Guanajuato,canalizados,9
+2022,11,Guanajuato,presentados,53
+2022,11,Guerrero,canalizados,7
+2022,11,Guerrero,presentados,33
+2022,11,Hidalgo,canalizados,20
+2022,11,Hidalgo,presentados,332
+2022,11,Jalisco,canalizados,0
+2022,11,Jalisco,presentados,65
+2022,11,Michoacán,canalizados,0
+2022,11,Michoacán,presentados,0
+2022,11,Morelos,canalizados,0
+2022,11,Morelos,presentados,9
+2022,11,México,canalizados,18
+2022,11,México,presentados,1349
+2022,11,Nayarit,canalizados,5
+2022,11,Nayarit,presentados,13
+2022,11,Nuevo León,canalizados,580
+2022,11,Nuevo León,presentados,1088
+2022,11,Oaxaca,canalizados,178
+2022,11,Oaxaca,presentados,722
+2022,11,Puebla,canalizados,141
+2022,11,Puebla,presentados,295
+2022,11,Querétaro,canalizados,0
+2022,11,Querétaro,presentados,794
+2022,11,Quintana Roo,canalizados,57
+2022,11,Quintana Roo,presentados,166
+2022,11,San Luis Potosí,canalizados,195
+2022,11,San Luis Potosí,presentados,334
+2022,11,Sinaloa,canalizados,49
+2022,11,Sinaloa,presentados,198
+2022,11,Sonora,canalizados,464
+2022,11,Sonora,presentados,1785
+2022,11,Tabasco,canalizados,1822
+2022,11,Tabasco,presentados,6550
+2022,11,Tamaulipas,canalizados,88
+2022,11,Tamaulipas,presentados,2234
+2022,11,Tlaxcala,canalizados,61
+2022,11,Tlaxcala,presentados,270
+2022,11,Veracruz,canalizados,879
+2022,11,Veracruz,presentados,3042
+2022,11,Yucatán,canalizados,0
+2022,11,Yucatán,presentados,31
+2022,11,Zacatecas,canalizados,8
+2022,11,Zacatecas,presentados,292
+2022,12,Aguascalientes,canalizados,0
+2022,12,Aguascalientes,presentados,0
+2022,12,Baja California,canalizados,2115
+2022,12,Baja California,presentados,1545
+2022,12,Baja California Sur,canalizados,0
+2022,12,Baja California Sur,presentados,22
+2022,12,Campeche,canalizados,17
+2022,12,Campeche,presentados,29
+2022,12,Chiapas,canalizados,9604
+2022,12,Chiapas,presentados,10348
+2022,12,Chihuahua,canalizados,508
+2022,12,Chihuahua,presentados,983
+2022,12,Ciudad de México,canalizados,119
+2022,12,Ciudad de México,presentados,191
+2022,12,Coahuila,canalizados,1182
+2022,12,Coahuila,presentados,2331
+2022,12,Colima,canalizados,0
+2022,12,Colima,presentados,1
+2022,12,Durango,canalizados,28
+2022,12,Durango,presentados,226
+2022,12,Guanajuato,canalizados,1
+2022,12,Guanajuato,presentados,52
+2022,12,Guerrero,canalizados,0
+2022,12,Guerrero,presentados,8
+2022,12,Hidalgo,canalizados,2
+2022,12,Hidalgo,presentados,138
+2022,12,Jalisco,canalizados,0
+2022,12,Jalisco,presentados,77
+2022,12,Michoacán,canalizados,1
+2022,12,Michoacán,presentados,9
+2022,12,Morelos,canalizados,0
+2022,12,Morelos,presentados,4
+2022,12,México,canalizados,78
+2022,12,México,presentados,417
+2022,12,Nayarit,canalizados,10
+2022,12,Nayarit,presentados,7
+2022,12,Nuevo León,canalizados,280
+2022,12,Nuevo León,presentados,621
+2022,12,Oaxaca,canalizados,198
+2022,12,Oaxaca,presentados,338
+2022,12,Puebla,canalizados,144
+2022,12,Puebla,presentados,295
+2022,12,Querétaro,canalizados,0
+2022,12,Querétaro,presentados,229
+2022,12,Quintana Roo,canalizados,9
+2022,12,Quintana Roo,presentados,127
+2022,12,San Luis Potosí,canalizados,251
+2022,12,San Luis Potosí,presentados,258
+2022,12,Sinaloa,canalizados,99
+2022,12,Sinaloa,presentados,139
+2022,12,Sonora,canalizados,242
+2022,12,Sonora,presentados,1885
+2022,12,Tabasco,canalizados,1210
+2022,12,Tabasco,presentados,6470
+2022,12,Tamaulipas,canalizados,63
+2022,12,Tamaulipas,presentados,1502
+2022,12,Tlaxcala,canalizados,41
+2022,12,Tlaxcala,presentados,99
+2022,12,Veracruz,canalizados,1068
+2022,12,Veracruz,presentados,2154
+2022,12,Yucatán,canalizados,8
+2022,12,Yucatán,presentados,21
+2022,12,Zacatecas,canalizados,0
+2022,12,Zacatecas,presentados,0
+2023,1,Aguascalientes,canalizados,13
+2023,1,Aguascalientes,presentados,153
+2023,1,Baja California,canalizados,577
+2023,1,Baja California,presentados,640
+2023,1,Baja California Sur,canalizados,0
+2023,1,Baja California Sur,presentados,8
+2023,1,Campeche,canalizados,5
+2023,1,Campeche,presentados,27
+2023,1,Chiapas,canalizados,6867
+2023,1,Chiapas,presentados,7900
+2023,1,Chihuahua,canalizados,737
+2023,1,Chihuahua,presentados,1988
+2023,1,Ciudad de México,canalizados,151
+2023,1,Ciudad de México,presentados,268
+2023,1,Coahuila,canalizados,740
+2023,1,Coahuila,presentados,3434
+2023,1,Colima,canalizados,0
+2023,1,Colima,presentados,1
+2023,1,Durango,canalizados,49
+2023,1,Durango,presentados,191
+2023,1,Guanajuato,canalizados,0
+2023,1,Guanajuato,presentados,26
+2023,1,Guerrero,canalizados,19
+2023,1,Guerrero,presentados,97
+2023,1,Hidalgo,canalizados,1
+2023,1,Hidalgo,presentados,131
+2023,1,Jalisco,canalizados,0
+2023,1,Jalisco,presentados,214
+2023,1,Michoacán,canalizados,1
+2023,1,Michoacán,presentados,2
+2023,1,Morelos,canalizados,0
+2023,1,Morelos,presentados,8
+2023,1,México,canalizados,159
+2023,1,México,presentados,456
+2023,1,Nayarit,canalizados,0
+2023,1,Nayarit,presentados,26
+2023,1,Nuevo León,canalizados,275
+2023,1,Nuevo León,presentados,552
+2023,1,Oaxaca,canalizados,252
+2023,1,Oaxaca,presentados,460
+2023,1,Puebla,canalizados,143
+2023,1,Puebla,presentados,411
+2023,1,Querétaro,canalizados,3
+2023,1,Querétaro,presentados,66
+2023,1,Quintana Roo,canalizados,7
+2023,1,Quintana Roo,presentados,71
+2023,1,San Luis Potosí,canalizados,0
+2023,1,San Luis Potosí,presentados,242
+2023,1,Sinaloa,canalizados,40
+2023,1,Sinaloa,presentados,76
+2023,1,Sonora,canalizados,363
+2023,1,Sonora,presentados,1385
+2023,1,Tabasco,canalizados,836
+2023,1,Tabasco,presentados,2471
+2023,1,Tamaulipas,canalizados,135
+2023,1,Tamaulipas,presentados,719
+2023,1,Tlaxcala,canalizados,190
+2023,1,Tlaxcala,presentados,863
+2023,1,Veracruz,canalizados,974
+2023,1,Veracruz,presentados,1626
+2023,1,Yucatán,canalizados,12
+2023,1,Yucatán,presentados,37
+2023,1,Zacatecas,canalizados,45
+2023,1,Zacatecas,presentados,216
+2023,2,Aguascalientes,canalizados,19
+2023,2,Aguascalientes,presentados,155
+2023,2,Baja California,canalizados,1026
+2023,2,Baja California,presentados,838
+2023,2,Baja California Sur,canalizados,0
+2023,2,Baja California Sur,presentados,6
+2023,2,Campeche,canalizados,7
+2023,2,Campeche,presentados,1
+2023,2,Chiapas,canalizados,7203
+2023,2,Chiapas,presentados,8079
+2023,2,Chihuahua,canalizados,335
+2023,2,Chihuahua,presentados,1346
+2023,2,Ciudad de México,canalizados,190
+2023,2,Ciudad de México,presentados,453
+2023,2,Coahuila,canalizados,591
+2023,2,Coahuila,presentados,1551
+2023,2,Colima,canalizados,0
+2023,2,Colima,presentados,1
+2023,2,Durango,canalizados,46
+2023,2,Durango,presentados,127
+2023,2,Guanajuato,canalizados,0
+2023,2,Guanajuato,presentados,72
+2023,2,Guerrero,canalizados,66
+2023,2,Guerrero,presentados,270
+2023,2,Hidalgo,canalizados,85
+2023,2,Hidalgo,presentados,113
+2023,2,Jalisco,canalizados,0
+2023,2,Jalisco,presentados,327
+2023,2,Michoacán,canalizados,17
+2023,2,Michoacán,presentados,5
+2023,2,Morelos,canalizados,0
+2023,2,Morelos,presentados,4
+2023,2,México,canalizados,152
+2023,2,México,presentados,575
+2023,2,Nayarit,canalizados,2
+2023,2,Nayarit,presentados,12
+2023,2,Nuevo León,canalizados,529
+2023,2,Nuevo León,presentados,536
+2023,2,Oaxaca,canalizados,473
+2023,2,Oaxaca,presentados,738
+2023,2,Puebla,canalizados,381
+2023,2,Puebla,presentados,586
+2023,2,Querétaro,canalizados,0
+2023,2,Querétaro,presentados,32
+2023,2,Quintana Roo,canalizados,22
+2023,2,Quintana Roo,presentados,149
+2023,2,San Luis Potosí,canalizados,0
+2023,2,San Luis Potosí,presentados,308
+2023,2,Sinaloa,canalizados,125
+2023,2,Sinaloa,presentados,96
+2023,2,Sonora,canalizados,365
+2023,2,Sonora,presentados,1352
+2023,2,Tabasco,canalizados,1257
+2023,2,Tabasco,presentados,2048
+2023,2,Tamaulipas,canalizados,37
+2023,2,Tamaulipas,presentados,946
+2023,2,Tlaxcala,canalizados,434
+2023,2,Tlaxcala,presentados,691
+2023,2,Veracruz,canalizados,1034
+2023,2,Veracruz,presentados,2098
+2023,2,Yucatán,canalizados,0
+2023,2,Yucatán,presentados,35
+2023,2,Zacatecas,canalizados,9
+2023,2,Zacatecas,presentados,66
+2023,3,Aguascalientes,canalizados,13
+2023,3,Aguascalientes,presentados,17
+2023,3,Baja California,canalizados,2044
+2023,3,Baja California,presentados,1640
+2023,3,Baja California Sur,canalizados,0
+2023,3,Baja California Sur,presentados,9
+2023,3,Campeche,canalizados,20
+2023,3,Campeche,presentados,79
+2023,3,Chiapas,canalizados,5287
+2023,3,Chiapas,presentados,9857
+2023,3,Chihuahua,canalizados,15
+2023,3,Chihuahua,presentados,419
+2023,3,Ciudad de México,canalizados,281
+2023,3,Ciudad de México,presentados,492
+2023,3,Coahuila,canalizados,509
+2023,3,Coahuila,presentados,2325
+2023,3,Colima,canalizados,0
+2023,3,Colima,presentados,3
+2023,3,Durango,canalizados,18
+2023,3,Durango,presentados,147
+2023,3,Guanajuato,canalizados,1
+2023,3,Guanajuato,presentados,45
+2023,3,Guerrero,canalizados,76
+2023,3,Guerrero,presentados,289
+2023,3,Hidalgo,canalizados,30
+2023,3,Hidalgo,presentados,65
+2023,3,Jalisco,canalizados,0
+2023,3,Jalisco,presentados,257
+2023,3,Michoacán,canalizados,0
+2023,3,Michoacán,presentados,3
+2023,3,Morelos,canalizados,0
+2023,3,Morelos,presentados,7
+2023,3,México,canalizados,53
+2023,3,México,presentados,574
+2023,3,Nayarit,canalizados,7
+2023,3,Nayarit,presentados,42
+2023,3,Nuevo León,canalizados,1073
+2023,3,Nuevo León,presentados,1361
+2023,3,Oaxaca,canalizados,430
+2023,3,Oaxaca,presentados,663
+2023,3,Puebla,canalizados,480
+2023,3,Puebla,presentados,954
+2023,3,Querétaro,canalizados,0
+2023,3,Querétaro,presentados,29
+2023,3,Quintana Roo,canalizados,11
+2023,3,Quintana Roo,presentados,202
+2023,3,San Luis Potosí,canalizados,0
+2023,3,San Luis Potosí,presentados,377
+2023,3,Sinaloa,canalizados,132
+2023,3,Sinaloa,presentados,125
+2023,3,Sonora,canalizados,293
+2023,3,Sonora,presentados,1653
+2023,3,Tabasco,canalizados,1956
+2023,3,Tabasco,presentados,3342
+2023,3,Tamaulipas,canalizados,95
+2023,3,Tamaulipas,presentados,1901
+2023,3,Tlaxcala,canalizados,203
+2023,3,Tlaxcala,presentados,641
+2023,3,Veracruz,canalizados,120
+2023,3,Veracruz,presentados,3217
+2023,3,Yucatán,canalizados,1
+2023,3,Yucatán,presentados,127
+2023,3,Zacatecas,canalizados,108
+2023,3,Zacatecas,presentados,286
+2023,4,Aguascalientes,canalizados,3
+2023,4,Aguascalientes,presentados,20
+2023,4,Baja California,canalizados,1661
+2023,4,Baja California,presentados,1146
+2023,4,Baja California Sur,canalizados,0
+2023,4,Baja California Sur,presentados,17
+2023,4,Campeche,canalizados,28
+2023,4,Campeche,presentados,128
+2023,4,Chiapas,canalizados,1136
+2023,4,Chiapas,presentados,3352
+2023,4,Chihuahua,canalizados,3
+2023,4,Chihuahua,presentados,31
+2023,4,Ciudad de México,canalizados,232
+2023,4,Ciudad de México,presentados,385
+2023,4,Coahuila,canalizados,239
+2023,4,Coahuila,presentados,2012
+2023,4,Colima,canalizados,0
+2023,4,Colima,presentados,0
+2023,4,Durango,canalizados,39
+2023,4,Durango,presentados,88
+2023,4,Guanajuato,canalizados,0
+2023,4,Guanajuato,presentados,40
+2023,4,Guerrero,canalizados,20
+2023,4,Guerrero,presentados,150
+2023,4,Hidalgo,canalizados,24
+2023,4,Hidalgo,presentados,99
+2023,4,Jalisco,canalizados,0
+2023,4,Jalisco,presentados,107
+2023,4,Michoacán,canalizados,1
+2023,4,Michoacán,presentados,7
+2023,4,Morelos,canalizados,0
+2023,4,Morelos,presentados,1
+2023,4,México,canalizados,43
+2023,4,México,presentados,189
+2023,4,Nayarit,canalizados,0
+2023,4,Nayarit,presentados,1
+2023,4,Nuevo León,canalizados,119
+2023,4,Nuevo León,presentados,415
+2023,4,Oaxaca,canalizados,368
+2023,4,Oaxaca,presentados,632
+2023,4,Puebla,canalizados,203
+2023,4,Puebla,presentados,494
+2023,4,Querétaro,canalizados,0
+2023,4,Querétaro,presentados,156
+2023,4,Quintana Roo,canalizados,27
+2023,4,Quintana Roo,presentados,194
+2023,4,San Luis Potosí,canalizados,0
+2023,4,San Luis Potosí,presentados,216
+2023,4,Sinaloa,canalizados,39
+2023,4,Sinaloa,presentados,22
+2023,4,Sonora,canalizados,291
+2023,4,Sonora,presentados,2634
+2023,4,Tabasco,canalizados,1602
+2023,4,Tabasco,presentados,2194
+2023,4,Tamaulipas,canalizados,11
+2023,4,Tamaulipas,presentados,466
+2023,4,Tlaxcala,canalizados,187
+2023,4,Tlaxcala,presentados,561
+2023,4,Veracruz,canalizados,664
+2023,4,Veracruz,presentados,1882
+2023,4,Yucatán,canalizados,0
+2023,4,Yucatán,presentados,336
+2023,4,Zacatecas,canalizados,1
+2023,4,Zacatecas,presentados,12
+2023,5,Aguascalientes,canalizados,0
+2023,5,Aguascalientes,presentados,0
+2023,5,Baja California,canalizados,1120
+2023,5,Baja California,presentados,1107
+2023,5,Baja California Sur,canalizados,0
+2023,5,Baja California Sur,presentados,19
+2023,5,Campeche,canalizados,86
+2023,5,Campeche,presentados,248
+2023,5,Chiapas,canalizados,5637
+2023,5,Chiapas,presentados,10453
+2023,5,Chihuahua,canalizados,0
+2023,5,Chihuahua,presentados,259
+2023,5,Ciudad de México,canalizados,49
+2023,5,Ciudad de México,presentados,255
+2023,5,Coahuila,canalizados,536
+2023,5,Coahuila,presentados,985
+2023,5,Colima,canalizados,0
+2023,5,Colima,presentados,0
+2023,5,Durango,canalizados,11
+2023,5,Durango,presentados,28
+2023,5,Guanajuato,canalizados,0
+2023,5,Guanajuato,presentados,1
+2023,5,Guerrero,canalizados,1
+2023,5,Guerrero,presentados,0
+2023,5,Hidalgo,canalizados,3
+2023,5,Hidalgo,presentados,0
+2023,5,Jalisco,canalizados,0
+2023,5,Jalisco,presentados,1
+2023,5,Michoacán,canalizados,1
+2023,5,Michoacán,presentados,2
+2023,5,Morelos,canalizados,0
+2023,5,Morelos,presentados,3
+2023,5,México,canalizados,39
+2023,5,México,presentados,139
+2023,5,Nayarit,canalizados,3
+2023,5,Nayarit,presentados,9
+2023,5,Nuevo León,canalizados,98
+2023,5,Nuevo León,presentados,407
+2023,5,Oaxaca,canalizados,74
+2023,5,Oaxaca,presentados,121
+2023,5,Puebla,canalizados,84
+2023,5,Puebla,presentados,172
+2023,5,Querétaro,canalizados,3
+2023,5,Querétaro,presentados,4
+2023,5,Quintana Roo,canalizados,4
+2023,5,Quintana Roo,presentados,76
+2023,5,San Luis Potosí,canalizados,0
+2023,5,San Luis Potosí,presentados,16
+2023,5,Sinaloa,canalizados,0
+2023,5,Sinaloa,presentados,2
+2023,5,Sonora,canalizados,145
+2023,5,Sonora,presentados,1059
+2023,5,Tabasco,canalizados,1903
+2023,5,Tabasco,presentados,8307
+2023,5,Tamaulipas,canalizados,11
+2023,5,Tamaulipas,presentados,314
+2023,5,Tlaxcala,canalizados,93
+2023,5,Tlaxcala,presentados,180
+2023,5,Veracruz,canalizados,2342
+2023,5,Veracruz,presentados,3546
+2023,5,Yucatán,canalizados,0
+2023,5,Yucatán,presentados,4
+2023,5,Zacatecas,canalizados,2
+2023,5,Zacatecas,presentados,3
+2023,6,Aguascalientes,canalizados,0
+2023,6,Aguascalientes,presentados,0
+2023,6,Baja California,canalizados,709
+2023,6,Baja California,presentados,1086
+2023,6,Baja California Sur,canalizados,0
+2023,6,Baja California Sur,presentados,8
+2023,6,Campeche,canalizados,49
+2023,6,Campeche,presentados,56
+2023,6,Chiapas,canalizados,9378
+2023,6,Chiapas,presentados,14631
+2023,6,Chihuahua,canalizados,3
+2023,6,Chihuahua,presentados,1085
+2023,6,Ciudad de México,canalizados,240
+2023,6,Ciudad de México,presentados,530
+2023,6,Coahuila,canalizados,726
+2023,6,Coahuila,presentados,911
+2023,6,Colima,canalizados,0
+2023,6,Colima,presentados,2
+2023,6,Durango,canalizados,20
+2023,6,Durango,presentados,23
+2023,6,Guanajuato,canalizados,1
+2023,6,Guanajuato,presentados,7
+2023,6,Guerrero,canalizados,0
+2023,6,Guerrero,presentados,4
+2023,6,Hidalgo,canalizados,1
+2023,6,Hidalgo,presentados,24
+2023,6,Jalisco,canalizados,0
+2023,6,Jalisco,presentados,0
+2023,6,Michoacán,canalizados,0
+2023,6,Michoacán,presentados,7
+2023,6,Morelos,canalizados,0
+2023,6,Morelos,presentados,1
+2023,6,México,canalizados,18
+2023,6,México,presentados,185
+2023,6,Nayarit,canalizados,0
+2023,6,Nayarit,presentados,9
+2023,6,Nuevo León,canalizados,202
+2023,6,Nuevo León,presentados,309
+2023,6,Oaxaca,canalizados,101
+2023,6,Oaxaca,presentados,288
+2023,6,Puebla,canalizados,4
+2023,6,Puebla,presentados,7
+2023,6,Querétaro,canalizados,0
+2023,6,Querétaro,presentados,0
+2023,6,Quintana Roo,canalizados,7
+2023,6,Quintana Roo,presentados,113
+2023,6,San Luis Potosí,canalizados,126
+2023,6,San Luis Potosí,presentados,0
+2023,6,Sinaloa,canalizados,0
+2023,6,Sinaloa,presentados,0
+2023,6,Sonora,canalizados,746
+2023,6,Sonora,presentados,2025
+2023,6,Tabasco,canalizados,763
+2023,6,Tabasco,presentados,17936
+2023,6,Tamaulipas,canalizados,13
+2023,6,Tamaulipas,presentados,77
+2023,6,Tlaxcala,canalizados,86
+2023,6,Tlaxcala,presentados,281
+2023,6,Veracruz,canalizados,2321
+2023,6,Veracruz,presentados,3115
+2023,6,Yucatán,canalizados,0
+2023,6,Yucatán,presentados,10
+2023,6,Zacatecas,canalizados,0
+2023,6,Zacatecas,presentados,7
+2023,7,Aguascalientes,canalizados,14
+2023,7,Aguascalientes,presentados,15
+2023,7,Baja California,canalizados,894
+2023,7,Baja California,presentados,1450
+2023,7,Baja California Sur,canalizados,0
+2023,7,Baja California Sur,presentados,16
+2023,7,Campeche,canalizados,113
+2023,7,Campeche,presentados,129
+2023,7,Chiapas,canalizados,10908
+2023,7,Chiapas,presentados,16796
+2023,7,Chihuahua,canalizados,12
+2023,7,Chihuahua,presentados,888
+2023,7,Ciudad de México,canalizados,321
+2023,7,Ciudad de México,presentados,637
+2023,7,Coahuila,canalizados,582
+2023,7,Coahuila,presentados,835
+2023,7,Colima,canalizados,0
+2023,7,Colima,presentados,1
+2023,7,Durango,canalizados,17
+2023,7,Durango,presentados,68
+2023,7,Guanajuato,canalizados,0
+2023,7,Guanajuato,presentados,0
+2023,7,Guerrero,canalizados,12
+2023,7,Guerrero,presentados,48
+2023,7,Hidalgo,canalizados,0
+2023,7,Hidalgo,presentados,346
+2023,7,Jalisco,canalizados,0
+2023,7,Jalisco,presentados,123
+2023,7,Michoacán,canalizados,0
+2023,7,Michoacán,presentados,0
+2023,7,Morelos,canalizados,3
+2023,7,Morelos,presentados,5
+2023,7,México,canalizados,122
+2023,7,México,presentados,467
+2023,7,Nayarit,canalizados,4
+2023,7,Nayarit,presentados,29
+2023,7,Nuevo León,canalizados,780
+2023,7,Nuevo León,presentados,522
+2023,7,Oaxaca,canalizados,77
+2023,7,Oaxaca,presentados,180
+2023,7,Puebla,canalizados,11
+2023,7,Puebla,presentados,1
+2023,7,Querétaro,canalizados,1
+2023,7,Querétaro,presentados,90
+2023,7,Quintana Roo,canalizados,88
+2023,7,Quintana Roo,presentados,464
+2023,7,San Luis Potosí,canalizados,0
+2023,7,San Luis Potosí,presentados,61
+2023,7,Sinaloa,canalizados,88
+2023,7,Sinaloa,presentados,0
+2023,7,Sonora,canalizados,637
+2023,7,Sonora,presentados,1157
+2023,7,Tabasco,canalizados,990
+2023,7,Tabasco,presentados,25007
+2023,7,Tamaulipas,canalizados,170
+2023,7,Tamaulipas,presentados,984
+2023,7,Tlaxcala,canalizados,261
+2023,7,Tlaxcala,presentados,485
+2023,7,Veracruz,canalizados,3078
+2023,7,Veracruz,presentados,3637
+2023,7,Yucatán,canalizados,0
+2023,7,Yucatán,presentados,23
+2023,7,Zacatecas,canalizados,13
+2023,7,Zacatecas,presentados,27
+2023,8,Aguascalientes,canalizados,4
+2023,8,Aguascalientes,presentados,12
+2023,8,Baja California,canalizados,1814
+2023,8,Baja California,presentados,1624
+2023,8,Baja California Sur,canalizados,0
+2023,8,Baja California Sur,presentados,44
+2023,8,Campeche,canalizados,148
+2023,8,Campeche,presentados,234
+2023,8,Chiapas,canalizados,13634
+2023,8,Chiapas,presentados,1573
+2023,8,Chihuahua,canalizados,27
+2023,8,Chihuahua,presentados,1076
+2023,8,Ciudad de México,canalizados,396
+2023,8,Ciudad de México,presentados,583
+2023,8,Coahuila,canalizados,557
+2023,8,Coahuila,presentados,701
+2023,8,Colima,canalizados,0
+2023,8,Colima,presentados,3
+2023,8,Durango,canalizados,1
+2023,8,Durango,presentados,231
+2023,8,Guanajuato,canalizados,6
+2023,8,Guanajuato,presentados,0
+2023,8,Guerrero,canalizados,52
+2023,8,Guerrero,presentados,122
+2023,8,Hidalgo,canalizados,8
+2023,8,Hidalgo,presentados,58
+2023,8,Jalisco,canalizados,0
+2023,8,Jalisco,presentados,391
+2023,8,Michoacán,canalizados,5
+2023,8,Michoacán,presentados,7
+2023,8,Morelos,canalizados,0
+2023,8,Morelos,presentados,5
+2023,8,México,canalizados,335
+2023,8,México,presentados,261
+2023,8,Nayarit,canalizados,0
+2023,8,Nayarit,presentados,0
+2023,8,Nuevo León,canalizados,1027
+2023,8,Nuevo León,presentados,683
+2023,8,Oaxaca,canalizados,645
+2023,8,Oaxaca,presentados,276
+2023,8,Puebla,canalizados,507
+2023,8,Puebla,presentados,69
+2023,8,Querétaro,canalizados,272
+2023,8,Querétaro,presentados,235
+2023,8,Quintana Roo,canalizados,48
+2023,8,Quintana Roo,presentados,294
+2023,8,San Luis Potosí,canalizados,0
+2023,8,San Luis Potosí,presentados,293
+2023,8,Sinaloa,canalizados,109
+2023,8,Sinaloa,presentados,0
+2023,8,Sonora,canalizados,1149
+2023,8,Sonora,presentados,2250
+2023,8,Tabasco,canalizados,1844
+2023,8,Tabasco,presentados,38918
+2023,8,Tamaulipas,canalizados,259
+2023,8,Tamaulipas,presentados,45
+2023,8,Tlaxcala,canalizados,167
+2023,8,Tlaxcala,presentados,325
+2023,8,Veracruz,canalizados,4008
+2023,8,Veracruz,presentados,4949
+2023,8,Yucatán,canalizados,15
+2023,8,Yucatán,presentados,43
+2023,8,Zacatecas,canalizados,9
+2023,8,Zacatecas,presentados,25
+2023,9,Aguascalientes,canalizados,10
+2023,9,Aguascalientes,presentados,7
+2023,9,Baja California,canalizados,2325
+2023,9,Baja California,presentados,2057
+2023,9,Baja California Sur,canalizados,0
+2023,9,Baja California Sur,presentados,60
+2023,9,Campeche,canalizados,213
+2023,9,Campeche,presentados,461
+2023,9,Chiapas,canalizados,10725
+2023,9,Chiapas,presentados,16372
+2023,9,Chihuahua,canalizados,7
+2023,9,Chihuahua,presentados,471
+2023,9,Ciudad de México,canalizados,298
+2023,9,Ciudad de México,presentados,607
+2023,9,Coahuila,canalizados,242
+2023,9,Coahuila,presentados,1021
+2023,9,Colima,canalizados,0
+2023,9,Colima,presentados,5
+2023,9,Durango,canalizados,4
+2023,9,Durango,presentados,50
+2023,9,Guanajuato,canalizados,0
+2023,9,Guanajuato,presentados,0
+2023,9,Guerrero,canalizados,79
+2023,9,Guerrero,presentados,99
+2023,9,Hidalgo,canalizados,0
+2023,9,Hidalgo,presentados,6
+2023,9,Jalisco,canalizados,0
+2023,9,Jalisco,presentados,2
+2023,9,Michoacán,canalizados,0
+2023,9,Michoacán,presentados,9
+2023,9,Morelos,canalizados,0
+2023,9,Morelos,presentados,4
+2023,9,México,canalizados,445
+2023,9,México,presentados,544
+2023,9,Nayarit,canalizados,31
+2023,9,Nayarit,presentados,10
+2023,9,Nuevo León,canalizados,919
+2023,9,Nuevo León,presentados,934
+2023,9,Oaxaca,canalizados,397
+2023,9,Oaxaca,presentados,370
+2023,9,Puebla,canalizados,59
+2023,9,Puebla,presentados,45
+2023,9,Querétaro,canalizados,396
+2023,9,Querétaro,presentados,90
+2023,9,Quintana Roo,canalizados,24
+2023,9,Quintana Roo,presentados,172
+2023,9,San Luis Potosí,canalizados,0
+2023,9,San Luis Potosí,presentados,467
+2023,9,Sinaloa,canalizados,107
+2023,9,Sinaloa,presentados,0
+2023,9,Sonora,canalizados,945
+2023,9,Sonora,presentados,2767
+2023,9,Tabasco,canalizados,3280
+2023,9,Tabasco,presentados,36923
+2023,9,Tamaulipas,canalizados,394
+2023,9,Tamaulipas,presentados,442
+2023,9,Tlaxcala,canalizados,259
+2023,9,Tlaxcala,presentados,481
+2023,9,Veracruz,canalizados,5138
+2023,9,Veracruz,presentados,5282
+2023,9,Yucatán,canalizados,21
+2023,9,Yucatán,presentados,47
+2023,9,Zacatecas,canalizados,28
+2023,9,Zacatecas,presentados,164
+2023,10,Aguascalientes,canalizados,56
+2023,10,Aguascalientes,presentados,4
+2023,10,Baja California,canalizados,1643
+2023,10,Baja California,presentados,1963
+2023,10,Baja California Sur,canalizados,0
+2023,10,Baja California Sur,presentados,46
+2023,10,Campeche,canalizados,241
+2023,10,Campeche,presentados,354
+2023,10,Chiapas,canalizados,11717
+2023,10,Chiapas,presentados,16694
+2023,10,Chihuahua,canalizados,5
+2023,10,Chihuahua,presentados,127
+2023,10,Ciudad de México,canalizados,315
+2023,10,Ciudad de México,presentados,708
+2023,10,Coahuila,canalizados,205
+2023,10,Coahuila,presentados,1057
+2023,10,Colima,canalizados,0
+2023,10,Colima,presentados,1
+2023,10,Durango,canalizados,3
+2023,10,Durango,presentados,155
+2023,10,Guanajuato,canalizados,0
+2023,10,Guanajuato,presentados,0
+2023,10,Guerrero,canalizados,18
+2023,10,Guerrero,presentados,42
+2023,10,Hidalgo,canalizados,0
+2023,10,Hidalgo,presentados,25
+2023,10,Jalisco,canalizados,0
+2023,10,Jalisco,presentados,0
+2023,10,Michoacán,canalizados,2
+2023,10,Michoacán,presentados,63
+2023,10,Morelos,canalizados,3
+2023,10,Morelos,presentados,1
+2023,10,México,canalizados,1608
+2023,10,México,presentados,1457
+2023,10,Nayarit,canalizados,0
+2023,10,Nayarit,presentados,1
+2023,10,Nuevo León,canalizados,1017
+2023,10,Nuevo León,presentados,1007
+2023,10,Oaxaca,canalizados,414
+2023,10,Oaxaca,presentados,378
+2023,10,Puebla,canalizados,71
+2023,10,Puebla,presentados,29
+2023,10,Querétaro,canalizados,353
+2023,10,Querétaro,presentados,63
+2023,10,Quintana Roo,canalizados,18
+2023,10,Quintana Roo,presentados,131
+2023,10,San Luis Potosí,canalizados,0
+2023,10,San Luis Potosí,presentados,367
+2023,10,Sinaloa,canalizados,71
+2023,10,Sinaloa,presentados,3
+2023,10,Sonora,canalizados,513
+2023,10,Sonora,presentados,1090
+2023,10,Tabasco,canalizados,4011
+2023,10,Tabasco,presentados,33302
+2023,10,Tamaulipas,canalizados,1041
+2023,10,Tamaulipas,presentados,286
+2023,10,Tlaxcala,canalizados,187
+2023,10,Tlaxcala,presentados,345
+2023,10,Veracruz,canalizados,3948
+2023,10,Veracruz,presentados,4266
+2023,10,Yucatán,canalizados,0
+2023,10,Yucatán,presentados,83
+2023,10,Zacatecas,canalizados,47
+2023,10,Zacatecas,presentados,26
+2023,11,Aguascalientes,canalizados,25
+2023,11,Aguascalientes,presentados,3
+2023,11,Baja California,canalizados,1272
+2023,11,Baja California,presentados,1629
+2023,11,Baja California Sur,canalizados,0
+2023,11,Baja California Sur,presentados,97
+2023,11,Campeche,canalizados,145
+2023,11,Campeche,presentados,338
+2023,11,Chiapas,canalizados,12531
+2023,11,Chiapas,presentados,14638
+2023,11,Chihuahua,canalizados,85
+2023,11,Chihuahua,presentados,697
+2023,11,Ciudad de México,canalizados,279
+2023,11,Ciudad de México,presentados,605
+2023,11,Coahuila,canalizados,654
+2023,11,Coahuila,presentados,1004
+2023,11,Colima,canalizados,0
+2023,11,Colima,presentados,1
+2023,11,Durango,canalizados,0
+2023,11,Durango,presentados,71
+2023,11,Guanajuato,canalizados,0
+2023,11,Guanajuato,presentados,0
+2023,11,Guerrero,canalizados,14
+2023,11,Guerrero,presentados,0
+2023,11,Hidalgo,canalizados,5
+2023,11,Hidalgo,presentados,1
+2023,11,Jalisco,canalizados,0
+2023,11,Jalisco,presentados,5
+2023,11,Michoacán,canalizados,30
+2023,11,Michoacán,presentados,108
+2023,11,Morelos,canalizados,0
+2023,11,Morelos,presentados,0
+2023,11,México,canalizados,912
+2023,11,México,presentados,759
+2023,11,Nayarit,canalizados,9
+2023,11,Nayarit,presentados,25
+2023,11,Nuevo León,canalizados,838
+2023,11,Nuevo León,presentados,1366
+2023,11,Oaxaca,canalizados,419
+2023,11,Oaxaca,presentados,664
+2023,11,Puebla,canalizados,137
+2023,11,Puebla,presentados,149
+2023,11,Querétaro,canalizados,2
+2023,11,Querétaro,presentados,354
+2023,11,Quintana Roo,canalizados,37
+2023,11,Quintana Roo,presentados,218
+2023,11,San Luis Potosí,canalizados,0
+2023,11,San Luis Potosí,presentados,441
+2023,11,Sinaloa,canalizados,21
+2023,11,Sinaloa,presentados,8
+2023,11,Sonora,canalizados,789
+2023,11,Sonora,presentados,2255
+2023,11,Tabasco,canalizados,2596
+2023,11,Tabasco,presentados,43630
+2023,11,Tamaulipas,canalizados,848
+2023,11,Tamaulipas,presentados,9
+2023,11,Tlaxcala,canalizados,303
+2023,11,Tlaxcala,presentados,398
+2023,11,Veracruz,canalizados,2825
+2023,11,Veracruz,presentados,2817
+2023,11,Yucatán,canalizados,37
+2023,11,Yucatán,presentados,69
+2023,11,Zacatecas,canalizados,24
+2023,11,Zacatecas,presentados,8
+2023,12,Aguascalientes,canalizados,16
+2023,12,Aguascalientes,presentados,0
+2023,12,Baja California,canalizados,1705
+2023,12,Baja California,presentados,1912
+2023,12,Baja California Sur,canalizados,1
+2023,12,Baja California Sur,presentados,73
+2023,12,Campeche,canalizados,177
+2023,12,Campeche,presentados,343
+2023,12,Chiapas,canalizados,5274
+2023,12,Chiapas,presentados,8737
+2023,12,Chihuahua,canalizados,45
+2023,12,Chihuahua,presentados,560
+2023,12,Ciudad de México,canalizados,204
+2023,12,Ciudad de México,presentados,436
+2023,12,Coahuila,canalizados,1475
+2023,12,Coahuila,presentados,3263
+2023,12,Colima,canalizados,0
+2023,12,Colima,presentados,0
+2023,12,Durango,canalizados,0
+2023,12,Durango,presentados,59
+2023,12,Guanajuato,canalizados,0
+2023,12,Guanajuato,presentados,0
+2023,12,Guerrero,canalizados,0
+2023,12,Guerrero,presentados,0
+2023,12,Hidalgo,canalizados,0
+2023,12,Hidalgo,presentados,21
+2023,12,Jalisco,canalizados,0
+2023,12,Jalisco,presentados,1
+2023,12,Michoacán,canalizados,11
+2023,12,Michoacán,presentados,41
+2023,12,Morelos,canalizados,0
+2023,12,Morelos,presentados,1
+2023,12,México,canalizados,42
+2023,12,México,presentados,52
+2023,12,Nayarit,canalizados,0
+2023,12,Nayarit,presentados,1
+2023,12,Nuevo León,canalizados,846
+2023,12,Nuevo León,presentados,1170
+2023,12,Oaxaca,canalizados,144
+2023,12,Oaxaca,presentados,271
+2023,12,Puebla,canalizados,34
+2023,12,Puebla,presentados,38
+2023,12,Querétaro,canalizados,1
+2023,12,Querétaro,presentados,40
+2023,12,Quintana Roo,canalizados,10
+2023,12,Quintana Roo,presentados,105
+2023,12,San Luis Potosí,canalizados,5
+2023,12,San Luis Potosí,presentados,1153
+2023,12,Sinaloa,canalizados,5
+2023,12,Sinaloa,presentados,1
+2023,12,Sonora,canalizados,1403
+2023,12,Sonora,presentados,4731
+2023,12,Tabasco,canalizados,1000
+2023,12,Tabasco,presentados,54183
+2023,12,Tamaulipas,canalizados,1156
+2023,12,Tamaulipas,presentados,94
+2023,12,Tlaxcala,canalizados,136
+2023,12,Tlaxcala,presentados,250
+2023,12,Veracruz,canalizados,1752
+2023,12,Veracruz,presentados,1800
+2023,12,Yucatán,canalizados,9
+2023,12,Yucatán,presentados,29
+2023,12,Zacatecas,canalizados,0
+2023,12,Zacatecas,presentados,0
+2024,1,Aguascalientes,canalizados,34
+2024,1,Aguascalientes,presentados,4
+2024,1,Baja California,canalizados,1270
+2024,1,Baja California,presentados,2908
+2024,1,Baja California Sur,canalizados,0
+2024,1,Baja California Sur,presentados,171
+2024,1,Campeche,canalizados,76
+2024,1,Campeche,presentados,225
+2024,1,Chiapas,canalizados,10494
+2024,1,Chiapas,presentados,15781
+2024,1,Chihuahua,canalizados,153
+2024,1,Chihuahua,presentados,190
+2024,1,Ciudad de México,canalizados,198
+2024,1,Ciudad de México,presentados,642
+2024,1,Coahuila,canalizados,1217
+2024,1,Coahuila,presentados,2586
+2024,1,Colima,canalizados,0
+2024,1,Colima,presentados,0
+2024,1,Durango,canalizados,22
+2024,1,Durango,presentados,144
+2024,1,Guanajuato,canalizados,3
+2024,1,Guanajuato,presentados,0
+2024,1,Guerrero,canalizados,9
+2024,1,Guerrero,presentados,6
+2024,1,Hidalgo,canalizados,0
+2024,1,Hidalgo,presentados,42
+2024,1,Jalisco,canalizados,1
+2024,1,Jalisco,presentados,0
+2024,1,Michoacán,canalizados,0
+2024,1,Michoacán,presentados,8
+2024,1,Morelos,canalizados,0
+2024,1,Morelos,presentados,1
+2024,1,México,canalizados,803
+2024,1,México,presentados,1185
+2024,1,Nayarit,canalizados,0
+2024,1,Nayarit,presentados,26
+2024,1,Nuevo León,canalizados,1526
+2024,1,Nuevo León,presentados,1457
+2024,1,Oaxaca,canalizados,221
+2024,1,Oaxaca,presentados,280
+2024,1,Puebla,canalizados,1084
+2024,1,Puebla,presentados,1381
+2024,1,Querétaro,canalizados,42
+2024,1,Querétaro,presentados,311
+2024,1,Quintana Roo,canalizados,28
+2024,1,Quintana Roo,presentados,258
+2024,1,San Luis Potosí,canalizados,0
+2024,1,San Luis Potosí,presentados,895
+2024,1,Sinaloa,canalizados,0
+2024,1,Sinaloa,presentados,1
+2024,1,Sonora,canalizados,1010
+2024,1,Sonora,presentados,4607
+2024,1,Tabasco,canalizados,1165
+2024,1,Tabasco,presentados,54445
+2024,1,Tamaulipas,canalizados,547
+2024,1,Tamaulipas,presentados,1229
+2024,1,Tlaxcala,canalizados,355
+2024,1,Tlaxcala,presentados,922
+2024,1,Veracruz,canalizados,1490
+2024,1,Veracruz,presentados,2111
+2024,1,Yucatán,canalizados,9
+2024,1,Yucatán,presentados,36
+2024,1,Zacatecas,canalizados,94
+2024,1,Zacatecas,presentados,136
+2024,2,Aguascalientes,canalizados,8
+2024,2,Aguascalientes,presentados,0
+2024,2,Baja California,canalizados,1938
+2024,2,Baja California,presentados,3414
+2024,2,Baja California Sur,canalizados,0
+2024,2,Baja California Sur,presentados,96
+2024,2,Campeche,canalizados,34
+2024,2,Campeche,presentados,353
+2024,2,Chiapas,canalizados,16560
+2024,2,Chiapas,presentados,22258
+2024,2,Chihuahua,canalizados,850
+2024,2,Chihuahua,presentados,717
+2024,2,Ciudad de México,canalizados,128
+2024,2,Ciudad de México,presentados,869
+2024,2,Coahuila,canalizados,1131
+2024,2,Coahuila,presentados,1196
+2024,2,Colima,canalizados,0
+2024,2,Colima,presentados,0
+2024,2,Durango,canalizados,46
+2024,2,Durango,presentados,98
+2024,2,Guanajuato,canalizados,0
+2024,2,Guanajuato,presentados,0
+2024,2,Guerrero,canalizados,166
+2024,2,Guerrero,presentados,160
+2024,2,Hidalgo,canalizados,19
+2024,2,Hidalgo,presentados,206
+2024,2,Jalisco,canalizados,0
+2024,2,Jalisco,presentados,0
+2024,2,Michoacán,canalizados,9
+2024,2,Michoacán,presentados,7
+2024,2,Morelos,canalizados,0
+2024,2,Morelos,presentados,5
+2024,2,México,canalizados,317
+2024,2,México,presentados,247
+2024,2,Nayarit,canalizados,0
+2024,2,Nayarit,presentados,27
+2024,2,Nuevo León,canalizados,898
+2024,2,Nuevo León,presentados,1268
+2024,2,Oaxaca,canalizados,340
+2024,2,Oaxaca,presentados,691
+2024,2,Puebla,canalizados,42
+2024,2,Puebla,presentados,88
+2024,2,Querétaro,canalizados,22
+2024,2,Querétaro,presentados,336
+2024,2,Quintana Roo,canalizados,32
+2024,2,Quintana Roo,presentados,275
+2024,2,San Luis Potosí,canalizados,0
+2024,2,San Luis Potosí,presentados,400
+2024,2,Sinaloa,canalizados,99
+2024,2,Sinaloa,presentados,365
+2024,2,Sonora,canalizados,1142
+2024,2,Sonora,presentados,3044
+2024,2,Tabasco,canalizados,948
+2024,2,Tabasco,presentados,52799
+2024,2,Tamaulipas,canalizados,508
+2024,2,Tamaulipas,presentados,440
+2024,2,Tlaxcala,canalizados,53
+2024,2,Tlaxcala,presentados,247
+2024,2,Veracruz,canalizados,1524
+2024,2,Veracruz,presentados,2225
+2024,2,Yucatán,canalizados,38
+2024,2,Yucatán,presentados,74
+2024,2,Zacatecas,canalizados,23
+2024,2,Zacatecas,presentados,85
+2024,3,Aguascalientes,canalizados,11
+2024,3,Aguascalientes,presentados,6
+2024,3,Baja California,canalizados,2192
+2024,3,Baja California,presentados,4115
+2024,3,Baja California Sur,canalizados,0
+2024,3,Baja California Sur,presentados,10
+2024,3,Campeche,canalizados,26
+2024,3,Campeche,presentados,620
+2024,3,Chiapas,canalizados,19837
+2024,3,Chiapas,presentados,19532
+2024,3,Chihuahua,canalizados,248
+2024,3,Chihuahua,presentados,126
+2024,3,Ciudad de México,canalizados,109
+2024,3,Ciudad de México,presentados,729
+2024,3,Coahuila,canalizados,662
+2024,3,Coahuila,presentados,1057
+2024,3,Colima,canalizados,0
+2024,3,Colima,presentados,0
+2024,3,Durango,canalizados,22
+2024,3,Durango,presentados,76
+2024,3,Guanajuato,canalizados,0
+2024,3,Guanajuato,presentados,0
+2024,3,Guerrero,canalizados,54
+2024,3,Guerrero,presentados,182
+2024,3,Hidalgo,canalizados,4
+2024,3,Hidalgo,presentados,116
+2024,3,Jalisco,canalizados,0
+2024,3,Jalisco,presentados,1
+2024,3,Michoacán,canalizados,3
+2024,3,Michoacán,presentados,17
+2024,3,Morelos,canalizados,0
+2024,3,Morelos,presentados,3
+2024,3,México,canalizados,620
+2024,3,México,presentados,451
+2024,3,Nayarit,canalizados,24
+2024,3,Nayarit,presentados,16
+2024,3,Nuevo León,canalizados,627
+2024,3,Nuevo León,presentados,993
+2024,3,Oaxaca,canalizados,186
+2024,3,Oaxaca,presentados,279
+2024,3,Puebla,canalizados,86
+2024,3,Puebla,presentados,28
+2024,3,Querétaro,canalizados,112
+2024,3,Querétaro,presentados,390
+2024,3,Quintana Roo,canalizados,17
+2024,3,Quintana Roo,presentados,410
+2024,3,San Luis Potosí,canalizados,0
+2024,3,San Luis Potosí,presentados,224
+2024,3,Sinaloa,canalizados,68
+2024,3,Sinaloa,presentados,125
+2024,3,Sonora,canalizados,687
+2024,3,Sonora,presentados,1286
+2024,3,Tabasco,canalizados,4000
+2024,3,Tabasco,presentados,53226
+2024,3,Tamaulipas,canalizados,491
+2024,3,Tamaulipas,presentados,113
+2024,3,Tlaxcala,canalizados,16
+2024,3,Tlaxcala,presentados,203
+2024,3,Veracruz,canalizados,1476
+2024,3,Veracruz,presentados,1972
+2024,3,Yucatán,canalizados,49
+2024,3,Yucatán,presentados,39
+2024,3,Zacatecas,canalizados,0
+2024,3,Zacatecas,presentados,1
+2024,4,Aguascalientes,canalizados,14
+2024,4,Aguascalientes,presentados,7
+2024,4,Baja California,canalizados,1691
+2024,4,Baja California,presentados,3612
+2024,4,Baja California Sur,canalizados,0
+2024,4,Baja California Sur,presentados,1
+2024,4,Campeche,canalizados,75
+2024,4,Campeche,presentados,600
+2024,4,Chiapas,canalizados,17222
+2024,4,Chiapas,presentados,23554
+2024,4,Chihuahua,canalizados,115
+2024,4,Chihuahua,presentados,721
+2024,4,Ciudad de México,canalizados,188
+2024,4,Ciudad de México,presentados,669
+2024,4,Coahuila,canalizados,606
+2024,4,Coahuila,presentados,829
+2024,4,Colima,canalizados,0
+2024,4,Colima,presentados,1
+2024,4,Durango,canalizados,186
+2024,4,Durango,presentados,169
+2024,4,Guanajuato,canalizados,0
+2024,4,Guanajuato,presentados,0
+2024,4,Guerrero,canalizados,60
+2024,4,Guerrero,presentados,198
+2024,4,Hidalgo,canalizados,76
+2024,4,Hidalgo,presentados,62
+2024,4,Jalisco,canalizados,0
+2024,4,Jalisco,presentados,1
+2024,4,Michoacán,canalizados,0
+2024,4,Michoacán,presentados,0
+2024,4,Morelos,canalizados,0
+2024,4,Morelos,presentados,175
+2024,4,México,canalizados,553
+2024,4,México,presentados,525
+2024,4,Nayarit,canalizados,40
+2024,4,Nayarit,presentados,4
+2024,4,Nuevo León,canalizados,384
+2024,4,Nuevo León,presentados,547
+2024,4,Oaxaca,canalizados,613
+2024,4,Oaxaca,presentados,940
+2024,4,Puebla,canalizados,237
+2024,4,Puebla,presentados,335
+2024,4,Querétaro,canalizados,207
+2024,4,Querétaro,presentados,202
+2024,4,Quintana Roo,canalizados,94
+2024,4,Quintana Roo,presentados,632
+2024,4,San Luis Potosí,canalizados,0
+2024,4,San Luis Potosí,presentados,99
+2024,4,Sinaloa,canalizados,18
+2024,4,Sinaloa,presentados,17
+2024,4,Sonora,canalizados,336
+2024,4,Sonora,presentados,576
+2024,4,Tabasco,canalizados,3581
+2024,4,Tabasco,presentados,49710
+2024,4,Tamaulipas,canalizados,149
+2024,4,Tamaulipas,presentados,127
+2024,4,Tlaxcala,canalizados,89
+2024,4,Tlaxcala,presentados,284
+2024,4,Veracruz,canalizados,1238
+2024,4,Veracruz,presentados,1865
+2024,4,Yucatán,canalizados,32
+2024,4,Yucatán,presentados,90
+2024,4,Zacatecas,canalizados,46
+2024,4,Zacatecas,presentados,112
+2024,5,Aguascalientes,canalizados,104
+2024,5,Aguascalientes,presentados,96
+2024,5,Baja California,canalizados,1841
+2024,5,Baja California,presentados,3997
+2024,5,Baja California Sur,canalizados,0
+2024,5,Baja California Sur,presentados,102
+2024,5,Campeche,canalizados,78
+2024,5,Campeche,presentados,460
+2024,5,Chiapas,canalizados,17970
+2024,5,Chiapas,presentados,28068
+2024,5,Chihuahua,canalizados,159
+2024,5,Chihuahua,presentados,1631
+2024,5,Ciudad de México,canalizados,175
+2024,5,Ciudad de México,presentados,541
+2024,5,Coahuila,canalizados,395
+2024,5,Coahuila,presentados,488
+2024,5,Colima,canalizados,0
+2024,5,Colima,presentados,2
+2024,5,Durango,canalizados,64
+2024,5,Durango,presentados,94
+2024,5,Guanajuato,canalizados,17
+2024,5,Guanajuato,presentados,0
+2024,5,Guerrero,canalizados,15
+2024,5,Guerrero,presentados,248
+2024,5,Hidalgo,canalizados,245
+2024,5,Hidalgo,presentados,263
+2024,5,Jalisco,canalizados,0
+2024,5,Jalisco,presentados,0
+2024,5,Michoacán,canalizados,0
+2024,5,Michoacán,presentados,0
+2024,5,Morelos,canalizados,29
+2024,5,Morelos,presentados,240
+2024,5,México,canalizados,345
+2024,5,México,presentados,544
+2024,5,Nayarit,canalizados,8
+2024,5,Nayarit,presentados,3
+2024,5,Nuevo León,canalizados,692
+2024,5,Nuevo León,presentados,583
+2024,5,Oaxaca,canalizados,445
+2024,5,Oaxaca,presentados,921
+2024,5,Puebla,canalizados,406
+2024,5,Puebla,presentados,590
+2024,5,Querétaro,canalizados,8
+2024,5,Querétaro,presentados,437
+2024,5,Quintana Roo,canalizados,4
+2024,5,Quintana Roo,presentados,580
+2024,5,San Luis Potosí,canalizados,0
+2024,5,San Luis Potosí,presentados,499
+2024,5,Sinaloa,canalizados,20
+2024,5,Sinaloa,presentados,93
+2024,5,Sonora,canalizados,217
+2024,5,Sonora,presentados,833
+2024,5,Tabasco,canalizados,2441
+2024,5,Tabasco,presentados,54407
+2024,5,Tamaulipas,canalizados,213
+2024,5,Tamaulipas,presentados,95
+2024,5,Tlaxcala,canalizados,57
+2024,5,Tlaxcala,presentados,272
+2024,5,Veracruz,canalizados,1395
+2024,5,Veracruz,presentados,1782
+2024,5,Yucatán,canalizados,33
+2024,5,Yucatán,presentados,220
+2024,5,Zacatecas,canalizados,6
+2024,5,Zacatecas,presentados,28
+2024,6,Aguascalientes,canalizados,31
+2024,6,Aguascalientes,presentados,3
+2024,6,Baja California,canalizados,1408
+2024,6,Baja California,presentados,3074
+2024,6,Baja California Sur,canalizados,3
+2024,6,Baja California Sur,presentados,100
+2024,6,Campeche,canalizados,30
+2024,6,Campeche,presentados,219
+2024,6,Chiapas,canalizados,18506
+2024,6,Chiapas,presentados,30715
+2024,6,Chihuahua,canalizados,195
+2024,6,Chihuahua,presentados,55
+2024,6,Ciudad de México,canalizados,77
+2024,6,Ciudad de México,presentados,690
+2024,6,Coahuila,canalizados,326
+2024,6,Coahuila,presentados,513
+2024,6,Colima,canalizados,0
+2024,6,Colima,presentados,0
+2024,6,Durango,canalizados,0
+2024,6,Durango,presentados,42
+2024,6,Guanajuato,canalizados,0
+2024,6,Guanajuato,presentados,0
+2024,6,Guerrero,canalizados,21
+2024,6,Guerrero,presentados,257
+2024,6,Hidalgo,canalizados,125
+2024,6,Hidalgo,presentados,219
+2024,6,Jalisco,canalizados,0
+2024,6,Jalisco,presentados,22
+2024,6,Michoacán,canalizados,5
+2024,6,Michoacán,presentados,3
+2024,6,Morelos,canalizados,0
+2024,6,Morelos,presentados,83
+2024,6,México,canalizados,127
+2024,6,México,presentados,618
+2024,6,Nayarit,canalizados,3
+2024,6,Nayarit,presentados,3
+2024,6,Nuevo León,canalizados,355
+2024,6,Nuevo León,presentados,401
+2024,6,Oaxaca,canalizados,374
+2024,6,Oaxaca,presentados,842
+2024,6,Puebla,canalizados,27
+2024,6,Puebla,presentados,50
+2024,6,Querétaro,canalizados,5
+2024,6,Querétaro,presentados,243
+2024,6,Quintana Roo,canalizados,26
+2024,6,Quintana Roo,presentados,589
+2024,6,San Luis Potosí,canalizados,0
+2024,6,San Luis Potosí,presentados,0
+2024,6,Sinaloa,canalizados,19
+2024,6,Sinaloa,presentados,52
+2024,6,Sonora,canalizados,143
+2024,6,Sonora,presentados,441
+2024,6,Tabasco,canalizados,2943
+2024,6,Tabasco,presentados,54159
+2024,6,Tamaulipas,canalizados,165
+2024,6,Tamaulipas,presentados,179
+2024,6,Tlaxcala,canalizados,76
+2024,6,Tlaxcala,presentados,103
+2024,6,Veracruz,canalizados,1131
+2024,6,Veracruz,presentados,1582
+2024,6,Yucatán,canalizados,5
+2024,6,Yucatán,presentados,151
+2024,6,Zacatecas,canalizados,16
+2024,6,Zacatecas,presentados,39
+2024,7,Aguascalientes,canalizados,21
+2024,7,Aguascalientes,presentados,69
+2024,7,Baja California,canalizados,1308
+2024,7,Baja California,presentados,1649
+2024,7,Baja California Sur,canalizados,0
+2024,7,Baja California Sur,presentados,86
+2024,7,Campeche,canalizados,27
+2024,7,Campeche,presentados,120
+2024,7,Chiapas,canalizados,17121
+2024,7,Chiapas,presentados,27527
+2024,7,Chihuahua,canalizados,18
+2024,7,Chihuahua,presentados,2
+2024,7,Ciudad de México,canalizados,112
+2024,7,Ciudad de México,presentados,733
+2024,7,Coahuila,canalizados,280
+2024,7,Coahuila,presentados,550
+2024,7,Colima,canalizados,0
+2024,7,Colima,presentados,2
+2024,7,Durango,canalizados,0
+2024,7,Durango,presentados,81
+2024,7,Guanajuato,canalizados,0
+2024,7,Guanajuato,presentados,0
+2024,7,Guerrero,canalizados,28
+2024,7,Guerrero,presentados,174
+2024,7,Hidalgo,canalizados,71
+2024,7,Hidalgo,presentados,259
+2024,7,Jalisco,canalizados,0
+2024,7,Jalisco,presentados,8
+2024,7,Michoacán,canalizados,0
+2024,7,Michoacán,presentados,7
+2024,7,Morelos,canalizados,11
+2024,7,Morelos,presentados,143
+2024,7,México,canalizados,215
+2024,7,México,presentados,574
+2024,7,Nayarit,canalizados,1
+2024,7,Nayarit,presentados,1
+2024,7,Nuevo León,canalizados,255
+2024,7,Nuevo León,presentados,492
+2024,7,Oaxaca,canalizados,227
+2024,7,Oaxaca,presentados,601
+2024,7,Puebla,canalizados,471
+2024,7,Puebla,presentados,916
+2024,7,Querétaro,canalizados,0
+2024,7,Querétaro,presentados,172
+2024,7,Quintana Roo,canalizados,21
+2024,7,Quintana Roo,presentados,445
+2024,7,San Luis Potosí,canalizados,0
+2024,7,San Luis Potosí,presentados,112
+2024,7,Sinaloa,canalizados,46
+2024,7,Sinaloa,presentados,308
+2024,7,Sonora,canalizados,179
+2024,7,Sonora,presentados,712
+2024,7,Tabasco,canalizados,2008
+2024,7,Tabasco,presentados,54493
+2024,7,Tamaulipas,canalizados,89
+2024,7,Tamaulipas,presentados,111
+2024,7,Tlaxcala,canalizados,64
+2024,7,Tlaxcala,presentados,0
+2024,7,Veracruz,canalizados,1259
+2024,7,Veracruz,presentados,1682
+2024,7,Yucatán,canalizados,37
+2024,7,Yucatán,presentados,222
+2024,7,Zacatecas,canalizados,70
+2024,7,Zacatecas,presentados,50
+2024,8,Aguascalientes,canalizados,7
+2024,8,Aguascalientes,presentados,0
+2024,8,Baja California,canalizados,1685
+2024,8,Baja California,presentados,1127
+2024,8,Baja California Sur,canalizados,0
+2024,8,Baja California Sur,presentados,29
+2024,8,Campeche,canalizados,29
+2024,8,Campeche,presentados,136
+2024,8,Chiapas,canalizados,12898
+2024,8,Chiapas,presentados,17844
+2024,8,Chihuahua,canalizados,56
+2024,8,Chihuahua,presentados,2
+2024,8,Ciudad de México,canalizados,144
+2024,8,Ciudad de México,presentados,709
+2024,8,Coahuila,canalizados,355
+2024,8,Coahuila,presentados,622
+2024,8,Colima,canalizados,0
+2024,8,Colima,presentados,1
+2024,8,Durango,canalizados,0
+2024,8,Durango,presentados,34
+2024,8,Guanajuato,canalizados,19
+2024,8,Guanajuato,presentados,0
+2024,8,Guerrero,canalizados,71
+2024,8,Guerrero,presentados,47
+2024,8,Hidalgo,canalizados,28
+2024,8,Hidalgo,presentados,133
+2024,8,Jalisco,canalizados,0
+2024,8,Jalisco,presentados,1
+2024,8,Michoacán,canalizados,6
+2024,8,Michoacán,presentados,11
+2024,8,Morelos,canalizados,4
+2024,8,Morelos,presentados,107
+2024,8,México,canalizados,127
+2024,8,México,presentados,301
+2024,8,Nayarit,canalizados,0
+2024,8,Nayarit,presentados,5
+2024,8,Nuevo León,canalizados,209
+2024,8,Nuevo León,presentados,375
+2024,8,Oaxaca,canalizados,425
+2024,8,Oaxaca,presentados,655
+2024,8,Puebla,canalizados,722
+2024,8,Puebla,presentados,613
+2024,8,Querétaro,canalizados,0
+2024,8,Querétaro,presentados,76
+2024,8,Quintana Roo,canalizados,15
+2024,8,Quintana Roo,presentados,467
+2024,8,San Luis Potosí,canalizados,0
+2024,8,San Luis Potosí,presentados,137
+2024,8,Sinaloa,canalizados,13
+2024,8,Sinaloa,presentados,87
+2024,8,Sonora,canalizados,86
+2024,8,Sonora,presentados,384
+2024,8,Tabasco,canalizados,1389
+2024,8,Tabasco,presentados,50651
+2024,8,Tamaulipas,canalizados,39
+2024,8,Tamaulipas,presentados,47
+2024,8,Tlaxcala,canalizados,34
+2024,8,Tlaxcala,presentados,230
+2024,8,Veracruz,canalizados,1271
+2024,8,Veracruz,presentados,1571
+2024,8,Yucatán,canalizados,56
+2024,8,Yucatán,presentados,259
+2024,8,Zacatecas,canalizados,33
+2024,8,Zacatecas,presentados,175
+2024,9,Aguascalientes,canalizados,0
+2024,9,Aguascalientes,presentados,3
+2024,9,Baja California,canalizados,1033
+2024,9,Baja California,presentados,1008
+2024,9,Baja California Sur,canalizados,0
+2024,9,Baja California Sur,presentados,22
+2024,9,Campeche,canalizados,24
+2024,9,Campeche,presentados,117
+2024,9,Chiapas,canalizados,6250
+2024,9,Chiapas,presentados,16822
+2024,9,Chihuahua,canalizados,50
+2024,9,Chihuahua,presentados,84
+2024,9,Ciudad de México,canalizados,80
+2024,9,Ciudad de México,presentados,1113
+2024,9,Coahuila,canalizados,328
+2024,9,Coahuila,presentados,569
+2024,9,Colima,canalizados,0
+2024,9,Colima,presentados,0
+2024,9,Durango,canalizados,0
+2024,9,Durango,presentados,35
+2024,9,Guanajuato,canalizados,121
+2024,9,Guanajuato,presentados,88
+2024,9,Guerrero,canalizados,22
+2024,9,Guerrero,presentados,18
+2024,9,Hidalgo,canalizados,12
+2024,9,Hidalgo,presentados,136
+2024,9,Jalisco,canalizados,8
+2024,9,Jalisco,presentados,0
+2024,9,Michoacán,canalizados,0
+2024,9,Michoacán,presentados,1
+2024,9,Morelos,canalizados,2
+2024,9,Morelos,presentados,32
+2024,9,México,canalizados,67
+2024,9,México,presentados,318
+2024,9,Nayarit,canalizados,0
+2024,9,Nayarit,presentados,0
+2024,9,Nuevo León,canalizados,169
+2024,9,Nuevo León,presentados,278
+2024,9,Oaxaca,canalizados,130
+2024,9,Oaxaca,presentados,256
+2024,9,Puebla,canalizados,62
+2024,9,Puebla,presentados,263
+2024,9,Querétaro,canalizados,0
+2024,9,Querétaro,presentados,15
+2024,9,Quintana Roo,canalizados,8
+2024,9,Quintana Roo,presentados,237
+2024,9,San Luis Potosí,canalizados,7
+2024,9,San Luis Potosí,presentados,18
+2024,9,Sinaloa,canalizados,6
+2024,9,Sinaloa,presentados,61
+2024,9,Sonora,canalizados,151
+2024,9,Sonora,presentados,537
+2024,9,Tabasco,canalizados,1165
+2024,9,Tabasco,presentados,46568
+2024,9,Tamaulipas,canalizados,67
+2024,9,Tamaulipas,presentados,122
+2024,9,Tlaxcala,canalizados,35
+2024,9,Tlaxcala,presentados,229
+2024,9,Veracruz,canalizados,253
+2024,9,Veracruz,presentados,1080
+2024,9,Yucatán,canalizados,16
+2024,9,Yucatán,presentados,91
+2024,9,Zacatecas,canalizados,20
+2024,9,Zacatecas,presentados,24
+2024,10,Aguascalientes,canalizados,1
+2024,10,Aguascalientes,presentados,14
+2024,10,Baja California,canalizados,324
+2024,10,Baja California,presentados,585
+2024,10,Baja California Sur,canalizados,0
+2024,10,Baja California Sur,presentados,27
+2024,10,Campeche,canalizados,28
+2024,10,Campeche,presentados,94
+2024,10,Chiapas,canalizados,6985
+2024,10,Chiapas,presentados,18699
+2024,10,Chihuahua,canalizados,52
+2024,10,Chihuahua,presentados,79
+2024,10,Ciudad de México,canalizados,87
+2024,10,Ciudad de México,presentados,1082
+2024,10,Coahuila,canalizados,310
+2024,10,Coahuila,presentados,606
+2024,10,Colima,canalizados,0
+2024,10,Colima,presentados,3
+2024,10,Durango,canalizados,21
+2024,10,Durango,presentados,24
+2024,10,Guanajuato,canalizados,0
+2024,10,Guanajuato,presentados,0
+2024,10,Guerrero,canalizados,1
+2024,10,Guerrero,presentados,6
+2024,10,Hidalgo,canalizados,14
+2024,10,Hidalgo,presentados,80
+2024,10,Jalisco,canalizados,0
+2024,10,Jalisco,presentados,0
+2024,10,Michoacán,canalizados,0
+2024,10,Michoacán,presentados,6
+2024,10,Morelos,canalizados,11
+2024,10,Morelos,presentados,15
+2024,10,México,canalizados,40
+2024,10,México,presentados,128
+2024,10,Nayarit,canalizados,1
+2024,10,Nayarit,presentados,1
+2024,10,Nuevo León,canalizados,401
+2024,10,Nuevo León,presentados,325
+2024,10,Oaxaca,canalizados,90
+2024,10,Oaxaca,presentados,224
+2024,10,Puebla,canalizados,121
+2024,10,Puebla,presentados,420
+2024,10,Querétaro,canalizados,0
+2024,10,Querétaro,presentados,0
+2024,10,Quintana Roo,canalizados,8
+2024,10,Quintana Roo,presentados,267
+2024,10,San Luis Potosí,canalizados,0
+2024,10,San Luis Potosí,presentados,115
+2024,10,Sinaloa,canalizados,6
+2024,10,Sinaloa,presentados,60
+2024,10,Sonora,canalizados,352
+2024,10,Sonora,presentados,490
+2024,10,Tabasco,canalizados,1301
+2024,10,Tabasco,presentados,47209
+2024,10,Tamaulipas,canalizados,23
+2024,10,Tamaulipas,presentados,76
+2024,10,Tlaxcala,canalizados,18
+2024,10,Tlaxcala,presentados,116
+2024,10,Veracruz,canalizados,250
+2024,10,Veracruz,presentados,999
+2024,10,Yucatán,canalizados,36
+2024,10,Yucatán,presentados,194
+2024,10,Zacatecas,canalizados,57
+2024,10,Zacatecas,presentados,12
+2024,11,Aguascalientes,canalizados,2
+2024,11,Aguascalientes,presentados,3
+2024,11,Baja California,canalizados,177
+2024,11,Baja California,presentados,105
+2024,11,Baja California Sur,canalizados,0
+2024,11,Baja California Sur,presentados,7
+2024,11,Campeche,canalizados,49
+2024,11,Campeche,presentados,222
+2024,11,Chiapas,canalizados,7021
+2024,11,Chiapas,presentados,13501
+2024,11,Chihuahua,canalizados,96
+2024,11,Chihuahua,presentados,27
+2024,11,Ciudad de México,canalizados,107
+2024,11,Ciudad de México,presentados,2514
+2024,11,Coahuila,canalizados,281
+2024,11,Coahuila,presentados,793
+2024,11,Colima,canalizados,0
+2024,11,Colima,presentados,0
+2024,11,Durango,canalizados,30
+2024,11,Durango,presentados,25
+2024,11,Guanajuato,canalizados,0
+2024,11,Guanajuato,presentados,77
+2024,11,Guerrero,canalizados,15
+2024,11,Guerrero,presentados,0
+2024,11,Hidalgo,canalizados,7
+2024,11,Hidalgo,presentados,117
+2024,11,Jalisco,canalizados,3
+2024,11,Jalisco,presentados,0
+2024,11,Michoacán,canalizados,109
+2024,11,Michoacán,presentados,481
+2024,11,Morelos,canalizados,0
+2024,11,Morelos,presentados,4
+2024,11,México,canalizados,66
+2024,11,México,presentados,203
+2024,11,Nayarit,canalizados,10
+2024,11,Nayarit,presentados,9
+2024,11,Nuevo León,canalizados,0
+2024,11,Nuevo León,presentados,745
+2024,11,Oaxaca,canalizados,67
+2024,11,Oaxaca,presentados,401
+2024,11,Puebla,canalizados,196
+2024,11,Puebla,presentados,658
+2024,11,Querétaro,canalizados,3
+2024,11,Querétaro,presentados,5
+2024,11,Quintana Roo,canalizados,5
+2024,11,Quintana Roo,presentados,180
+2024,11,San Luis Potosí,canalizados,0
+2024,11,San Luis Potosí,presentados,105
+2024,11,Sinaloa,canalizados,5
+2024,11,Sinaloa,presentados,26
+2024,11,Sonora,canalizados,186
+2024,11,Sonora,presentados,347
+2024,11,Tabasco,canalizados,1664
+2024,11,Tabasco,presentados,45980
+2024,11,Tamaulipas,canalizados,48
+2024,11,Tamaulipas,presentados,68
+2024,11,Tlaxcala,canalizados,14
+2024,11,Tlaxcala,presentados,114
+2024,11,Veracruz,canalizados,418
+2024,11,Veracruz,presentados,386
+2024,11,Yucatán,canalizados,102
+2024,11,Yucatán,presentados,127
+2024,11,Zacatecas,canalizados,18
+2024,11,Zacatecas,presentados,41
+2024,12,Aguascalientes,canalizados,1
+2024,12,Aguascalientes,presentados,12
+2024,12,Baja California,canalizados,230
+2024,12,Baja California,presentados,135
+2024,12,Baja California Sur,canalizados,0
+2024,12,Baja California Sur,presentados,35
+2024,12,Campeche,canalizados,41
+2024,12,Campeche,presentados,162
+2024,12,Chiapas,canalizados,5960
+2024,12,Chiapas,presentados,11023
+2024,12,Chihuahua,canalizados,40
+2024,12,Chihuahua,presentados,12
+2024,12,Ciudad de México,canalizados,103
+2024,12,Ciudad de México,presentados,830
+2024,12,Coahuila,canalizados,629
+2024,12,Coahuila,presentados,1276
+2024,12,Colima,canalizados,0
+2024,12,Colima,presentados,14
+2024,12,Durango,canalizados,16
+2024,12,Durango,presentados,82
+2024,12,Guanajuato,canalizados,0
+2024,12,Guanajuato,presentados,0
+2024,12,Guerrero,canalizados,5
+2024,12,Guerrero,presentados,19
+2024,12,Hidalgo,canalizados,71
+2024,12,Hidalgo,presentados,170
+2024,12,Jalisco,canalizados,5
+2024,12,Jalisco,presentados,0
+2024,12,Michoacán,canalizados,0
+2024,12,Michoacán,presentados,10
+2024,12,Morelos,canalizados,0
+2024,12,Morelos,presentados,6
+2024,12,México,canalizados,63
+2024,12,México,presentados,247
+2024,12,Nayarit,canalizados,0
+2024,12,Nayarit,presentados,2
+2024,12,Nuevo León,canalizados,258
+2024,12,Nuevo León,presentados,620
+2024,12,Oaxaca,canalizados,132
+2024,12,Oaxaca,presentados,152
+2024,12,Puebla,canalizados,136
+2024,12,Puebla,presentados,283
+2024,12,Querétaro,canalizados,0
+2024,12,Querétaro,presentados,0
+2024,12,Quintana Roo,canalizados,10
+2024,12,Quintana Roo,presentados,167
+2024,12,San Luis Potosí,canalizados,0
+2024,12,San Luis Potosí,presentados,40
+2024,12,Sinaloa,canalizados,0
+2024,12,Sinaloa,presentados,5
+2024,12,Sonora,canalizados,230
+2024,12,Sonora,presentados,408
+2024,12,Tabasco,canalizados,2863
+2024,12,Tabasco,presentados,39074
+2024,12,Tamaulipas,canalizados,125
+2024,12,Tamaulipas,presentados,266
+2024,12,Tlaxcala,canalizados,7
+2024,12,Tlaxcala,presentados,8
+2024,12,Veracruz,canalizados,731
+2024,12,Veracruz,presentados,2151
+2024,12,Yucatán,canalizados,8
+2024,12,Yucatán,presentados,36
+2024,12,Zacatecas,canalizados,0
+2024,12,Zacatecas,presentados,2
+2025,1,Aguascalientes,canalizados,0
+2025,1,Aguascalientes,presentados,15
+2025,1,Baja California,canalizados,125
+2025,1,Baja California,presentados,151
+2025,1,Baja California Sur,canalizados,0
+2025,1,Baja California Sur,presentados,1
+2025,1,Campeche,canalizados,33
+2025,1,Campeche,presentados,132
+2025,1,Chiapas,canalizados,8629
+2025,1,Chiapas,presentados,11443
+2025,1,Chihuahua,canalizados,21
+2025,1,Chihuahua,presentados,75
+2025,1,Ciudad de México,canalizados,206
+2025,1,Ciudad de México,presentados,539
+2025,1,Coahuila,canalizados,660
+2025,1,Coahuila,presentados,568
+2025,1,Colima,canalizados,0
+2025,1,Colima,presentados,1
+2025,1,Durango,canalizados,7
+2025,1,Durango,presentados,23
+2025,1,Guanajuato,canalizados,10
+2025,1,Guanajuato,presentados,37
+2025,1,Guerrero,canalizados,7
+2025,1,Guerrero,presentados,27
+2025,1,Hidalgo,canalizados,64
+2025,1,Hidalgo,presentados,140
+2025,1,Jalisco,canalizados,12
+2025,1,Jalisco,presentados,1
+2025,1,Michoacán,canalizados,2
+2025,1,Michoacán,presentados,11
+2025,1,Morelos,canalizados,0
+2025,1,Morelos,presentados,9
+2025,1,México,canalizados,141
+2025,1,México,presentados,190
+2025,1,Nayarit,canalizados,0
+2025,1,Nayarit,presentados,2
+2025,1,Nuevo León,canalizados,239
+2025,1,Nuevo León,presentados,297
+2025,1,Oaxaca,canalizados,114
+2025,1,Oaxaca,presentados,144
+2025,1,Puebla,canalizados,137
+2025,1,Puebla,presentados,226
+2025,1,Querétaro,canalizados,0
+2025,1,Querétaro,presentados,0
+2025,1,Quintana Roo,canalizados,17
+2025,1,Quintana Roo,presentados,122
+2025,1,San Luis Potosí,canalizados,16
+2025,1,San Luis Potosí,presentados,22
+2025,1,Sinaloa,canalizados,5
+2025,1,Sinaloa,presentados,16
+2025,1,Sonora,canalizados,208
+2025,1,Sonora,presentados,442
+2025,1,Tabasco,canalizados,582
+2025,1,Tabasco,presentados,40954
+2025,1,Tamaulipas,canalizados,258
+2025,1,Tamaulipas,presentados,237
+2025,1,Tlaxcala,canalizados,171
+2025,1,Tlaxcala,presentados,28
+2025,1,Veracruz,canalizados,1140
+2025,1,Veracruz,presentados,1133
+2025,1,Yucatán,canalizados,6
+2025,1,Yucatán,presentados,52
+2025,1,Zacatecas,canalizados,4
+2025,1,Zacatecas,presentados,4
+2025,2,Aguascalientes,canalizados,0
+2025,2,Aguascalientes,presentados,15
+2025,2,Baja California,canalizados,37
+2025,2,Baja California,presentados,161
+2025,2,Baja California Sur,canalizados,0
+2025,2,Baja California Sur,presentados,11
+2025,2,Campeche,canalizados,16
+2025,2,Campeche,presentados,132
+2025,2,Chiapas,canalizados,2894
+2025,2,Chiapas,presentados,1682
+2025,2,Chihuahua,canalizados,4
+2025,2,Chihuahua,presentados,40
+2025,2,Ciudad de México,canalizados,103
+2025,2,Ciudad de México,presentados,264
+2025,2,Coahuila,canalizados,17
+2025,2,Coahuila,presentados,402
+2025,2,Colima,canalizados,0
+2025,2,Colima,presentados,1
+2025,2,Durango,canalizados,4
+2025,2,Durango,presentados,12
+2025,2,Guanajuato,canalizados,8
+2025,2,Guanajuato,presentados,10
+2025,2,Guerrero,canalizados,9
+2025,2,Guerrero,presentados,12
+2025,2,Hidalgo,canalizados,29
+2025,2,Hidalgo,presentados,51
+2025,2,Jalisco,canalizados,12
+2025,2,Jalisco,presentados,0
+2025,2,Michoacán,canalizados,0
+2025,2,Michoacán,presentados,12
+2025,2,Morelos,canalizados,0
+2025,2,Morelos,presentados,2
+2025,2,México,canalizados,74
+2025,2,México,presentados,69
+2025,2,Nayarit,canalizados,0
+2025,2,Nayarit,presentados,0
+2025,2,Nuevo León,canalizados,75
+2025,2,Nuevo León,presentados,118
+2025,2,Oaxaca,canalizados,101
+2025,2,Oaxaca,presentados,160
+2025,2,Puebla,canalizados,33
+2025,2,Puebla,presentados,81
+2025,2,Querétaro,canalizados,1
+2025,2,Querétaro,presentados,0
+2025,2,Quintana Roo,canalizados,20
+2025,2,Quintana Roo,presentados,77
+2025,2,San Luis Potosí,canalizados,0
+2025,2,San Luis Potosí,presentados,20
+2025,2,Sinaloa,canalizados,0
+2025,2,Sinaloa,presentados,2
+2025,2,Sonora,canalizados,83
+2025,2,Sonora,presentados,665
+2025,2,Tabasco,canalizados,570
+2025,2,Tabasco,presentados,14555
+2025,2,Tamaulipas,canalizados,74
+2025,2,Tamaulipas,presentados,137
+2025,2,Tlaxcala,canalizados,53
+2025,2,Tlaxcala,presentados,232
+2025,2,Veracruz,canalizados,465
+2025,2,Veracruz,presentados,765
+2025,2,Yucatán,canalizados,8
+2025,2,Yucatán,presentados,42
+2025,2,Zacatecas,canalizados,0
+2025,2,Zacatecas,presentados,3
+2025,3,Aguascalientes,canalizados,0
+2025,3,Aguascalientes,presentados,0
+2025,3,Baja California,canalizados,125
+2025,3,Baja California,presentados,314
+2025,3,Baja California Sur,canalizados,0
+2025,3,Baja California Sur,presentados,2
+2025,3,Campeche,canalizados,2
+2025,3,Campeche,presentados,74
+2025,3,Chiapas,canalizados,1297
+2025,3,Chiapas,presentados,2177
+2025,3,Chihuahua,canalizados,16
+2025,3,Chihuahua,presentados,99
+2025,3,Ciudad de México,canalizados,94
+2025,3,Ciudad de México,presentados,187
+2025,3,Coahuila,canalizados,20
+2025,3,Coahuila,presentados,153
+2025,3,Colima,canalizados,0
+2025,3,Colima,presentados,3
+2025,3,Durango,canalizados,4
+2025,3,Durango,presentados,4
+2025,3,Guanajuato,canalizados,1
+2025,3,Guanajuato,presentados,14
+2025,3,Guerrero,canalizados,3
+2025,3,Guerrero,presentados,9
+2025,3,Hidalgo,canalizados,10
+2025,3,Hidalgo,presentados,36
+2025,3,Jalisco,canalizados,6
+2025,3,Jalisco,presentados,2
+2025,3,Michoacán,canalizados,5
+2025,3,Michoacán,presentados,1
+2025,3,Morelos,canalizados,3
+2025,3,Morelos,presentados,2
+2025,3,México,canalizados,5
+2025,3,México,presentados,29
+2025,3,Nayarit,canalizados,0
+2025,3,Nayarit,presentados,1
+2025,3,Nuevo León,canalizados,40
+2025,3,Nuevo León,presentados,101
+2025,3,Oaxaca,canalizados,22
+2025,3,Oaxaca,presentados,41
+2025,3,Puebla,canalizados,31
+2025,3,Puebla,presentados,83
+2025,3,Querétaro,canalizados,0
+2025,3,Querétaro,presentados,0
+2025,3,Quintana Roo,canalizados,8
+2025,3,Quintana Roo,presentados,39
+2025,3,San Luis Potosí,canalizados,5
+2025,3,San Luis Potosí,presentados,16
+2025,3,Sinaloa,canalizados,0
+2025,3,Sinaloa,presentados,7
+2025,3,Sonora,canalizados,23
+2025,3,Sonora,presentados,607
+2025,3,Tabasco,canalizados,274
+2025,3,Tabasco,presentados,8185
+2025,3,Tamaulipas,canalizados,31
+2025,3,Tamaulipas,presentados,59
+2025,3,Tlaxcala,canalizados,7
+2025,3,Tlaxcala,presentados,141
+2025,3,Veracruz,canalizados,92
+2025,3,Veracruz,presentados,243
+2025,3,Yucatán,canalizados,2
+2025,3,Yucatán,presentados,10
+2025,3,Zacatecas,canalizados,0
+2025,3,Zacatecas,presentados,10
+2025,4,Aguascalientes,canalizados,0
+2025,4,Aguascalientes,presentados,1
+2025,4,Baja California,canalizados,74
+2025,4,Baja California,presentados,142
+2025,4,Baja California Sur,canalizados,0
+2025,4,Baja California Sur,presentados,12
+2025,4,Campeche,canalizados,3
+2025,4,Campeche,presentados,82
+2025,4,Chiapas,canalizados,663
+2025,4,Chiapas,presentados,1330
+2025,4,Chihuahua,canalizados,13
+2025,4,Chihuahua,presentados,0
+2025,4,Ciudad de México,canalizados,42
+2025,4,Ciudad de México,presentados,86
+2025,4,Coahuila,canalizados,45
+2025,4,Coahuila,presentados,74
+2025,4,Colima,canalizados,0
+2025,4,Colima,presentados,1
+2025,4,Durango,canalizados,0
+2025,4,Durango,presentados,19
+2025,4,Guanajuato,canalizados,6
+2025,4,Guanajuato,presentados,27
+2025,4,Guerrero,canalizados,2
+2025,4,Guerrero,presentados,11
+2025,4,Hidalgo,canalizados,4
+2025,4,Hidalgo,presentados,28
+2025,4,Jalisco,canalizados,2
+2025,4,Jalisco,presentados,1
+2025,4,Michoacán,canalizados,0
+2025,4,Michoacán,presentados,2
+2025,4,Morelos,canalizados,0
+2025,4,Morelos,presentados,6
+2025,4,México,canalizados,6
+2025,4,México,presentados,22
+2025,4,Nayarit,canalizados,2
+2025,4,Nayarit,presentados,0
+2025,4,Nuevo León,canalizados,39
+2025,4,Nuevo León,presentados,147
+2025,4,Oaxaca,canalizados,27
+2025,4,Oaxaca,presentados,83
+2025,4,Puebla,canalizados,6
+2025,4,Puebla,presentados,44
+2025,4,Querétaro,canalizados,0
+2025,4,Querétaro,presentados,2
+2025,4,Quintana Roo,canalizados,1
+2025,4,Quintana Roo,presentados,33
+2025,4,San Luis Potosí,canalizados,0
+2025,4,San Luis Potosí,presentados,29
+2025,4,Sinaloa,canalizados,0
+2025,4,Sinaloa,presentados,0
+2025,4,Sonora,canalizados,12
+2025,4,Sonora,presentados,67
+2025,4,Tabasco,canalizados,203
+2025,4,Tabasco,presentados,1987
+2025,4,Tamaulipas,canalizados,34
+2025,4,Tamaulipas,presentados,42
+2025,4,Tlaxcala,canalizados,4
+2025,4,Tlaxcala,presentados,59
+2025,4,Veracruz,canalizados,91
+2025,4,Veracruz,presentados,221
+2025,4,Yucatán,canalizados,2
+2025,4,Yucatán,presentados,4
+2025,4,Zacatecas,canalizados,3
+2025,4,Zacatecas,presentados,11
+2025,5,Aguascalientes,canalizados,0
+2025,5,Aguascalientes,presentados,1
+2025,5,Baja California,canalizados,67
+2025,5,Baja California,presentados,158
+2025,5,Baja California Sur,canalizados,0
+2025,5,Baja California Sur,presentados,2
+2025,5,Campeche,canalizados,4
+2025,5,Campeche,presentados,27
+2025,5,Chiapas,canalizados,596
+2025,5,Chiapas,presentados,1424
+2025,5,Chihuahua,canalizados,24
+2025,5,Chihuahua,presentados,44
+2025,5,Ciudad de México,canalizados,73
+2025,5,Ciudad de México,presentados,112
+2025,5,Coahuila,canalizados,33
+2025,5,Coahuila,presentados,55
+2025,5,Colima,canalizados,0
+2025,5,Colima,presentados,0
+2025,5,Durango,canalizados,5
+2025,5,Durango,presentados,5
+2025,5,Guanajuato,canalizados,1
+2025,5,Guanajuato,presentados,63
+2025,5,Guerrero,canalizados,5
+2025,5,Guerrero,presentados,10
+2025,5,Hidalgo,canalizados,13
+2025,5,Hidalgo,presentados,39
+2025,5,Jalisco,canalizados,3
+2025,5,Jalisco,presentados,3
+2025,5,Michoacán,canalizados,3
+2025,5,Michoacán,presentados,5
+2025,5,Morelos,canalizados,0
+2025,5,Morelos,presentados,11
+2025,5,México,canalizados,1
+2025,5,México,presentados,22
+2025,5,Nayarit,canalizados,0
+2025,5,Nayarit,presentados,0
+2025,5,Nuevo León,canalizados,30
+2025,5,Nuevo León,presentados,159
+2025,5,Oaxaca,canalizados,47
+2025,5,Oaxaca,presentados,121
+2025,5,Puebla,canalizados,13
+2025,5,Puebla,presentados,27
+2025,5,Querétaro,canalizados,5
+2025,5,Querétaro,presentados,8
+2025,5,Quintana Roo,canalizados,6
+2025,5,Quintana Roo,presentados,44
+2025,5,San Luis Potosí,canalizados,0
+2025,5,San Luis Potosí,presentados,22
+2025,5,Sinaloa,canalizados,0
+2025,5,Sinaloa,presentados,0
+2025,5,Sonora,canalizados,23
+2025,5,Sonora,presentados,89
+2025,5,Tabasco,canalizados,166
+2025,5,Tabasco,presentados,1604
+2025,5,Tamaulipas,canalizados,21
+2025,5,Tamaulipas,presentados,44
+2025,5,Tlaxcala,canalizados,5
+2025,5,Tlaxcala,presentados,39
+2025,5,Veracruz,canalizados,24
+2025,5,Veracruz,presentados,66
+2025,5,Yucatán,canalizados,0
+2025,5,Yucatán,presentados,51
+2025,5,Zacatecas,canalizados,2
+2025,5,Zacatecas,presentados,2
+2025,6,Aguascalientes,canalizados,0
+2025,6,Aguascalientes,presentados,1
+2025,6,Baja California,canalizados,76
+2025,6,Baja California,presentados,139
+2025,6,Baja California Sur,canalizados,0
+2025,6,Baja California Sur,presentados,6
+2025,6,Campeche,canalizados,5
+2025,6,Campeche,presentados,13
+2025,6,Chiapas,canalizados,457
+2025,6,Chiapas,presentados,1114
+2025,6,Chihuahua,canalizados,47
+2025,6,Chihuahua,presentados,87
+2025,6,Ciudad de México,canalizados,109
+2025,6,Ciudad de México,presentados,156
+2025,6,Coahuila,canalizados,6
+2025,6,Coahuila,presentados,67
+2025,6,Colima,canalizados,0
+2025,6,Colima,presentados,3
+2025,6,Durango,canalizados,0
+2025,6,Durango,presentados,7
+2025,6,Guanajuato,canalizados,10
+2025,6,Guanajuato,presentados,45
+2025,6,Guerrero,canalizados,7
+2025,6,Guerrero,presentados,6
+2025,6,Hidalgo,canalizados,10
+2025,6,Hidalgo,presentados,37
+2025,6,Jalisco,canalizados,14
+2025,6,Jalisco,presentados,7
+2025,6,Michoacán,canalizados,0
+2025,6,Michoacán,presentados,8
+2025,6,Morelos,canalizados,0
+2025,6,Morelos,presentados,8
+2025,6,México,canalizados,30
+2025,6,México,presentados,51
+2025,6,Nayarit,canalizados,0
+2025,6,Nayarit,presentados,1
+2025,6,Nuevo León,canalizados,44
+2025,6,Nuevo León,presentados,117
+2025,6,Oaxaca,canalizados,32
+2025,6,Oaxaca,presentados,79
+2025,6,Puebla,canalizados,16
+2025,6,Puebla,presentados,26
+2025,6,Querétaro,canalizados,0
+2025,6,Querétaro,presentados,21
+2025,6,Quintana Roo,canalizados,0
+2025,6,Quintana Roo,presentados,53
+2025,6,San Luis Potosí,canalizados,0
+2025,6,San Luis Potosí,presentados,39
+2025,6,Sinaloa,canalizados,5
+2025,6,Sinaloa,presentados,0
+2025,6,Sonora,canalizados,12
+2025,6,Sonora,presentados,249
+2025,6,Tabasco,canalizados,73
+2025,6,Tabasco,presentados,2243
+2025,6,Tamaulipas,canalizados,8
+2025,6,Tamaulipas,presentados,36
+2025,6,Tlaxcala,canalizados,10
+2025,6,Tlaxcala,presentados,44
+2025,6,Veracruz,canalizados,11
+2025,6,Veracruz,presentados,118
+2025,6,Yucatán,canalizados,2
+2025,6,Yucatán,presentados,26
+2025,6,Zacatecas,canalizados,0
+2025,6,Zacatecas,presentados,18
+2025,7,Aguascalientes,canalizados,1
+2025,7,Aguascalientes,presentados,5
+2025,7,Baja California,canalizados,72
+2025,7,Baja California,presentados,134
+2025,7,Baja California Sur,canalizados,0
+2025,7,Baja California Sur,presentados,9
+2025,7,Campeche,canalizados,8
+2025,7,Campeche,presentados,19
+2025,7,Chiapas,canalizados,406
+2025,7,Chiapas,presentados,837
+2025,7,Chihuahua,canalizados,8
+2025,7,Chihuahua,presentados,102
+2025,7,Ciudad de México,canalizados,87
+2025,7,Ciudad de México,presentados,172
+2025,7,Coahuila,canalizados,14
+2025,7,Coahuila,presentados,108
+2025,7,Colima,canalizados,0
+2025,7,Colima,presentados,1
+2025,7,Durango,canalizados,0
+2025,7,Durango,presentados,2
+2025,7,Guanajuato,canalizados,0
+2025,7,Guanajuato,presentados,19
+2025,7,Guerrero,canalizados,0
+2025,7,Guerrero,presentados,5
+2025,7,Hidalgo,canalizados,4
+2025,7,Hidalgo,presentados,35
+2025,7,Jalisco,canalizados,6
+2025,7,Jalisco,presentados,5
+2025,7,Michoacán,canalizados,5
+2025,7,Michoacán,presentados,11
+2025,7,Morelos,canalizados,0
+2025,7,Morelos,presentados,17
+2025,7,México,canalizados,10
+2025,7,México,presentados,28
+2025,7,Nayarit,canalizados,0
+2025,7,Nayarit,presentados,2
+2025,7,Nuevo León,canalizados,38
+2025,7,Nuevo León,presentados,92
+2025,7,Oaxaca,canalizados,29
+2025,7,Oaxaca,presentados,101
+2025,7,Puebla,canalizados,4
+2025,7,Puebla,presentados,35
+2025,7,Querétaro,canalizados,5
+2025,7,Querétaro,presentados,46
+2025,7,Quintana Roo,canalizados,0
+2025,7,Quintana Roo,presentados,84
+2025,7,San Luis Potosí,canalizados,18
+2025,7,San Luis Potosí,presentados,63
+2025,7,Sinaloa,canalizados,0
+2025,7,Sinaloa,presentados,3
+2025,7,Sonora,canalizados,11
+2025,7,Sonora,presentados,241
+2025,7,Tabasco,canalizados,84
+2025,7,Tabasco,presentados,2008
+2025,7,Tamaulipas,canalizados,41
+2025,7,Tamaulipas,presentados,32
+2025,7,Tlaxcala,canalizados,9
+2025,7,Tlaxcala,presentados,35
+2025,7,Veracruz,canalizados,16
+2025,7,Veracruz,presentados,111
+2025,7,Yucatán,canalizados,0
+2025,7,Yucatán,presentados,24
+2025,7,Zacatecas,canalizados,0
+2025,7,Zacatecas,presentados,2
+2025,8,Aguascalientes,canalizados,0
+2025,8,Aguascalientes,presentados,1
+2025,8,Baja California,canalizados,46
+2025,8,Baja California,presentados,88
+2025,8,Baja California Sur,canalizados,0
+2025,8,Baja California Sur,presentados,1
+2025,8,Campeche,canalizados,7
+2025,8,Campeche,presentados,23
+2025,8,Chiapas,canalizados,577
+2025,8,Chiapas,presentados,791
+2025,8,Chihuahua,canalizados,8
+2025,8,Chihuahua,presentados,142
+2025,8,Ciudad de México,canalizados,62
+2025,8,Ciudad de México,presentados,156
+2025,8,Coahuila,canalizados,36
+2025,8,Coahuila,presentados,62
+2025,8,Colima,canalizados,0
+2025,8,Colima,presentados,3
+2025,8,Durango,canalizados,0
+2025,8,Durango,presentados,11
+2025,8,Guanajuato,canalizados,4
+2025,8,Guanajuato,presentados,62
+2025,8,Guerrero,canalizados,3
+2025,8,Guerrero,presentados,3
+2025,8,Hidalgo,canalizados,3
+2025,8,Hidalgo,presentados,28
+2025,8,Jalisco,canalizados,0
+2025,8,Jalisco,presentados,19
+2025,8,Michoacán,canalizados,7
+2025,8,Michoacán,presentados,4
+2025,8,Morelos,canalizados,0
+2025,8,Morelos,presentados,8
+2025,8,México,canalizados,8
+2025,8,México,presentados,26
+2025,8,Nayarit,canalizados,0
+2025,8,Nayarit,presentados,1
+2025,8,Nuevo León,canalizados,23
+2025,8,Nuevo León,presentados,107
+2025,8,Oaxaca,canalizados,25
+2025,8,Oaxaca,presentados,94
+2025,8,Puebla,canalizados,2
+2025,8,Puebla,presentados,51
+2025,8,Querétaro,canalizados,3
+2025,8,Querétaro,presentados,36
+2025,8,Quintana Roo,canalizados,4
+2025,8,Quintana Roo,presentados,63
+2025,8,San Luis Potosí,canalizados,0
+2025,8,San Luis Potosí,presentados,90
+2025,8,Sinaloa,canalizados,4
+2025,8,Sinaloa,presentados,2
+2025,8,Sonora,canalizados,16
+2025,8,Sonora,presentados,387
+2025,8,Tabasco,canalizados,162
+2025,8,Tabasco,presentados,1602
+2025,8,Tamaulipas,canalizados,9
+2025,8,Tamaulipas,presentados,20
+2025,8,Tlaxcala,canalizados,15
+2025,8,Tlaxcala,presentados,52
+2025,8,Veracruz,canalizados,12
+2025,8,Veracruz,presentados,93
+2025,8,Yucatán,canalizados,3
+2025,8,Yucatán,presentados,50
+2025,8,Zacatecas,canalizados,0
+2025,8,Zacatecas,presentados,5
+2025,9,Aguascalientes,canalizados,0
+2025,9,Aguascalientes,presentados,1
+2025,9,Baja California,canalizados,24
+2025,9,Baja California,presentados,56
+2025,9,Baja California Sur,canalizados,0
+2025,9,Baja California Sur,presentados,4
+2025,9,Campeche,canalizados,7
+2025,9,Campeche,presentados,81
+2025,9,Chiapas,canalizados,485
+2025,9,Chiapas,presentados,1041
+2025,9,Chihuahua,canalizados,52
+2025,9,Chihuahua,presentados,205
+2025,9,Ciudad de México,canalizados,63
+2025,9,Ciudad de México,presentados,147
+2025,9,Coahuila,canalizados,47
+2025,9,Coahuila,presentados,166
+2025,9,Colima,canalizados,0
+2025,9,Colima,presentados,0
+2025,9,Durango,canalizados,15
+2025,9,Durango,presentados,5
+2025,9,Guanajuato,canalizados,0
+2025,9,Guanajuato,presentados,39
+2025,9,Guerrero,canalizados,4
+2025,9,Guerrero,presentados,18
+2025,9,Hidalgo,canalizados,6
+2025,9,Hidalgo,presentados,38
+2025,9,Jalisco,canalizados,0
+2025,9,Jalisco,presentados,13
+2025,9,Michoacán,canalizados,0
+2025,9,Michoacán,presentados,9
+2025,9,Morelos,canalizados,0
+2025,9,Morelos,presentados,18
+2025,9,México,canalizados,5
+2025,9,México,presentados,49
+2025,9,Nayarit,canalizados,0
+2025,9,Nayarit,presentados,2
+2025,9,Nuevo León,canalizados,21
+2025,9,Nuevo León,presentados,85
+2025,9,Oaxaca,canalizados,22
+2025,9,Oaxaca,presentados,60
+2025,9,Puebla,canalizados,4
+2025,9,Puebla,presentados,48
+2025,9,Querétaro,canalizados,2
+2025,9,Querétaro,presentados,37
+2025,9,Quintana Roo,canalizados,3
+2025,9,Quintana Roo,presentados,87
+2025,9,San Luis Potosí,canalizados,33
+2025,9,San Luis Potosí,presentados,72
+2025,9,Sinaloa,canalizados,0
+2025,9,Sinaloa,presentados,5
+2025,9,Sonora,canalizados,24
+2025,9,Sonora,presentados,516
+2025,9,Tabasco,canalizados,55
+2025,9,Tabasco,presentados,758
+2025,9,Tamaulipas,canalizados,18
+2025,9,Tamaulipas,presentados,48
+2025,9,Tlaxcala,canalizados,8
+2025,9,Tlaxcala,presentados,50
+2025,9,Veracruz,canalizados,31
+2025,9,Veracruz,presentados,109
+2025,9,Yucatán,canalizados,5
+2025,9,Yucatán,presentados,85
+2025,9,Zacatecas,canalizados,0
+2025,9,Zacatecas,presentados,8
+2025,10,Aguascalientes,canalizados,0
+2025,10,Aguascalientes,presentados,1
+2025,10,Baja California,canalizados,32
+2025,10,Baja California,presentados,65
+2025,10,Baja California Sur,canalizados,0
+2025,10,Baja California Sur,presentados,15
+2025,10,Campeche,canalizados,4
+2025,10,Campeche,presentados,13
+2025,10,Chiapas,canalizados,803
+2025,10,Chiapas,presentados,1790
+2025,10,Chihuahua,canalizados,30
+2025,10,Chihuahua,presentados,160
+2025,10,Ciudad de México,canalizados,45
+2025,10,Ciudad de México,presentados,147
+2025,10,Coahuila,canalizados,37
+2025,10,Coahuila,presentados,69
+2025,10,Colima,canalizados,0
+2025,10,Colima,presentados,6
+2025,10,Durango,canalizados,2
+2025,10,Durango,presentados,8
+2025,10,Guanajuato,canalizados,0
+2025,10,Guanajuato,presentados,65
+2025,10,Guerrero,canalizados,0
+2025,10,Guerrero,presentados,11
+2025,10,Hidalgo,canalizados,0
+2025,10,Hidalgo,presentados,16
+2025,10,Jalisco,canalizados,1
+2025,10,Jalisco,presentados,5
+2025,10,Michoacán,canalizados,0
+2025,10,Michoacán,presentados,2
+2025,10,Morelos,canalizados,0
+2025,10,Morelos,presentados,11
+2025,10,México,canalizados,1
+2025,10,México,presentados,57
+2025,10,Nayarit,canalizados,0
+2025,10,Nayarit,presentados,1
+2025,10,Nuevo León,canalizados,14
+2025,10,Nuevo León,presentados,141
+2025,10,Oaxaca,canalizados,18
+2025,10,Oaxaca,presentados,204
+2025,10,Puebla,canalizados,4
+2025,10,Puebla,presentados,55
+2025,10,Querétaro,canalizados,1
+2025,10,Querétaro,presentados,35
+2025,10,Quintana Roo,canalizados,3
+2025,10,Quintana Roo,presentados,82
+2025,10,San Luis Potosí,canalizados,34
+2025,10,San Luis Potosí,presentados,99
+2025,10,Sinaloa,canalizados,3
+2025,10,Sinaloa,presentados,0
+2025,10,Sonora,canalizados,22
+2025,10,Sonora,presentados,541
+2025,10,Tabasco,canalizados,107
+2025,10,Tabasco,presentados,743
+2025,10,Tamaulipas,canalizados,5
+2025,10,Tamaulipas,presentados,33
+2025,10,Tlaxcala,canalizados,15
+2025,10,Tlaxcala,presentados,52
+2025,10,Veracruz,canalizados,44
+2025,10,Veracruz,presentados,211
+2025,10,Yucatán,canalizados,0
+2025,10,Yucatán,presentados,43
+2025,10,Zacatecas,canalizados,0
+2025,10,Zacatecas,presentados,15
+2025,11,Aguascalientes,canalizados,0
+2025,11,Aguascalientes,presentados,1
+2025,11,Baja California,canalizados,49
+2025,11,Baja California,presentados,83
+2025,11,Baja California Sur,canalizados,0
+2025,11,Baja California Sur,presentados,38
+2025,11,Campeche,canalizados,3
+2025,11,Campeche,presentados,13
+2025,11,Chiapas,canalizados,500
+2025,11,Chiapas,presentados,1274
+2025,11,Chihuahua,canalizados,0
+2025,11,Chihuahua,presentados,152
+2025,11,Ciudad de México,canalizados,22
+2025,11,Ciudad de México,presentados,118
+2025,11,Coahuila,canalizados,22
+2025,11,Coahuila,presentados,49
+2025,11,Colima,canalizados,0
+2025,11,Colima,presentados,1
+2025,11,Durango,canalizados,0
+2025,11,Durango,presentados,10
+2025,11,Guanajuato,canalizados,1
+2025,11,Guanajuato,presentados,42
+2025,11,Guerrero,canalizados,4
+2025,11,Guerrero,presentados,6
+2025,11,Hidalgo,canalizados,0
+2025,11,Hidalgo,presentados,10
+2025,11,Jalisco,canalizados,0
+2025,11,Jalisco,presentados,2
+2025,11,Michoacán,canalizados,0
+2025,11,Michoacán,presentados,10
+2025,11,Morelos,canalizados,0
+2025,11,Morelos,presentados,9
+2025,11,México,canalizados,14
+2025,11,México,presentados,62
+2025,11,Nayarit,canalizados,0
+2025,11,Nayarit,presentados,1
+2025,11,Nuevo León,canalizados,23
+2025,11,Nuevo León,presentados,98
+2025,11,Oaxaca,canalizados,33
+2025,11,Oaxaca,presentados,59
+2025,11,Puebla,canalizados,3
+2025,11,Puebla,presentados,37
+2025,11,Querétaro,canalizados,4
+2025,11,Querétaro,presentados,10
+2025,11,Quintana Roo,canalizados,1
+2025,11,Quintana Roo,presentados,85
+2025,11,San Luis Potosí,canalizados,42
+2025,11,San Luis Potosí,presentados,102
+2025,11,Sinaloa,canalizados,0
+2025,11,Sinaloa,presentados,5
+2025,11,Sonora,canalizados,37
+2025,11,Sonora,presentados,338
+2025,11,Tabasco,canalizados,174
+2025,11,Tabasco,presentados,625
+2025,11,Tamaulipas,canalizados,7
+2025,11,Tamaulipas,presentados,44
+2025,11,Tlaxcala,canalizados,17
+2025,11,Tlaxcala,presentados,69
+2025,11,Veracruz,canalizados,16
+2025,11,Veracruz,presentados,104
+2025,11,Yucatán,canalizados,0
+2025,11,Yucatán,presentados,81
+2025,11,Zacatecas,canalizados,0
+2025,11,Zacatecas,presentados,9
+2025,12,Aguascalientes,canalizados,0
+2025,12,Aguascalientes,presentados,1
+2025,12,Baja California,canalizados,64
+2025,12,Baja California,presentados,66
+2025,12,Baja California Sur,canalizados,0
+2025,12,Baja California Sur,presentados,7
+2025,12,Campeche,canalizados,2
+2025,12,Campeche,presentados,4
+2025,12,Chiapas,canalizados,384
+2025,12,Chiapas,presentados,1164
+2025,12,Chihuahua,canalizados,0
+2025,12,Chihuahua,presentados,305
+2025,12,Ciudad de México,canalizados,19
+2025,12,Ciudad de México,presentados,97
+2025,12,Coahuila,canalizados,18
+2025,12,Coahuila,presentados,46
+2025,12,Colima,canalizados,0
+2025,12,Colima,presentados,3
+2025,12,Durango,canalizados,0
+2025,12,Durango,presentados,0
+2025,12,Guanajuato,canalizados,0
+2025,12,Guanajuato,presentados,37
+2025,12,Guerrero,canalizados,0
+2025,12,Guerrero,presentados,3
+2025,12,Hidalgo,canalizados,3
+2025,12,Hidalgo,presentados,25
+2025,12,Jalisco,canalizados,1
+2025,12,Jalisco,presentados,2
+2025,12,Michoacán,canalizados,0
+2025,12,Michoacán,presentados,1
+2025,12,Morelos,canalizados,0
+2025,12,Morelos,presentados,8
+2025,12,México,canalizados,0
+2025,12,México,presentados,33
+2025,12,Nayarit,canalizados,0
+2025,12,Nayarit,presentados,0
+2025,12,Nuevo León,canalizados,13
+2025,12,Nuevo León,presentados,75
+2025,12,Oaxaca,canalizados,16
+2025,12,Oaxaca,presentados,51
+2025,12,Puebla,canalizados,0
+2025,12,Puebla,presentados,41
+2025,12,Querétaro,canalizados,0
+2025,12,Querétaro,presentados,17
+2025,12,Quintana Roo,canalizados,4
+2025,12,Quintana Roo,presentados,74
+2025,12,San Luis Potosí,canalizados,0
+2025,12,San Luis Potosí,presentados,69
+2025,12,Sinaloa,canalizados,0
+2025,12,Sinaloa,presentados,3
+2025,12,Sonora,canalizados,39
+2025,12,Sonora,presentados,426
+2025,12,Tabasco,canalizados,130
+2025,12,Tabasco,presentados,467
+2025,12,Tamaulipas,canalizados,4
+2025,12,Tamaulipas,presentados,30
+2025,12,Tlaxcala,canalizados,22
+2025,12,Tlaxcala,presentados,53
+2025,12,Veracruz,canalizados,3
+2025,12,Veracruz,presentados,67
+2025,12,Yucatán,canalizados,2
+2025,12,Yucatán,presentados,52
+2025,12,Zacatecas,canalizados,7
+2025,12,Zacatecas,presentados,7
+2026,1,Aguascalientes,canalizados,0
+2026,1,Aguascalientes,presentados,0
+2026,1,Baja California,canalizados,22
+2026,1,Baja California,presentados,65
+2026,1,Baja California Sur,canalizados,0
+2026,1,Baja California Sur,presentados,6
+2026,1,Campeche,canalizados,0
+2026,1,Campeche,presentados,20
+2026,1,Chiapas,canalizados,419
+2026,1,Chiapas,presentados,715
+2026,1,Chihuahua,canalizados,48
+2026,1,Chihuahua,presentados,572
+2026,1,Ciudad de México,canalizados,30
+2026,1,Ciudad de México,presentados,128
+2026,1,Coahuila,canalizados,52
+2026,1,Coahuila,presentados,104
+2026,1,Colima,canalizados,0
+2026,1,Colima,presentados,1
+2026,1,Durango,canalizados,0
+2026,1,Durango,presentados,3
+2026,1,Guanajuato,canalizados,0
+2026,1,Guanajuato,presentados,15
+2026,1,Guerrero,canalizados,0
+2026,1,Guerrero,presentados,2
+2026,1,Hidalgo,canalizados,0
+2026,1,Hidalgo,presentados,29
+2026,1,Jalisco,canalizados,4
+2026,1,Jalisco,presentados,21
+2026,1,Michoacán,canalizados,0
+2026,1,Michoacán,presentados,9
+2026,1,Morelos,canalizados,0
+2026,1,Morelos,presentados,12
+2026,1,México,canalizados,2
+2026,1,México,presentados,28
+2026,1,Nayarit,canalizados,0
+2026,1,Nayarit,presentados,1
+2026,1,Nuevo León,canalizados,5
+2026,1,Nuevo León,presentados,71
+2026,1,Oaxaca,canalizados,16
+2026,1,Oaxaca,presentados,50
+2026,1,Puebla,canalizados,0
+2026,1,Puebla,presentados,34
+2026,1,Querétaro,canalizados,0
+2026,1,Querétaro,presentados,10
+2026,1,Quintana Roo,canalizados,5
+2026,1,Quintana Roo,presentados,61
+2026,1,San Luis Potosí,canalizados,6
+2026,1,San Luis Potosí,presentados,45
+2026,1,Sinaloa,canalizados,0
+2026,1,Sinaloa,presentados,5
+2026,1,Sonora,canalizados,13
+2026,1,Sonora,presentados,572
+2026,1,Tabasco,canalizados,127
+2026,1,Tabasco,presentados,470
+2026,1,Tamaulipas,canalizados,46
+2026,1,Tamaulipas,presentados,49
+2026,1,Tlaxcala,canalizados,0
+2026,1,Tlaxcala,presentados,25
+2026,1,Veracruz,canalizados,5
+2026,1,Veracruz,presentados,58
+2026,1,Yucatán,canalizados,2
+2026,1,Yucatán,presentados,34
+2026,1,Zacatecas,canalizados,0
+2026,1,Zacatecas,presentados,5
+2026,2,Aguascalientes,canalizados,0
+2026,2,Aguascalientes,presentados,0
+2026,2,Baja California,canalizados,9
+2026,2,Baja California,presentados,62
+2026,2,Baja California Sur,canalizados,0
+2026,2,Baja California Sur,presentados,5
+2026,2,Campeche,canalizados,1
+2026,2,Campeche,presentados,13
+2026,2,Chiapas,canalizados,419
+2026,2,Chiapas,presentados,929
+2026,2,Chihuahua,canalizados,23
+2026,2,Chihuahua,presentados,261
+2026,2,Ciudad de México,canalizados,29
+2026,2,Ciudad de México,presentados,77
+2026,2,Coahuila,canalizados,17
+2026,2,Coahuila,presentados,36
+2026,2,Colima,canalizados,0
+2026,2,Colima,presentados,1
+2026,2,Durango,canalizados,0
+2026,2,Durango,presentados,2
+2026,2,Guanajuato,canalizados,4
+2026,2,Guanajuato,presentados,28
+2026,2,Guerrero,canalizados,0
+2026,2,Guerrero,presentados,7
+2026,2,Hidalgo,canalizados,6
+2026,2,Hidalgo,presentados,26
+2026,2,Jalisco,canalizados,4
+2026,2,Jalisco,presentados,12
+2026,2,Michoacán,canalizados,2
+2026,2,Michoacán,presentados,6
+2026,2,Morelos,canalizados,0
+2026,2,Morelos,presentados,12
+2026,2,México,canalizados,5
+2026,2,México,presentados,25
+2026,2,Nayarit,canalizados,0
+2026,2,Nayarit,presentados,1
+2026,2,Nuevo León,canalizados,6
+2026,2,Nuevo León,presentados,58
+2026,2,Oaxaca,canalizados,16
+2026,2,Oaxaca,presentados,67
+2026,2,Puebla,canalizados,0
+2026,2,Puebla,presentados,31
+2026,2,Querétaro,canalizados,3
+2026,2,Querétaro,presentados,20
+2026,2,Quintana Roo,canalizados,0
+2026,2,Quintana Roo,presentados,57
+2026,2,San Luis Potosí,canalizados,18
+2026,2,San Luis Potosí,presentados,25
+2026,2,Sinaloa,canalizados,0
+2026,2,Sinaloa,presentados,7
+2026,2,Sonora,canalizados,1
+2026,2,Sonora,presentados,226
+2026,2,Tabasco,canalizados,65
+2026,2,Tabasco,presentados,376
+2026,2,Tamaulipas,canalizados,1
+2026,2,Tamaulipas,presentados,23
+2026,2,Tlaxcala,canalizados,3
+2026,2,Tlaxcala,presentados,24
+2026,2,Veracruz,canalizados,18
+2026,2,Veracruz,presentados,74
+2026,2,Yucatán,canalizados,1
+2026,2,Yucatán,presentados,10
+2026,2,Zacatecas,canalizados,3
+2026,2,Zacatecas,presentados,4
+2026,3,Aguascalientes,canalizados,2
+2026,3,Aguascalientes,presentados,4
+2026,3,Baja California,canalizados,35
+2026,3,Baja California,presentados,59
+2026,3,Baja California Sur,canalizados,0
+2026,3,Baja California Sur,presentados,6
+2026,3,Campeche,canalizados,7
+2026,3,Campeche,presentados,8
+2026,3,Chiapas,canalizados,351
+2026,3,Chiapas,presentados,897
+2026,3,Chihuahua,canalizados,52
+2026,3,Chihuahua,presentados,241
+2026,3,Ciudad de México,canalizados,20
+2026,3,Ciudad de México,presentados,141
+2026,3,Coahuila,canalizados,8
+2026,3,Coahuila,presentados,32
+2026,3,Colima,canalizados,0
+2026,3,Colima,presentados,1
+2026,3,Durango,canalizados,0
+2026,3,Durango,presentados,5
+2026,3,Guanajuato,canalizados,0
+2026,3,Guanajuato,presentados,36
+2026,3,Guerrero,canalizados,0
+2026,3,Guerrero,presentados,4
+2026,3,Hidalgo,canalizados,8
+2026,3,Hidalgo,presentados,17
+2026,3,Jalisco,canalizados,0
+2026,3,Jalisco,presentados,12
+2026,3,Michoacán,canalizados,0
+2026,3,Michoacán,presentados,4
+2026,3,Morelos,canalizados,0
+2026,3,Morelos,presentados,10
+2026,3,México,canalizados,6
+2026,3,México,presentados,79
+2026,3,Nayarit,canalizados,0
+2026,3,Nayarit,presentados,0
+2026,3,Nuevo León,canalizados,12
+2026,3,Nuevo León,presentados,102
+2026,3,Oaxaca,canalizados,27
+2026,3,Oaxaca,presentados,108
+2026,3,Puebla,canalizados,4
+2026,3,Puebla,presentados,25
+2026,3,Querétaro,canalizados,2
+2026,3,Querétaro,presentados,15
+2026,3,Quintana Roo,canalizados,0
+2026,3,Quintana Roo,presentados,56
+2026,3,San Luis Potosí,canalizados,41
+2026,3,San Luis Potosí,presentados,52
+2026,3,Sinaloa,canalizados,0
+2026,3,Sinaloa,presentados,8
+2026,3,Sonora,canalizados,7
+2026,3,Sonora,presentados,212
+2026,3,Tabasco,canalizados,74
+2026,3,Tabasco,presentados,428
+2026,3,Tamaulipas,canalizados,4
+2026,3,Tamaulipas,presentados,53
+2026,3,Tlaxcala,canalizados,4
+2026,3,Tlaxcala,presentados,46
+2026,3,Veracruz,canalizados,54
+2026,3,Veracruz,presentados,258
+2026,3,Yucatán,canalizados,3
+2026,3,Yucatán,presentados,49
+2026,3,Zacatecas,canalizados,0
+2026,3,Zacatecas,presentados,13
+2026,4,Aguascalientes,canalizados,0
+2026,4,Aguascalientes,presentados,1
+2026,4,Baja California,canalizados,27
+2026,4,Baja California,presentados,53
+2026,4,Baja California Sur,canalizados,0
+2026,4,Baja California Sur,presentados,5
+2026,4,Campeche,canalizados,6
+2026,4,Campeche,presentados,15
+2026,4,Chiapas,canalizados,321
+2026,4,Chiapas,presentados,1226
+2026,4,Chihuahua,canalizados,14
+2026,4,Chihuahua,presentados,202
+2026,4,Ciudad de México,canalizados,28
+2026,4,Ciudad de México,presentados,102
+2026,4,Coahuila,canalizados,3
+2026,4,Coahuila,presentados,63
+2026,4,Colima,canalizados,0
+2026,4,Colima,presentados,0
+2026,4,Durango,canalizados,0
+2026,4,Durango,presentados,0
+2026,4,Guanajuato,canalizados,0
+2026,4,Guanajuato,presentados,54
+2026,4,Guerrero,canalizados,7
+2026,4,Guerrero,presentados,5
+2026,4,Hidalgo,canalizados,0
+2026,4,Hidalgo,presentados,16
+2026,4,Jalisco,canalizados,0
+2026,4,Jalisco,presentados,3
+2026,4,Michoacán,canalizados,0
+2026,4,Michoacán,presentados,3
+2026,4,Morelos,canalizados,0
+2026,4,Morelos,presentados,12
+2026,4,México,canalizados,0
+2026,4,México,presentados,42
+2026,4,Nayarit,canalizados,0
+2026,4,Nayarit,presentados,1
+2026,4,Nuevo León,canalizados,9
+2026,4,Nuevo León,presentados,55
+2026,4,Oaxaca,canalizados,5
+2026,4,Oaxaca,presentados,114
+2026,4,Puebla,canalizados,0
+2026,4,Puebla,presentados,29
+2026,4,Querétaro,canalizados,0
+2026,4,Querétaro,presentados,15
+2026,4,Quintana Roo,canalizados,7
+2026,4,Quintana Roo,presentados,78
+2026,4,San Luis Potosí,canalizados,21
+2026,4,San Luis Potosí,presentados,31
+2026,4,Sinaloa,canalizados,1
+2026,4,Sinaloa,presentados,0
+2026,4,Sonora,canalizados,8
+2026,4,Sonora,presentados,105
+2026,4,Tabasco,canalizados,71
+2026,4,Tabasco,presentados,313
+2026,4,Tamaulipas,canalizados,23
+2026,4,Tamaulipas,presentados,57
+2026,4,Tlaxcala,canalizados,0
+2026,4,Tlaxcala,presentados,52
+2026,4,Veracruz,canalizados,14
+2026,4,Veracruz,presentados,106
+2026,4,Yucatán,canalizados,2
+2026,4,Yucatán,presentados,52
+2026,4,Zacatecas,canalizados,0
+2026,4,Zacatecas,presentados,5
+2026,5,Aguascalientes,canalizados,0
+2026,5,Aguascalientes,presentados,2
+2026,5,Baja California,canalizados,47
+2026,5,Baja California,presentados,71
+2026,5,Baja California Sur,canalizados,0
+2026,5,Baja California Sur,presentados,7
+2026,5,Campeche,canalizados,3
+2026,5,Campeche,presentados,6
+2026,5,Chiapas,canalizados,377
+2026,5,Chiapas,presentados,1452
+2026,5,Chihuahua,canalizados,39
+2026,5,Chihuahua,presentados,234
+2026,5,Ciudad de México,canalizados,44
+2026,5,Ciudad de México,presentados,40
+2026,5,Coahuila,canalizados,23
+2026,5,Coahuila,presentados,42
+2026,5,Colima,canalizados,0
+2026,5,Colima,presentados,15
+2026,5,Durango,canalizados,0
+2026,5,Durango,presentados,0
+2026,5,Guanajuato,canalizados,0
+2026,5,Guanajuato,presentados,38
+2026,5,Guerrero,canalizados,0
+2026,5,Guerrero,presentados,7
+2026,5,Hidalgo,canalizados,4
+2026,5,Hidalgo,presentados,8
+2026,5,Jalisco,canalizados,0
+2026,5,Jalisco,presentados,6
+2026,5,Michoacán,canalizados,0
+2026,5,Michoacán,presentados,6
+2026,5,Morelos,canalizados,2
+2026,5,Morelos,presentados,4
+2026,5,México,canalizados,0
+2026,5,México,presentados,24
+2026,5,Nayarit,canalizados,0
+2026,5,Nayarit,presentados,3
+2026,5,Nuevo León,canalizados,24
+2026,5,Nuevo León,presentados,60
+2026,5,Oaxaca,canalizados,24
+2026,5,Oaxaca,presentados,49
+2026,5,Puebla,canalizados,0
+2026,5,Puebla,presentados,18
+2026,5,Querétaro,canalizados,0
+2026,5,Querétaro,presentados,14
+2026,5,Quintana Roo,canalizados,3
+2026,5,Quintana Roo,presentados,33
+2026,5,San Luis Potosí,canalizados,4
+2026,5,San Luis Potosí,presentados,37
+2026,5,Sinaloa,canalizados,0
+2026,5,Sinaloa,presentados,3
+2026,5,Sonora,canalizados,14
+2026,5,Sonora,presentados,98
+2026,5,Tabasco,canalizados,53
+2026,5,Tabasco,presentados,361
+2026,5,Tamaulipas,canalizados,7
+2026,5,Tamaulipas,presentados,55
+2026,5,Tlaxcala,canalizados,3
+2026,5,Tlaxcala,presentados,58
+2026,5,Veracruz,canalizados,23
+2026,5,Veracruz,presentados,75
+2026,5,Yucatán,canalizados,0
+2026,5,Yucatán,presentados,26
+2026,5,Zacatecas,canalizados,0
+2026,5,Zacatecas,presentados,4
+2026,6,Aguascalientes,canalizados,0
+2026,6,Aguascalientes,presentados,1
+2026,6,Baja California,canalizados,45
+2026,6,Baja California,presentados,61
+2026,6,Baja California Sur,canalizados,0
+2026,6,Baja California Sur,presentados,9
+2026,6,Campeche,canalizados,0
+2026,6,Campeche,presentados,7
+2026,6,Chiapas,canalizados,492
+2026,6,Chiapas,presentados,867
+2026,6,Chihuahua,canalizados,8
+2026,6,Chihuahua,presentados,176
+2026,6,Ciudad de México,canalizados,20
+2026,6,Ciudad de México,presentados,99
+2026,6,Coahuila,canalizados,19
+2026,6,Coahuila,presentados,44
+2026,6,Colima,canalizados,0
+2026,6,Colima,presentados,2
+2026,6,Durango,canalizados,0
+2026,6,Durango,presentados,0
+2026,6,Guanajuato,canalizados,1
+2026,6,Guanajuato,presentados,21
+2026,6,Guerrero,canalizados,0
+2026,6,Guerrero,presentados,2
+2026,6,Hidalgo,canalizados,0
+2026,6,Hidalgo,presentados,11
+2026,6,Jalisco,canalizados,0
+2026,6,Jalisco,presentados,8
+2026,6,Michoacán,canalizados,0
+2026,6,Michoacán,presentados,2
+2026,6,Morelos,canalizados,0
+2026,6,Morelos,presentados,9
+2026,6,México,canalizados,0
+2026,6,México,presentados,24
+2026,6,Nayarit,canalizados,0
+2026,6,Nayarit,presentados,4
+2026,6,Nuevo León,canalizados,9
+2026,6,Nuevo León,presentados,60
+2026,6,Oaxaca,canalizados,13
+2026,6,Oaxaca,presentados,82
+2026,6,Puebla,canalizados,6
+2026,6,Puebla,presentados,43
+2026,6,Querétaro,canalizados,0
+2026,6,Querétaro,presentados,23
+2026,6,Quintana Roo,canalizados,6
+2026,6,Quintana Roo,presentados,81
+2026,6,San Luis Potosí,canalizados,5
+2026,6,San Luis Potosí,presentados,25
+2026,6,Sinaloa,canalizados,2
+2026,6,Sinaloa,presentados,14
+2026,6,Sonora,canalizados,8
+2026,6,Sonora,presentados,73
+2026,6,Tabasco,canalizados,93
+2026,6,Tabasco,presentados,416
+2026,6,Tamaulipas,canalizados,9
+2026,6,Tamaulipas,presentados,30
+2026,6,Tlaxcala,canalizados,0
+2026,6,Tlaxcala,presentados,52
+2026,6,Veracruz,canalizados,12
+2026,6,Veracruz,presentados,95
+2026,6,Yucatán,canalizados,0
+2026,6,Yucatán,presentados,19
+2026,6,Zacatecas,canalizados,0
+2026,6,Zacatecas,presentados,5
+2026,7,Aguascalientes,canalizados,0
+2026,7,Aguascalientes,presentados,0
+2026,7,Baja California,canalizados,29
+2026,7,Baja California,presentados,80
+2026,7,Baja California Sur,canalizados,2
+2026,7,Baja California Sur,presentados,3
+2026,7,Campeche,canalizados,0
+2026,7,Campeche,presentados,5
+2026,7,Chiapas,canalizados,263
+2026,7,Chiapas,presentados,836
+2026,7,Chihuahua,canalizados,92
+2026,7,Chihuahua,presentados,540
+2026,7,Ciudad de México,canalizados,14
+2026,7,Ciudad de México,presentados,119
+2026,7,Coahuila,canalizados,4
+2026,7,Coahuila,presentados,96
+2026,7,Colima,canalizados,0
+2026,7,Colima,presentados,1
+2026,7,Durango,canalizados,2
+2026,7,Durango,presentados,17
+2026,7,Guanajuato,canalizados,0
+2026,7,Guanajuato,presentados,34
+2026,7,Guerrero,canalizados,0
+2026,7,Guerrero,presentados,3
+2026,7,Hidalgo,canalizados,10
+2026,7,Hidalgo,presentados,15
+2026,7,Jalisco,canalizados,0
+2026,7,Jalisco,presentados,14
+2026,7,Michoacán,canalizados,0
+2026,7,Michoacán,presentados,4
+2026,7,Morelos,canalizados,0
+2026,7,Morelos,presentados,7
+2026,7,México,canalizados,3
+2026,7,México,presentados,59
+2026,7,Nayarit,canalizados,0
+2026,7,Nayarit,presentados,1
+2026,7,Nuevo León,canalizados,13
+2026,7,Nuevo León,presentados,63
+2026,7,Oaxaca,canalizados,0
+2026,7,Oaxaca,presentados,114
+2026,7,Puebla,canalizados,3
+2026,7,Puebla,presentados,61
+2026,7,Querétaro,canalizados,0
+2026,7,Querétaro,presentados,31
+2026,7,Quintana Roo,canalizados,1
+2026,7,Quintana Roo,presentados,42
+2026,7,San Luis Potosí,canalizados,11
+2026,7,San Luis Potosí,presentados,30
+2026,7,Sinaloa,canalizados,0
+2026,7,Sinaloa,presentados,29
+2026,7,Sonora,canalizados,14
+2026,7,Sonora,presentados,137
+2026,7,Tabasco,canalizados,54
+2026,7,Tabasco,presentados,283
+2026,7,Tamaulipas,canalizados,32
+2026,7,Tamaulipas,presentados,104
+2026,7,Tlaxcala,canalizados,0
+2026,7,Tlaxcala,presentados,34
+2026,7,Veracruz,canalizados,11
+2026,7,Veracruz,presentados,56
+2026,7,Yucatán,canalizados,0
+2026,7,Yucatán,presentados,40
+2026,7,Zacatecas,canalizados,0
+2026,7,Zacatecas,presentados,7
+2026,8,Aguascalientes,canalizados,0
+2026,8,Aguascalientes,presentados,0
+2026,8,Baja California,canalizados,37
+2026,8,Baja California,presentados,60
+2026,8,Baja California Sur,canalizados,0
+2026,8,Baja California Sur,presentados,8
+2026,8,Campeche,canalizados,3
+2026,8,Campeche,presentados,9
+2026,8,Chiapas,canalizados,379
+2026,8,Chiapas,presentados,727
+2026,8,Chihuahua,canalizados,34
+2026,8,Chihuahua,presentados,233
+2026,8,Ciudad de México,canalizados,11
+2026,8,Ciudad de México,presentados,92
+2026,8,Coahuila,canalizados,12
+2026,8,Coahuila,presentados,59
+2026,8,Colima,canalizados,0
+2026,8,Colima,presentados,0
+2026,8,Durango,canalizados,6
+2026,8,Durango,presentados,11
+2026,8,Guanajuato,canalizados,0
+2026,8,Guanajuato,presentados,28
+2026,8,Guerrero,canalizados,0
+2026,8,Guerrero,presentados,12
+2026,8,Hidalgo,canalizados,1
+2026,8,Hidalgo,presentados,17
+2026,8,Jalisco,canalizados,2
+2026,8,Jalisco,presentados,12
+2026,8,Michoacán,canalizados,4
+2026,8,Michoacán,presentados,6
+2026,8,Morelos,canalizados,0
+2026,8,Morelos,presentados,5
+2026,8,México,canalizados,3
+2026,8,México,presentados,56
+2026,8,Nayarit,canalizados,0
+2026,8,Nayarit,presentados,0
+2026,8,Nuevo León,canalizados,17
+2026,8,Nuevo León,presentados,67
+2026,8,Oaxaca,canalizados,10
+2026,8,Oaxaca,presentados,72
+2026,8,Puebla,canalizados,1
+2026,8,Puebla,presentados,11
+2026,8,Querétaro,canalizados,3
+2026,8,Querétaro,presentados,21
+2026,8,Quintana Roo,canalizados,11
+2026,8,Quintana Roo,presentados,55
+2026,8,San Luis Potosí,canalizados,22
+2026,8,San Luis Potosí,presentados,32
+2026,8,Sinaloa,canalizados,0
+2026,8,Sinaloa,presentados,8
+2026,8,Sonora,canalizados,13
+2026,8,Sonora,presentados,196
+2026,8,Tabasco,canalizados,54
+2026,8,Tabasco,presentados,293
+2026,8,Tamaulipas,canalizados,0
+2026,8,Tamaulipas,presentados,93
+2026,8,Tlaxcala,canalizados,8
+2026,8,Tlaxcala,presentados,10
+2026,8,Veracruz,canalizados,18
+2026,8,Veracruz,presentados,118
+2026,8,Yucatán,canalizados,7
+2026,8,Yucatán,presentados,53
+2026,8,Zacatecas,canalizados,2
+2026,8,Zacatecas,presentados,5
+2026,9,Aguascalientes,canalizados,0
+2026,9,Aguascalientes,presentados,3
+2026,9,Baja California,canalizados,23
+2026,9,Baja California,presentados,98
+2026,9,Baja California Sur,canalizados,0
+2026,9,Baja California Sur,presentados,48
+2026,9,Campeche,canalizados,5
+2026,9,Campeche,presentados,15
+2026,9,Chiapas,canalizados,541
+2026,9,Chiapas,presentados,1172
+2026,9,Chihuahua,canalizados,0
+2026,9,Chihuahua,presentados,191
+2026,9,Ciudad de México,canalizados,10
+2026,9,Ciudad de México,presentados,89
+2026,9,Coahuila,canalizados,22
+2026,9,Coahuila,presentados,67
+2026,9,Colima,canalizados,0
+2026,9,Colima,presentados,4
+2026,9,Durango,canalizados,3
+2026,9,Durango,presentados,5
+2026,9,Guanajuato,canalizados,1
+2026,9,Guanajuato,presentados,20
+2026,9,Guerrero,canalizados,0
+2026,9,Guerrero,presentados,3
+2026,9,Hidalgo,canalizados,0
+2026,9,Hidalgo,presentados,14
+2026,9,Jalisco,canalizados,0
+2026,9,Jalisco,presentados,22
+2026,9,Michoacán,canalizados,1
+2026,9,Michoacán,presentados,14
+2026,9,Morelos,canalizados,0
+2026,9,Morelos,presentados,7
+2026,9,México,canalizados,0
+2026,9,México,presentados,45
+2026,9,Nayarit,canalizados,0
+2026,9,Nayarit,presentados,1
+2026,9,Nuevo León,canalizados,16
+2026,9,Nuevo León,presentados,88
+2026,9,Oaxaca,canalizados,26
+2026,9,Oaxaca,presentados,61
+2026,9,Puebla,canalizados,3
+2026,9,Puebla,presentados,24
+2026,9,Querétaro,canalizados,0
+2026,9,Querétaro,presentados,21
+2026,9,Quintana Roo,canalizados,4
+2026,9,Quintana Roo,presentados,82
+2026,9,San Luis Potosí,canalizados,0
+2026,9,San Luis Potosí,presentados,21
+2026,9,Sinaloa,canalizados,0
+2026,9,Sinaloa,presentados,8
+2026,9,Sonora,canalizados,7
+2026,9,Sonora,presentados,105
+2026,9,Tabasco,canalizados,46
+2026,9,Tabasco,presentados,307
+2026,9,Tamaulipas,canalizados,24
+2026,9,Tamaulipas,presentados,235
+2026,9,Tlaxcala,canalizados,0
+2026,9,Tlaxcala,presentados,18
+2026,9,Veracruz,canalizados,13
+2026,9,Veracruz,presentados,115
+2026,9,Yucatán,canalizados,6
+2026,9,Yucatán,presentados,37
+2026,9,Zacatecas,canalizados,0
+2026,9,Zacatecas,presentados,8

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+.env
+data/BD_PerSitIrreg_*.csv
+data/c31a.csv
+data/*.xlsx
+data/*.xls
