@@ -1,0 +1,61 @@
+{
+  "modelo_ml": "Random Forest",
+  "alternativa_seleccionada": "Ultimo mes",
+  "validacion": {
+    "Ultimo mes": {
+      "MAE": 119.578125,
+      "RMSE": 1101.4616921958748,
+      "R2": 0.5753270641721855
+    },
+    "Random Forest": {
+      "MAE": 121.23049925339826,
+      "RMSE": 1217.3059014450278,
+      "R2": 0.4813011983312744
+    },
+    "Ridge": {
+      "MAE": 262.40170143678114,
+      "RMSE": 1506.4103668532741,
+      "R2": 0.2056674099371122
+    },
+    "Gradient Boosting": {
+      "MAE": 127.27844371758141,
+      "RMSE": 992.6611575909502,
+      "R2": 0.6550804215545671
+    }
+  },
+  "prueba": {
+    "Ultimo mes": {
+      "MAE": 20.083333333333332,
+      "RMSE": 57.76980781034713,
+      "R2": 0.8444211647401653
+    },
+    "Random Forest": {
+      "MAE": 20.984153936020537,
+      "RMSE": 60.124965326281654,
+      "R2": 0.831477323425495
+    },
+    "Ridge": {
+      "MAE": 154.91572861807202,
+      "RMSE": 363.63453672669397,
+      "R2": -5.164231194338327
+    },
+    "Gradient Boosting": {
+      "MAE": 21.604031224832884,
+      "RMSE": 67.44196318662742,
+      "R2": 0.7879642562330105
+    }
+  },
+  "intervalo": {
+    "cobertura_nominal": 0.8,
+    "cobertura_observada": 0.9722222222222222,
+    "ancho_medio": 123.14260543127274,
+    "MAE_mediana": 20.036617818759982,
+    "cruces_corregidos": 0,
+    "filas": 576
+  },
+  "ultimo_mes": "2026-09",
+  "filas_validacion": 768,
+  "filas_prueba": 576,
+  "sklearn_version": "1.9.1",
+  "evaluacion": "Un mes adelante con rezagos reales; 2025 ventanas trimestrales expansivas; 2026 retrospectiva"
+}
